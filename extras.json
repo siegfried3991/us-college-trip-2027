@@ -149,14 +149,14 @@
     "B": {
       "visits": [
         {
-          "id": "northwestern",
-          "day": 4,
-          "kind": "target"
-        },
-        {
           "id": "uchicago",
           "day": 4,
           "kind": "conditional"
+        },
+        {
+          "id": "northwestern",
+          "day": 4,
+          "kind": "target"
         },
         {
           "id": "notredame",
