@@ -5,7 +5,7 @@
       "code": "B",
       "title": "Balanced · Toronto & Niagara",
       "why": "Toronto and Niagara between Michigan and Cornell, a full Washington day, two full New York days and Wellesley; conditional on compatible guided tours.",
-      "route": "Los Angeles > Chicago / Evanston > Notre Dame > Ann Arbor > Toronto > Niagara Falls > Ithaca · Cornell > Washington, DC > Hershey · overnight / Chocolate World > New York City > Hanover · Dartmouth > Boston / Wellesley",
+      "route": "Los Angeles > Chicago / Evanston > Notre Dame > Ann Arbor > Toronto > Niagara Falls > Ithaca · Cornell > Washington, DC > New York City > Hanover · Dartmouth > Boston / Wellesley",
       "trade": "One domestic flight. Canada variation: Cornell Saturday and Wellesley / BU Friday tours unconfirmed; Toronto is a short visit. Driving times are estimates, not live Maps checks.",
       "days": [
         {
@@ -578,7 +578,7 @@
             "name": "Washington, DC · family hotel with parking",
             "city": "Washington, DC",
             "url": "https://washington.org/find-dc-listings/hotels",
-            "status": "Suggested · one Washington night, 6–7 February; unbooked, fresh family-room quote required."
+            "status": "Suggested · two Washington nights, 6–8 February; unbooked, fresh three-person room and parking quote required."
           },
           "pits": [
             {
@@ -601,17 +601,13 @@
           "day": 9,
           "date": "2027-02-07",
           "dateLabel": "Sun 07 Feb",
-          "title": "Washington highlights + International Spy Museum → Hershey overnight",
-          "schedule": "07:30–08:00 Breakfast, check out and drive to the White House area. 08:00–08:30 White House exterior photographs from public viewing areas; no interior tour. 08:30–09:15 Drive towards the Capitol, park and walk to the public exterior viewpoints. 09:15–09:45 US Capitol exterior photographs; no interior tour in this short visit. 09:45–10:15 Walk through the eastern National Mall towards the Smithsonian and allow entry security. 10:15–12:15 Smithsonian National Air and Space Museum highlights. Reserve free timed entry; a planetarium show fits only if its confirmed time stays within this block. 12:15–13:00 Quick warm lunch and return to the parked car. 13:00–13:30 Transfer to the International Spy Museum, 700 L’Enfant Plaza SW; park and check in for timed entry. 13:30–16:00 International Spy Museum: undercover identity, code-breaking and interactive intelligence exhibits. Reserve a timed general-admission ticket; allow 2.5h. February hours / prices remain to confirm. 16:00–19:00 Collect the car and drive to Hershey with a comfort / snack break. Earlier Maps check showed about 2h23 road time; this window includes buffer. 19:00–20:30 Check in to Hershey-area lodging and have a warm dinner. Chocolate World is scheduled for Monday morning, not assumed open tonight.",
+          "title": "Washington highlights + International Spy Museum · second Washington night",
+          "schedule": "07:30–08:00 Breakfast and drive to the White House area; keep the same Washington hotel tonight. 08:00–08:30 White House exterior photographs from public viewing areas; no interior tour. 08:30–09:15 Drive towards the Capitol, park and walk to the public exterior viewpoints. 09:15–09:45 US Capitol exterior photographs; no interior tour in this short visit. 09:45–10:15 Walk through the eastern National Mall towards the Smithsonian and allow entry security. 10:15–12:15 Smithsonian National Air and Space Museum highlights. Reserve free timed entry; a planetarium show fits only if its confirmed time stays within this block. 12:15–13:00 Quick warm lunch and return to the parked car. 13:00–13:30 Transfer to the International Spy Museum, 700 L’Enfant Plaza SW; park and check in for timed entry. 13:30–16:00 International Spy Museum: undercover identity, code-breaking and interactive intelligence exhibits. Reserve a timed general-admission ticket; allow 2.5h. February hours / prices remain to confirm. 16:00–17:00 Return to the same Washington hotel; allow traffic and parking. No intercity drive tonight. 17:00–20:00 Warm Chinese / Asian dinner near the hotel or Chinatown, then pack and relax. Keep ten hours of rest before the New York drive.",
           "rest": "21:00–07:00",
           "links": [
             {
               "label": "Washington → White House → Capitol → Smithsonian → Spy Museum",
               "url": "https://www.google.com/maps/dir/?api=1&origin=Washington+DC&destination=International+Spy+Museum+Washington+DC&waypoints=White+House+Washington+DC%7CUnited+States+Capitol%7CSmithsonian+National+Air+and+Space+Museum+Washington+DC&travelmode=driving"
-            },
-            {
-              "label": "International Spy Museum → Hershey overnight",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=International+Spy+Museum+Washington+DC&destination=Hershey+Pennsylvania&waypoints=&travelmode=driving"
             },
             {
               "label": "Spy Museum official tickets / hours",
@@ -625,11 +621,11 @@
           "tags": [
             "fun"
           ],
-          "transport": "Local Washington driving / short walks; Smithsonian → Spy Museum allow 30min with parking. Washington → Hershey allow 3h including a break and traffic.",
+          "transport": "Local Washington driving and short walks. Smithsonian → Spy Museum allow 30min with parking. Return to the same hotel after the museum; no evening intercity drive.",
           "activities": [
             {
               "time": "07:30–08:00",
-              "text": "Breakfast, check out and drive to the White House area."
+              "text": "Breakfast and drive to the White House area; keep the same Washington hotel tonight."
             },
             {
               "time": "08:00–08:30",
@@ -664,20 +660,20 @@
               "text": "International Spy Museum: undercover identity, code-breaking and interactive intelligence exhibits. Reserve a timed general-admission ticket; allow 2.5h. February hours / prices remain to confirm."
             },
             {
-              "time": "16:00–19:00",
-              "text": "Collect the car and drive to Hershey with a comfort / snack break. Earlier Maps check showed about 2h23 road time; this window includes buffer."
+              "time": "16:00–17:00",
+              "text": "Return to the same Washington hotel; allow traffic and parking. No intercity drive tonight."
             },
             {
-              "time": "19:00–20:30",
-              "text": "Check in to Hershey-area lodging and have a warm dinner. Chocolate World is scheduled for Monday morning, not assumed open tonight."
+              "time": "17:00–20:00",
+              "text": "Warm Chinese / Asian dinner near the hotel or Chinatown, then pack and relax. Keep ten hours of rest before the New York drive."
             }
           ],
           "restWindow": "21:00–07:00",
           "hotel": {
-            "name": "Hershey-area family hotel · one night",
-            "city": "Hershey, Pennsylvania",
-            "url": "https://www.visithersheyharrisburg.org/stay/",
-            "status": "Suggested · unbooked; confirm three-person room, heating, parking and final price for 7–8 February."
+            "name": "Washington, DC · family hotel with parking",
+            "city": "Washington, DC",
+            "url": "https://washington.org/find-dc-listings/hotels",
+            "status": "Suggested · two Washington nights, 6–8 February; unbooked, fresh three-person room and parking quote required."
           },
           "pits": [],
           "practical": [
@@ -691,21 +687,17 @@
           "day": 10,
           "date": "2027-02-08",
           "dateLabel": "Mon 08 Feb",
-          "title": "Hershey’s Chocolate World → New York · The Met",
-          "schedule": "07:00–09:30 Breakfast, pack and check out; prepare a takeaway lunch. 09:30–10:00 Drive to Chocolate World, park and prepare for the target opening time. 10:00–11:00 Hershey’s Chocolate World: free chocolate-making themed tour ride and a short store visit. This is not a working-factory tour. The 8 February opening time is unconfirmed; this plan requires opening by 10:00. 11:00–14:45 Drive to the Manhattan hotel, including a 30min meal / comfort stop around Hamburg, Pennsylvania. Allow roughly 3–3.5h driving plus the stop; winter traffic may take longer. 14:45–15:45 Park, leave luggage and transfer directly to The Met Fifth Avenue with entry security buffer. 15:45–17:00 The Met focused highlights: Egyptian art / Temple of Dendur and Arms and Armor. Monday closing is 17:00; book admission ahead. 17:00–19:30 Return towards the hotel, warm Asian dinner and check-in. No extra sightseeing stop tonight.",
+          "title": "Washington → New York · The Met",
+          "schedule": "07:00–08:00 Breakfast, pack and check out of the Washington hotel; bring snacks and a takeaway lunch. 08:00–11:00 Drive northeast towards the Delaware I-95 service area; this is a travel leg, with no repeat city sightseeing. 11:00–11:30 Warm meal / comfort and fuel stop at a convenient I-95 service area in New Castle County, Delaware; use an earlier stop if needed. 11:30–14:30 Continue directly to the Manhattan hotel. Allow for New Jersey traffic and the Manhattan approach; the full journey window includes the break and buffer. 14:30–15:45 Park, leave luggage and transfer directly to The Met Fifth Avenue with entry security buffer. 15:45–17:00 The Met focused highlights: Egyptian art / Temple of Dendur and Arms and Armor. Monday closing is 17:00; book admission ahead. 17:00–19:30 Return towards the hotel, warm Asian dinner and check-in. No extra sightseeing stop tonight.",
           "rest": "21:00–07:00",
           "links": [
             {
-              "label": "Hershey → Chocolate World → Hamburg → Midtown New York",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Hershey+Pennsylvania&destination=Midtown+West+New+York&waypoints=Hersheys+Chocolate+World+Hershey+PA%7CHamburg+Pennsylvania&travelmode=driving"
+              "label": "Washington → Delaware service area → Midtown New York",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Washington+DC&destination=Midtown+West+New+York&waypoints=Delaware+Welcome+Center+I-95+Newark+Delaware&travelmode=driving"
             },
             {
               "label": "Midtown New York → The Met Fifth Avenue",
               "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=The+Metropolitan+Museum+of+Art+1000+Fifth+Avenue+New+York&waypoints=&travelmode=driving"
-            },
-            {
-              "label": "Chocolate World opening calendar",
-              "url": "https://www.chocolateworld.com/plan-your-visit/hours.html"
             },
             {
               "label": "The Met admission / hours",
@@ -715,26 +707,26 @@
           "tags": [
             "fun"
           ],
-          "transport": "Hershey → New York: planning allowance 3–3.5h driving plus a 30min Hamburg break; allow another hour for hotel parking and the Met transfer.",
+          "transport": "Washington → Manhattan: plan about 4.5–5.5h driving plus a 30min Delaware break; reserve 08:00–14:30 overall for traffic. These are planning allowances, not a live Maps quote. If winter delays threaten The Met, shorten / omit museum time and preserve rest.",
           "activities": [
             {
-              "time": "07:00–09:30",
-              "text": "Breakfast, pack and check out; prepare a takeaway lunch."
+              "time": "07:00–08:00",
+              "text": "Breakfast, pack and check out of the Washington hotel; bring snacks and a takeaway lunch."
             },
             {
-              "time": "09:30–10:00",
-              "text": "Drive to Chocolate World, park and prepare for the target opening time."
+              "time": "08:00–11:00",
+              "text": "Drive northeast towards the Delaware I-95 service area; this is a travel leg, with no repeat city sightseeing."
             },
             {
-              "time": "10:00–11:00",
-              "text": "Hershey’s Chocolate World: free chocolate-making themed tour ride and a short store visit. This is not a working-factory tour. The 8 February opening time is unconfirmed; this plan requires opening by 10:00."
+              "time": "11:00–11:30",
+              "text": "Warm meal / comfort and fuel stop at a convenient I-95 service area in New Castle County, Delaware; use an earlier stop if needed."
             },
             {
-              "time": "11:00–14:45",
-              "text": "Drive to the Manhattan hotel, including a 30min meal / comfort stop around Hamburg, Pennsylvania. Allow roughly 3–3.5h driving plus the stop; winter traffic may take longer."
+              "time": "11:30–14:30",
+              "text": "Continue directly to the Manhattan hotel. Allow for New Jersey traffic and the Manhattan approach; the full journey window includes the break and buffer."
             },
             {
-              "time": "14:45–15:45",
+              "time": "14:30–15:45",
               "text": "Park, leave luggage and transfer directly to The Met Fifth Avenue with entry security buffer."
             },
             {
@@ -755,14 +747,14 @@
           },
           "pits": [
             {
-              "area": "hamburg",
-              "time": "Around midday · 30min"
+              "area": "delaware95",
+              "time": "11:00–11:30 · 30min"
             }
           ],
           "practical": [
             {
-              "label": "Opening / winter timing",
-              "text": "Confirm Chocolate World opens by 10:00 on 8 February before fixing this sequence. The Met closes at 17:00 Monday and is closed Wednesday. If opening or road delays make this impossible, the Hershey or Met slot must be rearranged before booking; do not shorten rest."
+              "label": "Winter / entry timing",
+              "text": "The Met afternoon is conditional on road conditions and admission availability. If delayed, keep the hotel-rest window and do not repeat a previous city visit. No new hotel or ticket booking has been made."
             }
           ]
         },

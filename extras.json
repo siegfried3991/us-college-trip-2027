@@ -280,18 +280,7 @@
             -77.04,
             38.9
           ],
-          "days": "D8–9",
-          "mode": "drive"
-        },
-        {
-          "key": "Hershey",
-          "label": "Hershey · Chocolate World",
-          "zhLabel": "Hershey・Chocolate World",
-          "coords": [
-            -76.66,
-            40.29
-          ],
-          "days": "D9–10",
+          "days": "D8–10",
           "mode": "drive"
         },
         {
@@ -449,13 +438,6 @@
           "day": 9
         },
         {
-          "id": "hershey",
-          "day": 10,
-          "name": "Hershey’s Chocolate World",
-          "city": "Hershey, Pennsylvania",
-          "nature": "Free chocolate-making themed ride / store · Monday opening to confirm"
-        },
-        {
           "id": "spymuseum",
           "day": 9,
           "name": "International Spy Museum",
@@ -513,6 +495,13 @@
       "source": "https://www.visitpa.com/region/dutch-country-roads/hamburg",
       "query": "Hamburg Pennsylvania I-78",
       "purpose": "Warm takeaway lunch, toilets and fuel near the I-78 / Hamburg exits; 30min."
+    },
+    "delaware95": {
+      "name": "New Castle County, Delaware · I-95 service area",
+      "url": "https://www.google.com/maps/search/?api=1&query=Delaware+Welcome+Center+I-95+Newark+Delaware",
+      "source": "https://www.google.com/maps/search/?api=1&query=Delaware+Welcome+Center+I-95+Newark+Delaware",
+      "purpose": "Warm meal, toilets and fuel; 30min. Use an earlier rest stop if needed.",
+      "query": "Delaware Welcome Center I-95 Newark Delaware"
     }
   },
   "rankingEdition": 2027,
