@@ -151,7 +151,7 @@
         {
           "id": "uchicago",
           "day": 4,
-          "kind": "conditional"
+          "kind": "registered"
         },
         {
           "id": "northwestern",
@@ -191,7 +191,7 @@
         {
           "id": "bu",
           "day": 14,
-          "kind": "target"
+          "kind": "registered"
         }
       ],
       "overview": [
@@ -620,5 +620,13 @@
     "name": "frontend-design",
     "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
     "updated": "2026-10-25"
+  },
+  "campusRegistrations": {
+    "reportedOn": "2026-12-05",
+    "source": "Family confirmation",
+    "registered": [
+      "uchicago",
+      "bu"
+    ]
   }
 }

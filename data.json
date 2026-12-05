@@ -229,7 +229,7 @@
           "date": "2027-02-02",
           "dateLabel": "Tue 02 Feb",
           "title": "University of Chicago → Northwestern → Smithsonian Starstruck",
-          "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–10:45 Target UChicago admissions information session (about 45min) and student-led campus tour (about 60min). Registration was open when checked on 27 November; not booked. 10:45–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
+          "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–10:45 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (about 60min), 2 February at 09:00. Registration completed by the family, reported 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 10:45–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
           "rest": "20:30–06:30",
           "links": [
             {
@@ -260,7 +260,7 @@
             },
             {
               "time": "09:00–10:45",
-              "text": "Target UChicago admissions information session (about 45min) and student-led campus tour (about 60min). Registration was open when checked on 27 November; not booked."
+              "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (about 60min), 2 February at 09:00. Registration completed by the family, reported 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
             },
             {
               "time": "10:45–12:30",
@@ -302,7 +302,7 @@
           "practical": [
             {
               "label": "Reserve",
-              "text": "Reserve the official student-guided tour and admissions information session for all three visitors. Check the student’s year-group eligibility, parking and arrival instructions. February slots and any individual admissions meeting are not confirmed."
+              "text": "UChicago is registered; follow the confirmation email. Northwestern remains provisional pending a compatible official afternoon tour."
             },
             {
               "label": "Ask on campus",
@@ -314,7 +314,7 @@
             },
             {
               "label": "Reserve",
-              "text": "UChicago: target the 2 February 09:00 information session and tour; registration was open on 27 November, but no reservation has been made. Northwestern: no 2 February tour was selectable on that check; request a compatible afternoon guided visit / admissions-designated student conversation. A private admissions-officer meeting is not confirmed."
+              "text": "UChicago: REGISTERED for 2 February at 09:00, as confirmed by the family on 5 December. Northwestern: 2 February is still not selectable on the official calendar checked 5 December; the afternoon visit remains conditional. A private admissions-officer meeting is not confirmed."
             },
             {
               "label": "Ask on campus",
@@ -391,6 +391,10 @@
             {
               "label": "Booking / timing",
               "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
+            },
+            {
+              "label": "Tour availability",
+              "text": "Checked 5 December 2026: Notre Dame 3 February is not selectable on the official visit calendar; no tour reservation confirmed."
             }
           ]
         },
@@ -455,6 +459,10 @@
             {
               "label": "Booking / timing",
               "text": "Before committing: confirm Hertz ORD permission for a Canadian crossing and whether insurance / premium roadside assistance covers Canada. Check Canadian entry and U.S. re-entry requirements for each traveller. Avoid Highway 407 unless toll billing is confirmed."
+            },
+            {
+              "label": "Tour availability",
+              "text": "Checked 5 December 2026: Michigan advertises tours through April 2027, but 4 February is not selectable. The 09:00 visit remains provisional; no walk-ins."
             }
           ]
         },
@@ -594,6 +602,10 @@
             {
               "label": "Booking / timing",
               "text": "Cornell 6 February Saturday tour is NOT confirmed. If unavailable, this Canada variation cannot meet the guided-tour requirement as written; do not substitute a self-guided walk or book non-refundable hotels first."
+            },
+            {
+              "label": "Tour availability",
+              "text": "Checked 5 December 2026: Cornell lists no events for Saturday 6 February. This is not a confirmed Saturday tour; release timing or alternatives need confirmation."
             }
           ]
         },
@@ -954,7 +966,7 @@
           "practical": [
             {
               "label": "Reserve",
-              "text": "Both added campuses are conditional on released February 2027 guided-tour slots. Register all three visitors. UChicago offers admissions information sessions and student-led tours; Columbia currently requires advance registration, has no walk-on access and lists weekday general tours at noon, 14:00 and 15:00. A private admissions-officer meeting is not confirmed."
+              "text": "UChicago is registered. Columbia remains conditional: the official page checked 5 December advertises only mid-September to mid-December tours, with no February booking confirmed. Advance registration is required; no walk-on access. Keep the noon target pending release. A private admissions-officer meeting is not confirmed."
             },
             {
               "label": "If unavailable",
@@ -1023,6 +1035,10 @@
             {
               "label": "Booking / timing",
               "text": "Dartmouth afternoon slot must be confirmed. A storm or slower roads can invalidate this compressed day; do not replace ten-hour rest with late driving. Hilton is booked 11–13 February."
+            },
+            {
+              "label": "Tour availability",
+              "text": "Checked 5 December 2026: Dartmouth 11 February is not selectable on the official in-person calendar. The 14:00 visit remains provisional."
             }
           ]
         },
@@ -1031,7 +1047,7 @@
           "date": "2027-02-12",
           "dateLabel": "Fri 12 Feb",
           "title": "Wellesley + Boston University → Hertz return",
-          "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:30 Warm lunch and drive to BU; allow 45–75 minutes for the transfer plus parking / check-in. 13:30–15:30 Target Boston University information session and campus tour, 13:30–15:30: explore biochemistry, pre-health and pharmaceutical-related pathways. Registration was open when checked on 27 November; not booked. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
+          "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:30 Warm lunch and drive to BU; allow 45–75 minutes for the transfer plus parking / check-in. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Registration completed by the family, reported 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
           "rest": "20:30–06:30",
           "links": [
             {
@@ -1067,7 +1083,7 @@
             },
             {
               "time": "13:30–15:30",
-              "text": "Target Boston University information session and campus tour, 13:30–15:30: explore biochemistry, pre-health and pharmaceutical-related pathways. Registration was open when checked on 27 November; not booked."
+              "text": "REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Registration completed by the family, reported 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions."
             },
             {
               "time": "15:30–17:00",
@@ -1093,11 +1109,7 @@
           "practical": [
             {
               "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
-            },
-            {
-              "label": "Booking / timing",
-              "text": "BU has a target 12 February 13:30–15:30 information session and tour; registration was open when checked on 27 November, but is not booked. The Wellesley morning guided visit remains unconfirmed. Confirm compatible slots before booking; self-guided visits do not fulfil the guided-tour goal."
+              "text": "BU: REGISTERED for 12 February 13:30–15:30, as confirmed by the family on 5 December. Wellesley remains unregistered: its official page says the spring 2027 visit schedule will be posted on 11 December 2026. Keep a compatible morning slot; self-guided visits do not fulfil the guided-tour goal."
             }
           ]
         },
