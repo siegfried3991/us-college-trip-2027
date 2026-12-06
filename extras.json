@@ -143,6 +143,21 @@
       "qsSource": "https://www.topuniversities.com/universities/columbia-university",
       "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
       "website": "https://www.columbia.edu/"
+    },
+    "toronto": {
+      "id": "toronto",
+      "name": "University of Toronto · St. George Campus",
+      "zhName": "多倫多 University of Toronto · St. George校區",
+      "city": "Toronto",
+      "website": "https://future.utoronto.ca/visit",
+      "usNews": null,
+      "usNewsCategory": "Outside US national university ranking",
+      "usNewsEdition": 2027,
+      "usNewsSource": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+      "qs": 32,
+      "qsEdition": 2027,
+      "qsStatus": "ranked",
+      "qsSource": "https://www.topuniversities.com/universities/university-toronto"
     }
   },
   "plans": {
@@ -167,6 +182,11 @@
           "id": "michigan",
           "day": 6,
           "kind": "target"
+        },
+        {
+          "id": "toronto",
+          "day": 7,
+          "kind": "conditional"
         },
         {
           "id": "cornell",
@@ -241,8 +261,8 @@
         },
         {
           "key": "Toronto",
-          "label": "Toronto",
-          "zhLabel": "多倫多",
+          "label": "Toronto · U of T St. George",
+          "zhLabel": "多倫多 · U of T St. George",
           "coords": [
             -79.38,
             43.65
@@ -425,9 +445,9 @@
         },
         {
           "id": "niagara",
-          "name": "Niagara Falls · Table Rock / Journey Behind the Falls",
+          "name": "Niagara Falls · Table Rock viewpoints",
           "city": "Niagara Falls, Ontario",
-          "nature": "Canadian viewpoints / conditional year-round attraction · no February cruise",
+          "nature": "Short winter daylight viewpoint stop · no Journey Behind the Falls or cruise on this campus-tour day",
           "day": 7
         },
         {
@@ -611,9 +631,9 @@
   "routeSelection": {
     "B": {
       "style": "Balanced",
-      "campuses": 9,
+      "campuses": 10,
       "bases": 11,
-      "places": 26
+      "places": 27
     }
   },
   "designSkill": {

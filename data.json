@@ -470,13 +470,13 @@
           "day": 7,
           "date": "2027-02-05",
           "dateLabel": "Fri 05 Feb",
-          "title": "Toronto → Niagara Falls → Ithaca",
-          "schedule": "08:00–11:00 Compact Toronto morning: University of Toronto exterior and Chinatown brunch / downtown streets. This is not a full Toronto day; do not add CN Tower and the aquarium together. 11:00–13:00 Drive to the Canadian side of Niagara Falls; traffic may extend the journey. 13:00–15:00 Table Rock viewpoints and conditional Journey Behind the Falls visit. Choose the viewpoints alone if tickets, ice or arrival time prevent both. No February sightseeing boat planned. 15:00–20:30 Cross back to the U.S. via Rainbow Bridge; drive to Ithaca with a warm meal / fuel stop around Batavia. 20:30–21:30 Hotel check-in and settle in; protect the next morning’s Cornell visit.",
-          "rest": "21:30–07:30",
+          "title": "Toronto St. George campus → Niagara viewpoints → Ithaca",
+          "schedule": "08:00–10:15 Breakfast / early brunch near the Toronto hotel, then pack and check out. Bring a packed lunch and collect the car before the campus visit. 10:15–10:45 Drive to the University of Toronto St. George campus, park and walk to Nona Macdonald Visitors Centre, 25 King's College Circle. Allow additional traffic / parking time as needed. 10:45–11:00 Target visitor-centre arrival and tour check-in. Registration is not yet open; do not treat this as a booked visit. 11:00–13:00 PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting. 13:00–15:30 Collect the car and drive directly to Table Rock Centre on the Canadian side of Niagara Falls. Eat the packed lunch safely before driving or at a brief stop. Allow 2–2.5 hours including departure / parking buffers; winter delays may extend this. 15:30–16:15 Short Niagara Falls visit: Table Rock outdoor viewpoints and photographs, weather permitting. Omit Journey Behind the Falls on this revised day; no winter boat cruise. If the campus visit or roads run late, shorten or omit this viewpoint stop. 16:15–21:45 Cross back to the U.S. via Rainbow Bridge and drive to Ithaca, with a 30-minute warm meal / fuel stop around Batavia. This 5.5-hour allowance includes an estimated 45–90-minute border queue; queues and winter conditions can exceed it. 21:45–22:00 Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving.",
+          "rest": "22:00–08:00",
           "links": [
             {
-              "label": "Toronto Ontario → Table Rock Centre Niagara Falls Ontario",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Toronto+Ontario&destination=Table+Rock+Centre+Niagara+Falls+Ontario&travelmode=driving"
+              "label": "Toronto hotel → U of T St. George Visitors Centre → Table Rock Centre Niagara Falls",
+              "url": "https://www.google.com/maps/dir/?api=1&origin=Downtown+Toronto+Ontario&waypoints=Nona+Macdonald+Visitors+Centre+25+Kings+College+Circle+Toronto&destination=Table+Rock+Centre+Niagara+Falls+Ontario&travelmode=driving"
             },
             {
               "label": "Table Rock Centre Niagara Falls Ontario → Rainbow Bridge Niagara Falls → Batavia New York → Ithaca New York",
@@ -485,35 +485,52 @@
             {
               "label": "Journey Behind the Falls",
               "url": "https://www.niagaraparks.com/visit/attractions/journey-behind-the-falls/"
+            },
+            {
+              "label": "U of T St. George 5 February official tour / registration",
+              "url": "https://apply.adm.utoronto.ca/portal/StGeorgeCampusTours?id=c6980394-b9c7-4e4b-ae29-2712e00060f3"
             }
           ],
           "tags": [
+            "schools",
             "travel"
           ],
-          "transport": "Toronto → Niagara 1.5–2.5h; Niagara → Ithaca 3–3.5h driving. Add U.S. border 45–90min and a 30min meal stop. Use the faster safe route if delayed.",
+          "transport": "Toronto hotel → St. George allow 30min plus parking / check-in; St. George → Niagara allow 2–2.5h; Niagara → Ithaca allow 5.5h with border and Batavia dinner. Long winter day; shorten the falls stop before reducing ten-hour rest.",
           "activities": [
             {
-              "time": "08:00–11:00",
-              "text": "Compact Toronto morning: University of Toronto exterior and Chinatown brunch / downtown streets. This is not a full Toronto day; do not add CN Tower and the aquarium together."
+              "time": "08:00–10:15",
+              "text": "Breakfast / early brunch near the Toronto hotel, then pack and check out. Bring a packed lunch and collect the car before the campus visit."
+            },
+            {
+              "time": "10:15–10:45",
+              "text": "Drive to the University of Toronto St. George campus, park and walk to Nona Macdonald Visitors Centre, 25 King's College Circle. Allow additional traffic / parking time as needed."
+            },
+            {
+              "time": "10:45–11:00",
+              "text": "Target visitor-centre arrival and tour check-in. Registration is not yet open; do not treat this as a booked visit."
             },
             {
               "time": "11:00–13:00",
-              "text": "Drive to the Canadian side of Niagara Falls; traffic may extend the journey."
+              "text": "PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting."
             },
             {
-              "time": "13:00–15:00",
-              "text": "Table Rock viewpoints and conditional Journey Behind the Falls visit. Choose the viewpoints alone if tickets, ice or arrival time prevent both. No February sightseeing boat planned."
+              "time": "13:00–15:30",
+              "text": "Collect the car and drive directly to Table Rock Centre on the Canadian side of Niagara Falls. Eat the packed lunch safely before driving or at a brief stop. Allow 2–2.5 hours including departure / parking buffers; winter delays may extend this."
             },
             {
-              "time": "15:00–20:30",
-              "text": "Cross back to the U.S. via Rainbow Bridge; drive to Ithaca with a warm meal / fuel stop around Batavia."
+              "time": "15:30–16:15",
+              "text": "Short Niagara Falls visit: Table Rock outdoor viewpoints and photographs, weather permitting. Omit Journey Behind the Falls on this revised day; no winter boat cruise. If the campus visit or roads run late, shorten or omit this viewpoint stop."
             },
             {
-              "time": "20:30–21:30",
-              "text": "Hotel check-in and settle in; protect the next morning’s Cornell visit."
+              "time": "16:15–21:45",
+              "text": "Cross back to the U.S. via Rainbow Bridge and drive to Ithaca, with a 30-minute warm meal / fuel stop around Batavia. This 5.5-hour allowance includes an estimated 45–90-minute border queue; queues and winter conditions can exceed it."
+            },
+            {
+              "time": "21:45–22:00",
+              "text": "Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving."
             }
           ],
-          "restWindow": "21:30–07:30",
+          "restWindow": "22:00–08:00",
           "hotel": {
             "name": "Ithaca · family hotel near Cornell",
             "city": "Ithaca",
@@ -528,12 +545,12 @@
           ],
           "practical": [
             {
-              "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
+              "label": "Registration",
+              "text": "PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting."
             },
             {
-              "label": "Booking / timing",
-              "text": "Journey Behind the Falls is year-round, subject to weather restrictions; the Niagara sightseeing cruise is seasonal and is not included in this February plan."
+              "label": "Winter / meals",
+              "text": "Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving."
             }
           ]
         },
@@ -560,6 +577,10 @@
           ],
           "transport": "Ithaca → Washington about 6–7h driving; budget 7.5–8h with Harrisburg break and traffic.",
           "activities": [
+            {
+              "time": "08:00–09:00",
+              "text": "After 22:00–08:00 hotel rest, allow 08:00–09:00 for breakfast, checkout and the short drive from an Ithaca hotel near Cornell. The 09:30 Saturday tour remains unconfirmed; choose lodging only after the tour is confirmed."
+            },
             {
               "time": "09:00–09:30",
               "text": "Cornell parking and tour check-in."
