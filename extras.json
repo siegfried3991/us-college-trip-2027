@@ -623,10 +623,42 @@
   },
   "campusRegistrations": {
     "reportedOn": "2026-12-05",
-    "source": "Family confirmation",
+    "source": "Confirmation emails verified in Gmail and school Outlook on 5 December 2026",
     "registered": [
       "uchicago",
       "bu"
     ]
-  }
+  },
+  "campusConfirmations": [
+    {
+      "school": "UChicago",
+      "day": 4,
+      "when": [
+        "2 Feb 2027 · 09:00–about 11:00 CST",
+        "2027年2月2日 · 09:00–約11:00（中部時間）"
+      ],
+      "place": "Rosenwald Hall · 1101 E 58th Street, Chicago",
+      "arrival": [
+        "Allow at least 30 minutes to park and walk to Rosenwald Hall; check in with the student greeter. 45-minute admissions-officer presentation, then a 60–70-minute student-led tour.",
+        "泊車及步行至Rosenwald Hall最少預留30分鐘，向學生接待員報到。先由招生官主持45分鐘說明會，再由學生帶領60–70分鐘導覽。"
+      ],
+      "directions": "https://collegeadmissions.uchicago.edu/visit/directions-accommodations/location-and-directions",
+      "pdfUrl": "resources/uchicago-confirmation-public.pdf"
+    },
+    {
+      "school": "Boston University",
+      "day": 14,
+      "when": [
+        "12 Feb 2027 · 13:30–15:30 EST",
+        "2027年2月12日 · 13:30–15:30（東部時間）"
+      ],
+      "place": "Admissions Reception Center / Leventhal Visitor Center · 233 Bay State Road, Boston",
+      "arrival": [
+        "Arrive 20–30 minutes early: aim for 13:00–13:10. Allow time to park and locate the visitor center.",
+        "提前20–30分鐘抵達，目標13:00–13:10報到；另預留泊車及尋找訪客中心的時間。"
+      ],
+      "directions": "https://www.bu.edu/admissions/visit-us/campus/directions/",
+      "pdfUrl": "resources/boston-university-confirmation-public.pdf"
+    }
+  ]
 }

@@ -229,7 +229,7 @@
           "date": "2027-02-02",
           "dateLabel": "Tue 02 Feb",
           "title": "University of Chicago → Northwestern → Smithsonian Starstruck",
-          "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–10:45 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (about 60min), 2 February at 09:00. Registration completed by the family, reported 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 10:45–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
+          "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
           "rest": "20:30–06:30",
           "links": [
             {
@@ -259,11 +259,11 @@
               "text": "Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session."
             },
             {
-              "time": "09:00–10:45",
-              "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (about 60min), 2 February at 09:00. Registration completed by the family, reported 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
+              "time": "09:00–11:00",
+              "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
             },
             {
-              "time": "10:45–12:30",
+              "time": "11:00–12:30",
               "text": "Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30."
             },
             {
@@ -1047,7 +1047,7 @@
           "date": "2027-02-12",
           "dateLabel": "Fri 12 Feb",
           "title": "Wellesley + Boston University → Hertz return",
-          "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:30 Warm lunch and drive to BU; allow 45–75 minutes for the transfer plus parking / check-in. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Registration completed by the family, reported 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
+          "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:00 Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
           "rest": "20:30–06:30",
           "links": [
             {
@@ -1078,12 +1078,16 @@
               "text": "Conditional Wellesley guided campus tour / admissions introduction."
             },
             {
-              "time": "11:30–13:30",
-              "text": "Warm lunch and drive to BU; allow 45–75 minutes for the transfer plus parking / check-in."
+              "time": "11:30–13:00",
+              "text": "Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session."
+            },
+            {
+              "time": "13:00–13:30",
+              "text": "BU parking, visitor-center check-in and buffer before the registered information session."
             },
             {
               "time": "13:30–15:30",
-              "text": "REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Registration completed by the family, reported 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions."
+              "text": "REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions."
             },
             {
               "time": "15:30–17:00",
