@@ -1,430 +1,429 @@
 {
-  "checked": "26 October 2026",
-  "fx": 8,
-  "familyBudget": 90000,
-  "travellers": 3,
-  "nights": 14,
-  "hotelOccupancy": "2 adults + one 14-year-old; one shared room",
-  "hotels": [
-    {
-      "name": "Best Western Plus Stovall’s Inn",
-      "city": "Anaheim",
-      "dates": "30 Jan–1 Feb",
-      "room": "Two queen beds",
-      "base": 484,
-      "tax": 0.17,
-      "fixed": 0,
-      "nights": 2,
-      "total": 566.28,
-      "policy": [
-        "Cancel before 28 Jan; pay at property",
-        "1月28日前可取消；到店付款"
-      ],
-      "breakfast": true,
-      "parking": [
-        "Parking extra; confirm current fee",
-        "泊車另計；須確認最新收費"
-      ],
-      "url": "https://www.booking.com/hotel/us/best-western-stovall-s-inn.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-      "routes": "B"
-    },
-    {
-      "name": "Best Western Plus Park Place Inn – Mini Suites",
-      "city": "Anaheim",
-      "dates": "30 Jan–1 Feb",
-      "room": "Two double beds",
-      "base": 678,
-      "tax": 0.17,
-      "fixed": 0,
-      "nights": 2,
-      "total": 793.26,
-      "policy": [
-        "Cancel before 27 Jan; pay at property",
-        "1月27日前可取消；到店付款"
-      ],
-      "breakfast": true,
-      "parking": [
-        "US$30/night parking, separately budgeted",
-        "泊車每晚 US$30，另行預算"
-      ],
-      "url": "https://www.booking.com/hotel/us/best-western-plus-park-place-inn-mini-suites.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-      "routes": "B"
-    },
-    {
-      "name": "Graduate by Hilton Evanston",
-      "city": "Evanston / Chicago",
-      "dates": "1–3 Feb",
-      "room": "Two double beds",
-      "base": 411,
-      "tax": 0.1493,
-      "fixed": 0,
-      "nights": 2,
-      "total": 472.36,
-      "policy": [
-        "Cancel before 27 Jan; pay at property",
-        "1月27日前可取消；到店付款"
-      ],
-      "breakfast": false,
-      "parking": [
-        "US$35/night valet; public garage alternative",
-        "代客泊車每晚 US$35；亦可比較公共停車場"
-      ],
-      "url": "https://www.booking.com/hotel/us/graduate-evanston.html?checkin=2027-02-01&checkout=2027-02-03&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-      "routes": "B"
-    }
-  ],
-  "categories": [
-    {
-      "key": "hotels",
-      "name": [
-        "Hotels · 14 room-nights",
-        "酒店・14 房晚"
-      ],
-      "range": [
-        2631.82,
-        3060.39,
-        3574.68
-      ],
-      "cap": 2500,
-      "note": [
-        "Hilton Boston Logan is booked: HK$3,911.73 for two nights, debit scheduled 7 Feb; not paid yet. This forecast replaces two estimated nights with that total; the other 12 nights remain allowances / researched quotes. No breakfast at Hilton.",
-        "Hilton Boston Logan已訂：兩晚HK$3,911.73，預定2月7日扣款，尚未付款。估算已用此總額取代原先兩晚預留，其餘12晚仍為估算／查詢報價。Hilton不包早餐。"
-      ]
-    },
-    {
-      "key": "hertz",
-      "name": [
-        "Hertz · both rentals",
-        "Hertz・兩段租車"
-      ],
-      "range": [
-        1400,
-        1850,
-        2550
-      ],
-      "cap": 1300,
-      "note": [
-        "Includes an extra US$100–250 allowance (central US$150) to keep the eastern rental until 12 Feb 18:30; this is not a Hertz quote. Reprice rental days, coverage, taxes and toll package before booking. Fuel, tolls and parking separate.",
-        "已加US$100–250預留（中位US$150），把東部租車保留至2月12日18:30，並非Hertz報價。預訂前重新確認租車日數、保障、稅項及路費套餐；油費、路費及泊車另計。"
-      ]
-    },
-    {
-      "key": "domestic",
-      "name": [
-        "California → Chicago flight · 3 people",
-        "加州 → 芝加哥航班・三人"
-      ],
-      "range": [
-        600,
-        750,
-        1000
-      ],
-      "cap": 600,
-      "note": [
-        "One checked bag per person allowed for in the estimate. Exact flights and fares unconfirmed.",
-        "估算已預留每人一件寄艙行李；實際航班及票價未確認。"
-      ]
-    },
-    {
-      "key": "food",
-      "name": [
-        "Meals · 15 US days",
-        "餐飲・15 個美國日"
-      ],
-      "range": [
-        1200,
-        1350,
-        1650
-      ],
-      "cap": 1200,
-      "note": [
-        "US$80–110 per family per day, including meal taxes / ordinary tips. Use included hotel breakfasts, warm Asian meals and casual food; no shopping.",
-        "全家每日 US$80–110，包含餐飲稅及一般小費。利用酒店早餐、熱食亞洲餐及簡便餐飲；不包括購物。"
-      ]
-    },
-    {
-      "key": "activities",
-      "name": [
-        "Admissions & experiences",
-        "門票及體驗"
-      ],
-      "range": [
-        1500,
-        1600,
-        1850
-      ],
-      "cap": 1450,
-      "note": [
-        "Disneyland, one Broadway show, NBC, MSG, Met, UN, island ferry and a planetarium allowance. No helicopter or live-game tickets.",
-        "包含 Disneyland、一場 Broadway、NBC、MSG、Met、UN、上島渡輪及天文館預留；不包括直升機或現場球賽。"
-      ]
-    },
-    {
-      "key": "road",
-      "name": [
-        "Fuel, tolls, parking & taxis",
-        "油費、路費、泊車及的士"
-      ],
-      "range": [
-        750,
-        850,
-        1100
-      ],
-      "cap": 650,
-      "note": [
-        "Includes NYC taxis, Hilton self-parking on 11 Feb (currently US$58/day; billing to confirm) and US$40–70 allowance for BU / Boston parking. Hilton’s free rental-car shuttle and Terminal E walkway replace the two Boston hotel / airport taxis.",
-        "包含紐約的士、11日晚Hilton自行泊車（現行US$58／日，計費待確認）及BU／波士頓泊車US$40–70預留。Hilton免費租車中心接駁及Terminal E有蓋步道取代兩段波士頓酒店／機場的士。"
-      ]
-    },
-    {
-      "key": "other",
-      "name": [
-        "Travel insurance, data & laundry",
-        "旅遊保險、上網及洗衣"
-      ],
-      "range": [
-        150,
-        200,
-        250
-      ],
-      "cap": 150,
-      "note": [
-        "Planning allowance; entry permissions, shopping, souvenirs and any extra Seoul stopover spend excluded. Add these if applicable.",
-        "預算估算；不包括入境證件、購物、紀念品或首爾轉機額外消費，如適用須另加。"
-      ]
-    },
-    {
-      "key": "reserve",
-      "name": [
-        "Unspent contingency",
-        "保留備用金"
-      ],
-      "range": [
-        750,
-        800,
-        850
-      ],
-      "cap": 533,
-      "note": [
-        "Keep available for winter disruption and rate changes; do not spend this on upgrades.",
-        "保留應付冬季延誤及價格變動，勿用於升級消費。"
-      ]
-    }
-  ],
-  "hotelAlternatives": [
-    [
-      "Chicago / Evanston",
-      "Hampton Inn & Suites Chicago-North Shore/Skokie",
-      "https://www.hilton.com/en/hotels/chiskhx-hampton-suites-chicago-north-shore-skokie/",
-      [
-        "Breakfast and parking included; 20–35min planning drive to Northwestern. Date-specific rate not obtained.",
-        "包含早餐及泊車；往 Northwestern 預留 20–35 分鐘開車，未取得指定日期報價。"
-      ]
-    ],
-    [
-      "Ann Arbor",
-      "Hampton Inn Ann Arbor-South",
-      "https://www.hilton.com/en/hotels/arbvwhx-hampton-ann-arbor-south/",
-      [
-        "Breakfast / parking included; budget US$140–190 for a family room including tax, unquoted.",
-        "包含早餐及泊車；全家房間含稅估算 US$140–190，未報價。"
-      ]
-    ],
-    [
-      "Ithaca",
-      "New Park Event Venue & Suites",
-      "https://www.newparkeventvenue.com/book-a-suite",
-      [
-        "Keep one specialty night if affordable; confirm winter operation, three-person occupancy and cleaning fees. Allow US$220–320 all-in, unquoted.",
-        "預算容許可保留一晚特色住宿；須確認冬季營業、三人入住及清潔費。全包估算 US$220–320，未報價。"
-      ]
-    ]
-  ],
-  "harbor": [
-    {
-      "id": "island",
-      "name": [
-        "Statue City Cruises · island visit",
-        "Statue City Cruises・上島參觀"
-      ],
-      "cost": 78,
-      "price": [
-        "US$26 × 3 = US$78 · current published fare",
-        "US$26 × 3 = US$78・現行公布票價"
-      ],
-      "time": [
-        "Sun 7 Feb · 09:00–12:30 excursion",
-        "2月7日週日・09:00–12:30 行程"
-      ],
-      "text": [
-        "The only option here that lands on Liberty Island. Includes island grounds and museum; no Ellis Island stop in this schedule, no crown climb. Best for learning the history.",
-        "本比較中唯一登上 Liberty Island 的選項。包含島上景點及博物館；本行程不前往 Ellis Island，亦不攀登皇冠，最適合深入了解歷史。"
-      ],
-      "source": "https://www.nps.gov/stli/planyourvisit/fees.htm",
-      "stops": [
-        "Midtown West New York",
-        "Battery Park New York",
-        "Madison Square Garden",
-        "30 Rockefeller Plaza"
-      ]
-    },
-    {
-      "id": "free",
-      "name": [
-        "Staten Island Ferry · harbour view",
-        "Staten Island Ferry・海港遠眺"
-      ],
-      "cost": 0,
-      "price": [
-        "Free · no island landing",
-        "免費・不登 Liberty Island"
-      ],
-      "time": [
-        "Sun 7 Feb · 09:00–10:30 return excursion",
-        "2月7日週日・09:00–10:30 來回"
-      ],
-      "text": [
-        "About 25min each crossing plus terminal waiting and reboarding. View the Statue from a distance; then use 10:30–12:15 for Wall Street / Federal Hall exterior and the 9/11 Memorial plaza. Museum not included.",
-        "每程約25分鐘，另計候船及重新登船。從遠處觀看 Statue；10:30–12:15 可選 Wall Street／Federal Hall 外觀及 9/11 Memorial 廣場，不包括博物館。"
-      ],
-      "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
-      "stops": [
-        "Midtown West New York",
-        "Staten Island Ferry Whitehall Terminal",
-        "Wall Street New York",
-        "National September 11 Memorial",
-        "Madison Square Garden"
-      ]
-    },
-    {
-      "id": "cruise",
-      "name": [
-        "Circle Line · Liberty Midtown Cruise",
-        "Circle Line・Liberty Midtown Cruise"
-      ],
-      "cost": 120,
-      "price": [
-        "Estimate US$35–45/person · US$105–135 family",
-        "估算每人 US$35–45・全家 US$105–135"
-      ],
-      "time": [
-        "Sun 7 Feb · target 10:00–11:00 sailing",
-        "2月7日週日・目標10:00–11:00航程"
-      ],
-      "text": [
-        "A narrated skyline / Statue photo cruise from Pier 83, with indoor seating. No island landing. Reserve only if a winter departure returns by 11:15; otherwise choose the island or free ferry. Allow 30–45min boarding buffer.",
-        "由 Pier 83 出發，沿途講解城市天際線及拍攝 Statue，設室內座位，不登島。只選擇可在11:15前返回的冬季班次，另預留30–45分鐘登船；否則選上島或免費渡輪。"
-      ],
-      "source": "https://www.circleline.com/sightseeing-cruises/statue-of-liberty/liberty-cruise",
-      "stops": [
-        "Midtown West New York",
-        "Circle Line Sightseeing Cruises Pier 83",
-        "Madison Square Garden",
-        "30 Rockefeller Plaza"
-      ]
-    },
-    {
-      "id": "heli",
-      "name": [
-        "HeliNY · New Yorker helicopter",
-        "HeliNY・New Yorker 直升機"
-      ],
-      "cost": 912,
-      "price": [
-        "US$304/person · US$912 family before any further tax / extras",
-        "每人 US$304・全家 US$912，其他適用稅項及附加消費另計"
-      ],
-      "time": [
-        "Monday 8 Feb only · conditional 10:00 flight",
-        "只安排2月8日週一・暫定10:00起飛"
-      ],
-      "text": [
-        "Published US$259 + mandatory US$45 facility/fuel per seat; 12–15min in the air, arrive 30min early. No island landing. Manhattan tourist flights do not operate Sunday. This conditional Monday preview keeps Columbia at noon, shortens The Met to one hour and requires a confirmed 16:45 UN tour. Otherwise use a ferry option.",
-        "公布票價每位US$259，加必付US$45設施／燃油費；飛行12–15分鐘，須提前30分鐘到達。不登島，曼哈頓觀光直升機週日不營運。有條件的週一預覽維持中午Columbia，把Met縮短至一小時，並須確認16:45 UN晚場；否則選渡輪。"
-      ],
-      "source": "https://heliny.com/helicopter-tours/the-new-yorker-tour/",
-      "stops": [
-        "Midtown West New York",
-        "Downtown Manhattan Heliport",
-        "Columbia University Visitors Center",
-        "The Met Fifth Avenue",
-        "801 First Avenue New York"
-      ]
-    }
-  ],
-  "sources": [
-    [
-      "Hertz President’s Circle",
-      "https://www.hertz.com/us/en/gold-plus-rewards/gpr-faq"
-    ],
-    [
-      "Hertz additional driver",
-      "https://www.hertz.com/supporthub/topic/additional-driver"
-    ],
-    [
-      "Hertz rental / insurance / one-way terms",
-      "https://www.hertz.com/us/en/rental-qualifications-and-requirements"
-    ],
-    [
-      "Manhattan heliport Sunday restriction",
-      "https://www.nyc.gov/assets/sbs/downloads/pdf/about/dmh-concession-agreement-final_2023-2-15.pdf"
-    ],
-    [
-      "NBC tour prices / timing",
-      "https://www.thetouratnbcstudios.com/faq"
-    ],
-    [
-      "MSG prices / tour access",
-      "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
-    ],
-    [
-      "Wicked official tickets",
-      "https://wickedthemusical.com/tickets/"
-    ],
-    [
-      "Met prices / hours",
-      "https://www.metmuseum.org/plan-your-visit"
-    ],
-    [
-      "Disneyland date-specific tickets",
-      "https://disneyland.disney.go.com/admission/ticket-prices/"
-    ],
-    [
-      "Hilton Boston Logan · walkway, free rental-car shuttle and parking",
-      "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/"
-    ],
-    [
-      "International Spy Museum official visit / hours",
-      "https://www.spymuseum.org/visit/"
-    ],
-    [
-      "Smithsonian Starstruck Chicago official details",
-      "https://smithsonianstarstruck.com/chicago/"
-    ]
-  ],
-  "confirmedHotels": [
-    {
-      "name": "Hilton Boston Logan Airport",
-      "dates": "11–13 Feb 2027",
-      "nights": 2,
-      "amountHKD": 3911.73,
-      "paidHKD": 0,
-      "paymentDate": "2027-02-07",
-      "cancelBefore": "2027-02-09 23:59 (hotel local time)",
-      "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
-      "routes": [
-        "B"
-      ],
-      "room": [
-        "Two queen beds · accessible room with bathtub · three guests",
-        "兩張Queen床・無障礙浴缸房・三位住客"
-      ]
-    }
-  ],
-  "routeNotes": {
-    "B": [
-      "Washington 6–8 Feb, two nights in the same hotel; drive directly to New York on 8 Feb with a Delaware break. New York remains 8–11 Feb. Total remains 14 room-nights. Replacement Washington room / parking prices need a fresh quote; no confirmed savings or new booking.",
-      "華盛頓2月6–8日於同一酒店住兩晚；2月8日經Delaware休息後直接開往紐約。紐約仍為2月8–11日，共14房晚。新增華盛頓一晚及泊車須重新報價；未確認節省金額，亦未新增預訂。"
-    ]
+ "checked": "26 October 2026",
+ "fx": 8,
+ "familyBudget": 90000,
+ "travellers": 3,
+ "nights": 14,
+ "hotelOccupancy": "2 adults + one 14-year-old; one shared room",
+ "hotels": [
+  {
+   "name": "Best Western Plus Stovall’s Inn",
+   "city": "Anaheim",
+   "dates": "30 Jan–1 Feb",
+   "room": "Two queen beds",
+   "base": 484,
+   "tax": 0.17,
+   "fixed": 0,
+   "nights": 2,
+   "total": 566.28,
+   "policy": [
+    "Cancel before 28 Jan; pay at property",
+    "1月28日前可取消；到店付款"
+   ],
+   "breakfast": true,
+   "parking": [
+    "Parking extra; confirm current fee",
+    "泊車另計；須確認最新收費"
+   ],
+   "url": "https://www.booking.com/hotel/us/best-western-stovall-s-inn.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+   "routes": "B"
+  },
+  {
+   "name": "Best Western Plus Park Place Inn – Mini Suites",
+   "city": "Anaheim",
+   "dates": "30 Jan–1 Feb",
+   "room": "Two double beds",
+   "base": 678,
+   "tax": 0.17,
+   "fixed": 0,
+   "nights": 2,
+   "total": 793.26,
+   "policy": [
+    "Cancel before 27 Jan; pay at property",
+    "1月27日前可取消；到店付款"
+   ],
+   "breakfast": true,
+   "parking": [
+    "US$30/night parking, separately budgeted",
+    "泊車每晚 US$30，另行預算"
+   ],
+   "url": "https://www.booking.com/hotel/us/best-western-plus-park-place-inn-mini-suites.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+   "routes": "B"
+  },
+  {
+   "name": "Graduate by Hilton Evanston",
+   "city": "Evanston / Chicago",
+   "dates": "1–3 Feb",
+   "room": "Two double beds",
+   "base": 411,
+   "tax": 0.1493,
+   "fixed": 0,
+   "nights": 2,
+   "total": 472.36,
+   "policy": [
+    "Cancel before 27 Jan; pay at property",
+    "1月27日前可取消；到店付款"
+   ],
+   "breakfast": false,
+   "parking": [
+    "US$35/night valet; public garage alternative",
+    "代客泊車每晚 US$35；亦可比較公共停車場"
+   ],
+   "url": "https://www.booking.com/hotel/us/graduate-evanston.html?checkin=2027-02-01&checkout=2027-02-03&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+   "routes": "B"
   }
+ ],
+ "categories": [
+  {
+   "key": "hotels",
+   "name": [
+    "Hotels · 14 room-nights",
+    "酒店・14 房晚"
+   ],
+   "range": [
+    2631.82,
+    3060.39,
+    3574.68
+   ],
+   "cap": 2500,
+   "note": [
+    "Hilton Boston Logan is booked: HK$3,911.73 for two nights, debit scheduled 7 Feb; not paid yet. This forecast replaces two estimated nights with that total; the other 12 nights remain allowances / researched quotes. No breakfast at Hilton.",
+    "Hilton Boston Logan已訂：兩晚HK$3,911.73，預定2月7日扣款，尚未付款。估算已用此總額取代原先兩晚預留，其餘12晚仍為估算／查詢報價。Hilton不包早餐。"
+   ]
+  },
+  {
+   "key": "hertz",
+   "name": [
+    "Hertz · both rentals",
+    "Hertz・兩段租車"
+   ],
+   "range": [
+    1400,
+    1850,
+    2550
+   ],
+   "cap": 1300,
+   "note": [
+    "Includes an extra US$100–250 allowance (central US$150) to keep the eastern rental until 12 Feb 18:30; this is not a Hertz quote. Reprice rental days, coverage, taxes and toll package before booking. Fuel, tolls and parking separate.",
+    "已加US$100–250預留（中位US$150），把東部租車保留至2月12日18:30，並非Hertz報價。預訂前重新確認租車日數、保障、稅項及路費套餐；油費、路費及泊車另計。"
+   ]
+  },
+  {
+   "key": "domestic",
+   "name": [
+    "California → Chicago flight · 3 people",
+    "加州 → 芝加哥航班・三人"
+   ],
+   "range": [
+    600,
+    750,
+    1000
+   ],
+   "cap": 600,
+   "note": [
+    "One checked bag per person allowed for in the estimate. Exact flights and fares unconfirmed.",
+    "估算已預留每人一件寄艙行李；實際航班及票價未確認。"
+   ]
+  },
+  {
+   "key": "food",
+   "name": [
+    "Meals · 15 US days",
+    "餐飲・15 個美國日"
+   ],
+   "range": [
+    1200,
+    1350,
+    1650
+   ],
+   "cap": 1200,
+   "note": [
+    "US$80–110 per family per day, including meal taxes / ordinary tips. Use included hotel breakfasts, warm Asian meals and casual food; no shopping.",
+    "全家每日 US$80–110，包含餐飲稅及一般小費。利用酒店早餐、熱食亞洲餐及簡便餐飲；不包括購物。"
+   ]
+  },
+  {
+   "key": "activities",
+   "name": [
+    "Admissions & experiences",
+    "門票及體驗"
+   ],
+   "range": [
+    1500,
+    1600,
+    1850
+   ],
+   "cap": 1450,
+   "note": [
+    "Disneyland, one Broadway show, NBC, MSG, Met, UN, island ferry and a planetarium allowance. No helicopter or live-game tickets.",
+    "包含 Disneyland、一場 Broadway、NBC、MSG、Met、UN、上島渡輪及天文館預留；不包括直升機或現場球賽。"
+   ]
+  },
+  {
+   "key": "road",
+   "name": [
+    "Fuel, tolls, parking & taxis",
+    "油費、路費、泊車及的士"
+   ],
+   "range": [
+    750,
+    850,
+    1100
+   ],
+   "cap": 650,
+   "note": [
+    "Includes NYC taxis, Hilton self-parking on 11 Feb (currently US$58/day; billing to confirm) and US$40–70 allowance for BU / Boston parking. Hilton’s free rental-car shuttle and Terminal E walkway replace the two Boston hotel / airport taxis.",
+    "包含紐約的士、11日晚Hilton自行泊車（現行US$58／日，計費待確認）及BU／波士頓泊車US$40–70預留。Hilton免費租車中心接駁及Terminal E有蓋步道取代兩段波士頓酒店／機場的士。"
+   ]
+  },
+  {
+   "key": "other",
+   "name": [
+    "Travel insurance, data & laundry",
+    "旅遊保險、上網及洗衣"
+   ],
+   "range": [
+    150,
+    200,
+    250
+   ],
+   "cap": 150,
+   "note": [
+    "Planning allowance; entry permissions, shopping, souvenirs and any extra Seoul stopover spend excluded. Add these if applicable.",
+    "預算估算；不包括入境證件、購物、紀念品或首爾轉機額外消費，如適用須另加。"
+   ]
+  },
+  {
+   "key": "reserve",
+   "name": [
+    "Unspent contingency",
+    "保留備用金"
+   ],
+   "range": [
+    750,
+    800,
+    850
+   ],
+   "cap": 533,
+   "note": [
+    "Keep available for winter disruption and rate changes; do not spend this on upgrades.",
+    "保留應付冬季延誤及價格變動，勿用於升級消費。"
+   ]
+  }
+ ],
+ "hotelAlternatives": [
+  [
+   "Chicago / Evanston",
+   "Hampton Inn & Suites Chicago-North Shore/Skokie",
+   "https://www.hilton.com/en/hotels/chiskhx-hampton-suites-chicago-north-shore-skokie/",
+   [
+    "Breakfast and parking included; 20–35min planning drive to Northwestern. Date-specific rate not obtained.",
+    "包含早餐及泊車；往 Northwestern 預留 20–35 分鐘開車，未取得指定日期報價。"
+   ]
+  ],
+  [
+   "Ann Arbor",
+   "Hampton Inn Ann Arbor-South",
+   "https://www.hilton.com/en/hotels/arbvwhx-hampton-ann-arbor-south/",
+   [
+    "Breakfast / parking included; budget US$140–190 for a family room including tax, unquoted.",
+    "包含早餐及泊車；全家房間含稅估算 US$140–190，未報價。"
+   ]
+  ],
+  [
+   "Ithaca",
+   "New Park Event Venue & Suites",
+   "https://www.newparkeventvenue.com/book-a-suite",
+   [
+    "Keep one specialty night if affordable; confirm winter operation, three-person occupancy and cleaning fees. Allow US$220–320 all-in, unquoted.",
+    "預算容許可保留一晚特色住宿；須確認冬季營業、三人入住及清潔費。全包估算 US$220–320，未報價。"
+   ]
+  ]
+ ],
+ "harbor": [
+  {
+   "id": "island",
+   "name": [
+    "Statue City Cruises · island visit",
+    "Statue City Cruises・上島參觀"
+   ],
+   "cost": 78,
+   "price": [
+    "US$26 × 3 = US$78 · current published fare",
+    "US$26 × 3 = US$78・現行公布票價"
+   ],
+   "time": [
+    "Sun 7 Feb · 09:15–12:30",
+    "2月7日週日・09:15–12:30"
+   ],
+   "text": [
+    "The only option here that lands on Liberty Island. Includes island grounds and museum; no Ellis Island stop in this schedule, no crown climb. Best for learning the history.",
+    "本比較中唯一登上 Liberty Island 的選項。包含島上景點及博物館；本行程不前往 Ellis Island，亦不攀登皇冠，最適合深入了解歷史。"
+   ],
+   "source": "https://www.nps.gov/stli/planyourvisit/fees.htm",
+   "stops": [
+    "Midtown West New York",
+    "Battery Park New York",
+    "Madison Square Garden",
+    "30 Rockefeller Plaza"
+   ]
+  },
+  {
+   "id": "free",
+   "name": [
+    "Staten Island Ferry · harbour view",
+    "Staten Island Ferry・海港遠眺"
+   ],
+   "cost": 0,
+   "price": [
+    "Free · no island landing",
+    "免費・不登 Liberty Island"
+   ],
+   "time": [
+    "Sun 7 Feb · 09:00–10:30 return excursion",
+    "2月7日週日・09:00–10:30 來回"
+   ],
+   "text": [
+    "About 25min each crossing plus terminal waiting and reboarding. View the Statue from a distance; then use 10:30–12:15 for Wall Street / Federal Hall exterior and the 9/11 Memorial plaza. Museum not included.",
+    "每程約25分鐘，另計候船及重新登船。從遠處觀看 Statue；10:30–12:15 可選 Wall Street／Federal Hall 外觀及 9/11 Memorial 廣場，不包括博物館。"
+   ],
+   "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
+   "stops": [
+    "Midtown West New York",
+    "Staten Island Ferry Whitehall Terminal",
+    "Wall Street New York",
+    "National September 11 Memorial",
+    "Madison Square Garden"
+   ]
+  },
+  {
+   "id": "cruise",
+   "name": [
+    "Circle Line · Liberty Midtown Cruise",
+    "Circle Line・Liberty Midtown Cruise"
+   ],
+   "cost": 120,
+   "price": [
+    "Estimate US$35–45/person · US$105–135 family",
+    "估算每人 US$35–45・全家 US$105–135"
+   ],
+   "time": [
+    "Sun 7 Feb · target 10:00–11:00 sailing",
+    "2月7日週日・目標10:00–11:00航程"
+   ],
+   "text": [
+    "A narrated skyline / Statue photo cruise from Pier 83, with indoor seating. No island landing. Reserve only if a winter departure returns by 11:15; otherwise choose the island or free ferry. Allow 30–45min boarding buffer.",
+    "由 Pier 83 出發，沿途講解城市天際線及拍攝 Statue，設室內座位，不登島。只選擇可在11:15前返回的冬季班次，另預留30–45分鐘登船；否則選上島或免費渡輪。"
+   ],
+   "source": "https://www.circleline.com/sightseeing-cruises/statue-of-liberty/liberty-cruise",
+   "stops": [
+    "Midtown West New York",
+    "Circle Line Sightseeing Cruises Pier 83",
+    "Madison Square Garden",
+    "30 Rockefeller Plaza"
+   ]
+  },
+  {
+   "id": "heli",
+   "name": [
+    "HeliNY · New Yorker helicopter",
+    "HeliNY・New Yorker 直升機"
+   ],
+   "cost": 912,
+   "price": [
+    "US$304/person · US$912 family before any further tax / extras",
+    "每人 US$304・全家 US$912，其他適用稅項及附加消費另計"
+   ],
+   "time": [
+    "Monday 8 Feb only · conditional 10:00 flight",
+    "只安排2月8日週一・暫定10:00起飛"
+   ],
+   "text": [
+    "Monday only. Replaces the UN or Columbia visit. Confirm weather and flight before paying.",
+    "只限週一，取代聯合國或哥倫比亞大學行程。付款前確認天氣及航班。"
+   ],
+   "source": "https://heliny.com/helicopter-tours/the-new-yorker-tour/",
+   "stops": [
+    "Fairfield Inn Times Square South Manhattan",
+    "Downtown Manhattan Heliport",
+    "Scranton PA",
+    "Ithaca NY"
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "Hertz President’s Circle",
+   "https://www.hertz.com/us/en/gold-plus-rewards/gpr-faq"
+  ],
+  [
+   "Hertz additional driver",
+   "https://www.hertz.com/supporthub/topic/additional-driver"
+  ],
+  [
+   "Hertz rental / insurance / one-way terms",
+   "https://www.hertz.com/us/en/rental-qualifications-and-requirements"
+  ],
+  [
+   "Manhattan heliport Sunday restriction",
+   "https://www.nyc.gov/assets/sbs/downloads/pdf/about/dmh-concession-agreement-final_2023-2-15.pdf"
+  ],
+  [
+   "NBC tour prices / timing",
+   "https://www.thetouratnbcstudios.com/faq"
+  ],
+  [
+   "MSG prices / tour access",
+   "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
+  ],
+  [
+   "Wicked official tickets",
+   "https://wickedthemusical.com/tickets/"
+  ],
+  [
+   "Met prices / hours",
+   "https://www.metmuseum.org/plan-your-visit"
+  ],
+  [
+   "Disneyland date-specific tickets",
+   "https://disneyland.disney.go.com/admission/ticket-prices/"
+  ],
+  [
+   "Hilton Boston Logan · walkway, free rental-car shuttle and parking",
+   "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/"
+  ],
+  [
+   "International Spy Museum official visit / hours",
+   "https://www.spymuseum.org/visit/"
+  ],
+  [
+   "Smithsonian Starstruck Chicago official details",
+   "https://smithsonianstarstruck.com/chicago/"
+  ]
+ ],
+ "confirmedHotels": [
+  {
+   "name": "Hilton Boston Logan Airport",
+   "dates": "11–13 Feb 2027",
+   "nights": 2,
+   "amountHKD": 3911.73,
+   "paidHKD": 0,
+   "paymentDate": "2027-02-07",
+   "cancelBefore": "2027-02-09 23:59 (hotel local time)",
+   "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
+   "routes": [
+    "B"
+   ],
+   "room": [
+    "Two queen beds · accessible room with bathtub · three guests",
+    "兩張Queen床・無障礙浴缸房・三位住客"
+   ]
+  }
+ ],
+ "routeNotes": {
+  "B": [
+   "4 Feb Pittsburgh · 5–8 New York · 8 Ithaca · 9 Toronto · 10 Montréal · 11–13 Boston. Reprice rooms, parking and cross-border driving. Budget remains provisional.",
+   "2月4日匹茲堡、5–8日紐約、8日 Ithaca、9日多倫多、10日蒙特利爾、11–13日波士頓。房價、泊車及跨境車費待重估。"
+  ]
+ }
 }

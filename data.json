@@ -1,1322 +1,1189 @@
 {
-  "updated": "2026-11-07",
-  "plans": [
+ "updated": "2026-12-21",
+ "plans": [
+  {
+   "code": "B",
+   "title": "Balanced · Toronto & Niagara",
+   "why": "Drive from Chicago via Pittsburgh to celebrate Lunar New Year in New York, then visit Cornell, Niagara Falls, Toronto, Montréal and Dartmouth before Boston.",
+   "route": "Los Angeles → Chicago / Evanston → Notre Dame → Ann Arbor → Pittsburgh → New York City → Ithaca · Cornell → Niagara Falls → Toronto → Montréal → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
+   "trade": "Winter driving and two border crossings",
+   "days": [
     {
-      "code": "B",
-      "title": "Balanced · Toronto & Niagara",
-      "why": "Toronto and Niagara between Michigan and Cornell, a full Washington day, two full New York days and Wellesley; conditional on compatible guided tours.",
-      "route": "Los Angeles > Chicago / Evanston > Notre Dame > Ann Arbor > Toronto > Niagara Falls > Ithaca · Cornell > Washington, DC > New York City > Hanover · Dartmouth > Boston / Wellesley",
-      "trade": "One domestic flight. Canada variation: Cornell Saturday and Wellesley / BU Friday tours unconfirmed; Toronto is a short visit. Driving times are estimates, not live Maps checks.",
-      "days": [
-        {
-          "day": 0,
-          "date": "2027-01-29",
-          "dateLabel": "Fri 29 Jan",
-          "title": "Hong Kong airport → Seoul overnight flight",
-          "schedule": "29 Jan 20:45–21:55 Travel to HKG and check in; the booked flight departs after midnight on 30 January. 30 Jan 00:55–05:20 KE2012 HKG → ICN. Stay airside for the onward flight. 05:20–14:30 KST 9h10 connection in ICN Terminal 2: breakfast, lounge / airside rest and lunch; allow boarding time.",
-          "rest": "Long-haul rest block on KE017 next segment",
-          "links": [
-            {
-              "label": "Hong Kong International Airport",
-              "url": "https://www.hongkongairport.com/"
-            },
-            {
-              "label": "ICN Terminal 2 transfer",
-              "url": "https://www.airport.kr/"
-            }
-          ],
-          "tags": [
-            "travel"
-          ],
-          "transport": "BOOKED Korean Air KE2012: HKG 30 Jan 00:55 → ICN 05:20 (3h25). Reach HKG on Friday 29 Jan by 21:55. Seoul connection 9h10; KE017 leaves 14:30. All times local.",
-          "activities": [
-            {
-              "time": "29 Jan 20:45–21:55",
-              "text": "Travel to HKG and check in; the booked flight departs after midnight on 30 January."
-            },
-            {
-              "time": "30 Jan 00:55–05:20",
-              "text": "KE2012 HKG → ICN. Stay airside for the onward flight."
-            },
-            {
-              "time": "05:20–14:30 KST",
-              "text": "9h10 connection in ICN Terminal 2: breakfast, lounge / airside rest and lunch; allow boarding time."
-            }
-          ],
-          "restWindow": "Long-haul rest block on KE017 next segment",
-          "hotel": {
-            "name": "In flight / ICN airside rest",
-            "city": "Seoul",
-            "url": null,
-            "status": ""
-          },
-          "pits": []
-        },
-        {
-          "day": 1,
-          "date": "2027-01-30",
-          "dateLabel": "Sat 30 Jan",
-          "title": "Arrive LA · SpaceX → Santa Monica sunset",
-          "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:50 SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour. 11:50–13:15 Drive toward Santa Monica, park and have a warm lunch nearby. 13:15–14:15 Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign. 14:15–15:45 Third Street Promenade shops, then walk toward the beach. 16:00–17:40 Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January. 17:40–18:20 Early warm Chinese / Asian dinner in Downtown Santa Monica. 18:20–20:20 Drive directly to the Anaheim hotel; settle in before 21:00.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "Los Angeles International Airport → SpaceX 1 Rocket Road Hawthorne → Santa Monica Pier → Anaheim California",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Los+Angeles+International+Airport&destination=Anaheim+California&travelmode=driving&waypoints=SpaceX+1+Rocket+Road+Hawthorne%7CSanta+Monica+Pier"
-            },
-            {
-              "label": "Santa Monica Pier → Third Street Promenade Santa Monica → Santa Monica State Beach",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=Santa+Monica+State+Beach&travelmode=walking&waypoints=Third+Street+Promenade+Santa+Monica"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "BOOKED KE017: ICN 30 Jan 14:30 → LAX 30 Jan 08:30, 11h flying. Allow 2–2.5h for entry, bags and rental collection. LAX → SpaceX 15–25min; SpaceX → Santa Monica 35–60min; Santa Monica → Anaheim 75–120min after dinner.",
-          "activities": [
-            {
-              "time": "14:30 KST → 08:30 PST",
-              "text": "KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity."
-            },
-            {
-              "time": "08:30–11:00",
-              "text": "US entry, baggage collection and California rental car."
-            },
-            {
-              "time": "11:00–11:30",
-              "text": "Drive to SpaceX in Hawthorne."
-            },
-            {
-              "time": "11:30–11:50",
-              "text": "SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour."
-            },
-            {
-              "time": "11:50–13:15",
-              "text": "Drive toward Santa Monica, park and have a warm lunch nearby."
-            },
-            {
-              "time": "13:15–14:15",
-              "text": "Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign."
-            },
-            {
-              "time": "14:15–15:45",
-              "text": "Third Street Promenade shops, then walk toward the beach."
-            },
-            {
-              "time": "16:00–17:40",
-              "text": "Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January."
-            },
-            {
-              "time": "17:40–18:20",
-              "text": "Early warm Chinese / Asian dinner in Downtown Santa Monica."
-            },
-            {
-              "time": "18:20–20:20",
-              "text": "Drive directly to the Anaheim hotel; settle in before 21:00."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Best Western Plus Stovall’s Inn",
-            "city": "Anaheim",
-            "url": "https://stovallshotels.com/",
-            "status": "Proposed · not booked; compare dated quote"
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Arrival day",
-              "text": "If immigration or fatigue delays you, omit the SpaceX photo stop first and keep Santa Monica arrival at 13:00–14:00, sunset and the 21:00 hotel-rest start. Eat a warm lunch near the pier; keep beach walking optional."
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "date": "2027-01-31",
-          "dateLabel": "Sun 31 Jan",
-          "title": "Disneyland Park · full day",
-          "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–19:30 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 19:30–20:30 Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start.",
-          "rest": "20:45–06:45",
-          "links": [
-            {
-              "label": "Disneyland Park Anaheim",
-              "url": "https://disneyland.disney.go.com/"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "Stovall’s Inn → Disneyland entrance: budget 20–25min walking each way. Breakfast is included in the quoted room rate; leave the park by 19:30 for the 20:45 rest start.",
-          "activities": [
-            {
-              "time": "08:00–09:30",
-              "text": "Breakfast, park reservation / tickets and walk to the entrance."
-            },
-            {
-              "time": "10:00–19:30",
-              "text": "Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm."
-            },
-            {
-              "time": "19:30–20:30",
-              "text": "Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start."
-            }
-          ],
-          "restWindow": "20:45–06:45",
-          "hotel": {
-            "name": "Best Western Plus Stovall’s Inn",
-            "city": "Anaheim",
-            "url": "https://stovallshotels.com/",
-            "status": "Proposed · not booked; compare dated quote"
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Reserve",
-              "text": "Disneyland needs a valid admission ticket and a park reservation for the same date, subject to the ticket rules. Keep lunch and early dinner inside the park; leave by 19:30 even if later entertainment is offered."
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "date": "2027-02-01",
-          "dateLabel": "Mon 01 Feb",
-          "title": "LA > Chicago",
-          "schedule": "07:00–09:00 PST Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing. 09:00–12:00 Check-in, security and early lunch; target 12:00 nonstop flight, not booked. 12:00 PST → 18:00 CST Fly LAX → ORD; eat during the journey. 18:00–20:30 CST Bags, collect one-way rental car, drive 60–90min to Evanston and check in.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "Anaheim California → Los Angeles International Airport",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Anaheim+California&destination=Los+Angeles+International+Airport&travelmode=driving"
-            },
-            {
-              "label": "Chicago O Hare International Airport → Northwestern University Evanston",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Northwestern+University+Evanston&travelmode=driving"
-            }
-          ],
-          "tags": [
-            "travel"
-          ],
-          "transport": "Anaheim → LAX allow 1.5–2h including rental return; leave 07:00. Target unbooked LAX 12:00 PST → ORD 18:00 CST, about 4h plus 2h clock change. Bags, rental pickup and Evanston drive allow 2–2.5h. Flying is retained because the road journey exceeds ten hours.",
-          "activities": [
-            {
-              "time": "07:00–09:00 PST",
-              "text": "Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing."
-            },
-            {
-              "time": "09:00–12:00",
-              "text": "Check-in, security and early lunch; target 12:00 nonstop flight, not booked."
-            },
-            {
-              "time": "12:00 PST → 18:00 CST",
-              "text": "Fly LAX → ORD; eat during the journey."
-            },
-            {
-              "time": "18:00–20:30 CST",
-              "text": "Bags, collect one-way rental car, drive 60–90min to Evanston and check in."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Graduate Evanston",
-            "city": "Evanston",
-            "url": "https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/",
-            "status": "Suggested"
-          },
-          "pits": []
-        },
-        {
-          "day": 4,
-          "date": "2027-02-02",
-          "dateLabel": "Tue 02 Feb",
-          "title": "University of Chicago → Northwestern → Smithsonian Starstruck",
-          "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
-          "rest": "20:30–06:30",
-          "links": [
-            {
-              "label": "Evanston → University of Chicago → Northwestern → Smithsonian Starstruck → Evanston",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston&destination=Graduate+Evanston&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7C108+West+Germania+Place+Chicago&travelmode=driving"
-            },
-            {
-              "label": "Starstruck official details / tickets",
-              "url": "https://smithsonianstarstruck.com/chicago/"
-            },
-            {
-              "label": "UChicago official tour registration",
-              "url": "https://prospects.uchicago.edu/portal/oncampusinfotours"
-            },
-            {
-              "label": "Northwestern official visits",
-              "url": "https://admissions.northwestern.edu/visit/visit-campus/"
-            }
-          ],
-          "tags": [
-            "schools"
-          ],
-          "transport": "Evanston → UChicago allow 1h45 including parking / check-in; UChicago → Northwestern allow 1h45; Northwestern → Starstruck allow 1h including check-in; Starstruck → Evanston allow 1h15. Driving times are planning allowances. Omit conditional VR if delays would reduce ten-hour rest.",
-          "activities": [
-            {
-              "time": "07:00–08:45",
-              "text": "Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session."
-            },
-            {
-              "time": "09:00–11:00",
-              "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
-            },
-            {
-              "time": "11:00–12:30",
-              "text": "Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30."
-            },
-            {
-              "time": "12:30–14:15",
-              "text": "Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in."
-            },
-            {
-              "time": "14:30–16:30",
-              "text": "Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked."
-            },
-            {
-              "time": "16:30–17:30",
-              "text": "Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in."
-            },
-            {
-              "time": "17:30–18:30",
-              "text": "Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot."
-            },
-            {
-              "time": "18:30–19:45",
-              "text": "Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight."
-            },
-            {
-              "time": "19:45–20:15",
-              "text": "Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure."
-            }
-          ],
-          "restWindow": "20:30–06:30",
-          "hotel": {
-            "name": "Graduate Evanston",
-            "city": "Evanston",
-            "url": "https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/",
-            "status": "Suggested"
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Reserve",
-              "text": "UChicago is registered; follow the confirmation email. Northwestern remains provisional pending a compatible official afternoon tour."
-            },
-            {
-              "label": "Ask on campus",
-              "text": "Ask how biology or economics can connect with Medill, science reporting and undergraduate research; clarify admission by undergraduate school and options for changing schools."
-            },
-            {
-              "label": "If unavailable",
-              "text": "Keep the campus visit, but request an admissions-designated student conversation or an official virtual Q&A before departure; a self-guided walk does not fulfil the guided-tour goal. Do not add a return journey to this city."
-            },
-            {
-              "label": "Reserve",
-              "text": "UChicago: REGISTERED for 2 February at 09:00, as confirmed by the family on 5 December. Northwestern: 2 February is still not selectable on the official calendar checked 5 December; the afternoon visit remains conditional. A private admissions-officer meeting is not confirmed."
-            },
-            {
-              "label": "Ask on campus",
-              "text": "Ask about economics mathematics requirements, biology / chemistry research, the Core curriculum and flexibility to explore subjects. For Columbia, distinguish undergraduate student journalism from its separate graduate journalism school."
-            },
-            {
-              "label": "Starstruck booking",
-              "text": "This is the Smithsonian Astrophysical Observatory / Fever VR experience, not Adler Planetarium. February 2027 dates, language options and ticket total need confirmation. Allow US$120 for three as a planning allowance, not a February quote; avoid booking a later session that cuts hotel rest."
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "date": "2027-02-03",
-          "dateLabel": "Wed 03 Feb",
-          "title": "Chicago → Notre Dame → Ann Arbor",
-          "schedule": "06:30 CT Depart Chicago / Evanston after breakfast. Indiana / Michigan are one hour ahead. 10:00–11:00 ET Notre Dame arrival, campus parking, snack and tour check-in. 11:00–13:00 Target official guided campus visit / admissions session. Use the Basilica / Grotto only if the tour allows time. 13:00–13:30 Quick warm lunch before departure. 13:30–17:30 Drive to Ann Arbor, with a 30-minute Kalamazoo food / comfort stop. 18:00–19:30 Dinner with the family friend if arranged; check in and rest.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "Evanston Illinois → University of Notre Dame → Kalamazoo Mall Michigan → Ann Arbor Michigan",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Evanston+Illinois&destination=Ann+Arbor+Michigan&travelmode=driving&waypoints=University+of+Notre+Dame%7CKalamazoo+Mall+Michigan"
-            },
-            {
-              "label": "Notre Dame official visits",
-              "url": "https://admissions.nd.edu/visit-and-connect/visit-notre-dame/"
-            }
-          ],
-          "tags": [
-            "schools",
-            "travel"
-          ],
-          "transport": "Chicago → Notre Dame 2.5–3h driving + one-hour clock change; Notre Dame → Ann Arbor 3–3.5h + Kalamazoo break.",
-          "activities": [
-            {
-              "time": "06:30 CT",
-              "text": "Depart Chicago / Evanston after breakfast. Indiana / Michigan are one hour ahead."
-            },
-            {
-              "time": "10:00–11:00 ET",
-              "text": "Notre Dame arrival, campus parking, snack and tour check-in."
-            },
-            {
-              "time": "11:00–13:00",
-              "text": "Target official guided campus visit / admissions session. Use the Basilica / Grotto only if the tour allows time."
-            },
-            {
-              "time": "13:00–13:30",
-              "text": "Quick warm lunch before departure."
-            },
-            {
-              "time": "13:30–17:30",
-              "text": "Drive to Ann Arbor, with a 30-minute Kalamazoo food / comfort stop."
-            },
-            {
-              "time": "18:00–19:30",
-              "text": "Dinner with the family friend if arranged; check in and rest."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Ann Arbor · family room near campus",
-            "city": "Ann Arbor",
-            "url": "https://www.destinationannarbor.org/places-to-stay/",
-            "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
-          },
-          "pits": [
-            {
-              "area": "kz",
-              "time": "15:00–15:30 ET"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
-            },
-            {
-              "label": "Tour availability",
-              "text": "Checked 5 December 2026: Notre Dame 3 February is not selectable on the official visit calendar; no tour reservation confirmed."
-            }
-          ]
-        },
-        {
-          "day": 6,
-          "date": "2027-02-04",
-          "dateLabel": "Thu 04 Feb",
-          "title": "Michigan morning → Toronto",
-          "schedule": "09:00–11:00 Target University of Michigan guided tour and admissions introduction. 11:00–11:30 Early lunch; collect passports and the rental documents. 11:30–19:00 Drive via Port Huron–Sarnia to Toronto. Allow border processing, a Sarnia meal / comfort break and Toronto traffic. 19:00–20:00 Chinatown dinner; a short city walk only if arrival is on time.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "University of Michigan Ann Arbor → Blue Water Bridge Port Huron → Sarnia Ontario → Toronto Ontario",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Michigan+Ann+Arbor&destination=Toronto+Ontario&travelmode=driving&waypoints=Blue+Water+Bridge+Port+Huron%7CSarnia+Ontario"
-            },
-            {
-              "label": "Michigan official visits",
-              "url": "https://admissions.umich.edu/explore-visit/visit-campus"
-            }
-          ],
-          "tags": [
-            "schools",
-            "travel"
-          ],
-          "transport": "Ann Arbor → Toronto about 5–6h driving via Blue Water Bridge; add 45–90min border allowance, 30min stop and traffic. Border queues may exceed this allowance.",
-          "activities": [
-            {
-              "time": "09:00–11:00",
-              "text": "Target University of Michigan guided tour and admissions introduction."
-            },
-            {
-              "time": "11:00–11:30",
-              "text": "Early lunch; collect passports and the rental documents."
-            },
-            {
-              "time": "11:30–19:00",
-              "text": "Drive via Port Huron–Sarnia to Toronto. Allow border processing, a Sarnia meal / comfort break and Toronto traffic."
-            },
-            {
-              "time": "19:00–20:00",
-              "text": "Chinatown dinner; a short city walk only if arrival is on time."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Downtown Toronto · Chinatown / waterfront family room",
-            "city": "Toronto",
-            "url": "https://www.destinationtoronto.com/places-to-stay/",
-            "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
-          },
-          "pits": [
-            {
-              "area": "sarnia",
-              "time": "After Canadian border · 30min"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
-            },
-            {
-              "label": "Booking / timing",
-              "text": "Before committing: confirm Hertz ORD permission for a Canadian crossing and whether insurance / premium roadside assistance covers Canada. Check Canadian entry and U.S. re-entry requirements for each traveller. Avoid Highway 407 unless toll billing is confirmed."
-            },
-            {
-              "label": "Tour availability",
-              "text": "Checked 5 December 2026: Michigan advertises tours through April 2027, but 4 February is not selectable. The 09:00 visit remains provisional; no walk-ins."
-            }
-          ]
-        },
-        {
-          "day": 7,
-          "date": "2027-02-05",
-          "dateLabel": "Fri 05 Feb",
-          "title": "Toronto St. George campus → Niagara viewpoints → Ithaca",
-          "schedule": "08:00–10:15 Breakfast / early brunch near the Toronto hotel, then pack and check out. Bring a packed lunch and collect the car before the campus visit. 10:15–10:45 Drive to the University of Toronto St. George campus, park and walk to Nona Macdonald Visitors Centre, 25 King's College Circle. Allow additional traffic / parking time as needed. 10:45–11:00 Target visitor-centre arrival and tour check-in. Registration is not yet open; do not treat this as a booked visit. 11:00–13:00 PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting. 13:00–15:30 Collect the car and drive directly to Table Rock Centre on the Canadian side of Niagara Falls. Eat the packed lunch safely before driving or at a brief stop. Allow 2–2.5 hours including departure / parking buffers; winter delays may extend this. 15:30–16:15 Short Niagara Falls visit: Table Rock outdoor viewpoints and photographs, weather permitting. Omit Journey Behind the Falls on this revised day; no winter boat cruise. If the campus visit or roads run late, shorten or omit this viewpoint stop. 16:15–21:45 Cross back to the U.S. via Rainbow Bridge and drive to Ithaca, with a 30-minute warm meal / fuel stop around Batavia. This 5.5-hour allowance includes an estimated 45–90-minute border queue; queues and winter conditions can exceed it. 21:45–22:00 Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving.",
-          "rest": "22:00–08:00",
-          "links": [
-            {
-              "label": "Toronto hotel → U of T St. George Visitors Centre → Table Rock Centre Niagara Falls",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Downtown+Toronto+Ontario&waypoints=Nona+Macdonald+Visitors+Centre+25+Kings+College+Circle+Toronto&destination=Table+Rock+Centre+Niagara+Falls+Ontario&travelmode=driving"
-            },
-            {
-              "label": "Table Rock Centre Niagara Falls Ontario → Rainbow Bridge Niagara Falls → Batavia New York → Ithaca New York",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Table+Rock+Centre+Niagara+Falls+Ontario&destination=Ithaca+New+York&travelmode=driving&waypoints=Rainbow+Bridge+Niagara+Falls%7CBatavia+New+York"
-            },
-            {
-              "label": "Journey Behind the Falls",
-              "url": "https://www.niagaraparks.com/visit/attractions/journey-behind-the-falls/"
-            },
-            {
-              "label": "U of T St. George 5 February official tour / registration",
-              "url": "https://apply.adm.utoronto.ca/portal/StGeorgeCampusTours?id=c6980394-b9c7-4e4b-ae29-2712e00060f3"
-            }
-          ],
-          "tags": [
-            "schools",
-            "travel"
-          ],
-          "transport": "Toronto hotel → St. George allow 30min plus parking / check-in; St. George → Niagara allow 2–2.5h; Niagara → Ithaca allow 5.5h with border and Batavia dinner. Long winter day; shorten the falls stop before reducing ten-hour rest.",
-          "activities": [
-            {
-              "time": "08:00–10:15",
-              "text": "Breakfast / early brunch near the Toronto hotel, then pack and check out. Bring a packed lunch and collect the car before the campus visit."
-            },
-            {
-              "time": "10:15–10:45",
-              "text": "Drive to the University of Toronto St. George campus, park and walk to Nona Macdonald Visitors Centre, 25 King's College Circle. Allow additional traffic / parking time as needed."
-            },
-            {
-              "time": "10:45–11:00",
-              "text": "Target visitor-centre arrival and tour check-in. Registration is not yet open; do not treat this as a booked visit."
-            },
-            {
-              "time": "11:00–13:00",
-              "text": "PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting."
-            },
-            {
-              "time": "13:00–15:30",
-              "text": "Collect the car and drive directly to Table Rock Centre on the Canadian side of Niagara Falls. Eat the packed lunch safely before driving or at a brief stop. Allow 2–2.5 hours including departure / parking buffers; winter delays may extend this."
-            },
-            {
-              "time": "15:30–16:15",
-              "text": "Short Niagara Falls visit: Table Rock outdoor viewpoints and photographs, weather permitting. Omit Journey Behind the Falls on this revised day; no winter boat cruise. If the campus visit or roads run late, shorten or omit this viewpoint stop."
-            },
-            {
-              "time": "16:15–21:45",
-              "text": "Cross back to the U.S. via Rainbow Bridge and drive to Ithaca, with a 30-minute warm meal / fuel stop around Batavia. This 5.5-hour allowance includes an estimated 45–90-minute border queue; queues and winter conditions can exceed it."
-            },
-            {
-              "time": "21:45–22:00",
-              "text": "Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving."
-            }
-          ],
-          "restWindow": "22:00–08:00",
-          "hotel": {
-            "name": "Ithaca · family hotel near Cornell",
-            "city": "Ithaca",
-            "url": "https://www.visitithaca.com/places-to-stay/",
-            "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
-          },
-          "pits": [
-            {
-              "area": "batavia",
-              "time": "After U.S. border · 30min"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Registration",
-              "text": "PLANNED / UNBOOKED: University of Toronto St. George Campus Tour, led by a current student. Official event lists Friday 5 February 2027, 11:00–13:00 EST. Registration opens six weeks before the tour, calculated as 25 December 2026; opening time is not stated. This is a general campus tour, not a confirmed admissions-officer meeting."
-            },
-            {
-              "label": "Winter / meals",
-              "text": "Check in at the Ithaca hotel and settle in. Protect 22:00–08:00 hotel rest before Cornell. If delays prevent this rest window, the next morning's Cornell tour cannot be assumed feasible; do not compensate with unsafe driving."
-            }
-          ]
-        },
-        {
-          "day": 8,
-          "date": "2027-02-06",
-          "dateLabel": "Sat 06 Feb",
-          "title": "Cornell Saturday → Washington, DC",
-          "schedule": "09:00–09:30 Cornell parking and tour check-in. 09:30–11:30 Conditional Saturday official Cornell guided tour / admissions introduction. This route depends on a suitable released slot. 11:30–12:15 Warm lunch and depart Ithaca. 12:15–20:00 Drive to Washington; stop around Harrisburg for a meal and a short riverfront / Capitol exterior look if daylight and weather allow. 20:00–21:30 Check in, light dinner and wind down.",
-          "rest": "21:30–07:30",
-          "links": [
-            {
-              "label": "Cornell University Ithaca → Pennsylvania State Capitol Harrisburg → Washington DC",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Cornell+University+Ithaca&destination=Washington+DC&travelmode=driving&waypoints=Pennsylvania+State+Capitol+Harrisburg"
-            },
-            {
-              "label": "Cornell official visits",
-              "url": "https://admissions.cornell.edu/visit-and-connect"
-            }
-          ],
-          "tags": [
-            "fun",
-            "travel"
-          ],
-          "transport": "Ithaca → Washington about 6–7h driving; budget 7.5–8h with Harrisburg break and traffic.",
-          "activities": [
-            {
-              "time": "08:00–09:00",
-              "text": "After 22:00–08:00 hotel rest, allow 08:00–09:00 for breakfast, checkout and the short drive from an Ithaca hotel near Cornell. The 09:30 Saturday tour remains unconfirmed; choose lodging only after the tour is confirmed."
-            },
-            {
-              "time": "09:00–09:30",
-              "text": "Cornell parking and tour check-in."
-            },
-            {
-              "time": "09:30–11:30",
-              "text": "Conditional Saturday official Cornell guided tour / admissions introduction. This route depends on a suitable released slot."
-            },
-            {
-              "time": "11:30–12:15",
-              "text": "Warm lunch and depart Ithaca."
-            },
-            {
-              "time": "12:15–20:00",
-              "text": "Drive to Washington; stop around Harrisburg for a meal and a short riverfront / Capitol exterior look if daylight and weather allow."
-            },
-            {
-              "time": "20:00–21:30",
-              "text": "Check in, light dinner and wind down."
-            }
-          ],
-          "restWindow": "21:30–07:30",
-          "hotel": {
-            "name": "Washington, DC · family hotel with parking",
-            "city": "Washington, DC",
-            "url": "https://washington.org/find-dc-listings/hotels",
-            "status": "Suggested · two Washington nights, 6–8 February; unbooked, fresh three-person room and parking quote required."
-          },
-          "pits": [
-            {
-              "area": "harrisburg",
-              "time": "Around 16:00 · 45min"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
-            },
-            {
-              "label": "Booking / timing",
-              "text": "Cornell 6 February Saturday tour is NOT confirmed. If unavailable, this Canada variation cannot meet the guided-tour requirement as written; do not substitute a self-guided walk or book non-refundable hotels first."
-            },
-            {
-              "label": "Tour availability",
-              "text": "Checked 5 December 2026: Cornell lists no events for Saturday 6 February. This is not a confirmed Saturday tour; release timing or alternatives need confirmation."
-            }
-          ]
-        },
-        {
-          "day": 9,
-          "date": "2027-02-07",
-          "dateLabel": "Sun 07 Feb",
-          "title": "Washington highlights + International Spy Museum · second Washington night",
-          "schedule": "07:30–08:00 Breakfast and drive to the White House area; keep the same Washington hotel tonight. 08:00–08:30 White House exterior photographs from public viewing areas; no interior tour. 08:30–09:15 Drive towards the Capitol, park and walk to the public exterior viewpoints. 09:15–09:45 US Capitol exterior photographs; no interior tour in this short visit. 09:45–10:15 Walk through the eastern National Mall towards the Smithsonian and allow entry security. 10:15–12:15 Smithsonian National Air and Space Museum highlights. Reserve free timed entry; a planetarium show fits only if its confirmed time stays within this block. 12:15–13:00 Quick warm lunch and return to the parked car. 13:00–13:30 Transfer to the International Spy Museum, 700 L’Enfant Plaza SW; park and check in for timed entry. 13:30–16:00 International Spy Museum: undercover identity, code-breaking and interactive intelligence exhibits. Reserve a timed general-admission ticket; allow 2.5h. February hours / prices remain to confirm. 16:00–17:00 Return to the same Washington hotel; allow traffic and parking. No intercity drive tonight. 17:00–20:00 Warm Chinese / Asian dinner near the hotel or Chinatown, then pack and relax. Keep ten hours of rest before the New York drive.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "Washington → White House → Capitol → Smithsonian → Spy Museum",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Washington+DC&destination=International+Spy+Museum+Washington+DC&waypoints=White+House+Washington+DC%7CUnited+States+Capitol%7CSmithsonian+National+Air+and+Space+Museum+Washington+DC&travelmode=driving"
-            },
-            {
-              "label": "Spy Museum official tickets / hours",
-              "url": "https://www.spymuseum.org/visit/"
-            },
-            {
-              "label": "Smithsonian timed entry",
-              "url": "https://airandspace.si.edu/visit/museum-dc"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "Local Washington driving and short walks. Smithsonian → Spy Museum allow 30min with parking. Return to the same hotel after the museum; no evening intercity drive.",
-          "activities": [
-            {
-              "time": "07:30–08:00",
-              "text": "Breakfast and drive to the White House area; keep the same Washington hotel tonight."
-            },
-            {
-              "time": "08:00–08:30",
-              "text": "White House exterior photographs from public viewing areas; no interior tour."
-            },
-            {
-              "time": "08:30–09:15",
-              "text": "Drive towards the Capitol, park and walk to the public exterior viewpoints."
-            },
-            {
-              "time": "09:15–09:45",
-              "text": "US Capitol exterior photographs; no interior tour in this short visit."
-            },
-            {
-              "time": "09:45–10:15",
-              "text": "Walk through the eastern National Mall towards the Smithsonian and allow entry security."
-            },
-            {
-              "time": "10:15–12:15",
-              "text": "Smithsonian National Air and Space Museum highlights. Reserve free timed entry; a planetarium show fits only if its confirmed time stays within this block."
-            },
-            {
-              "time": "12:15–13:00",
-              "text": "Quick warm lunch and return to the parked car."
-            },
-            {
-              "time": "13:00–13:30",
-              "text": "Transfer to the International Spy Museum, 700 L’Enfant Plaza SW; park and check in for timed entry."
-            },
-            {
-              "time": "13:30–16:00",
-              "text": "International Spy Museum: undercover identity, code-breaking and interactive intelligence exhibits. Reserve a timed general-admission ticket; allow 2.5h. February hours / prices remain to confirm."
-            },
-            {
-              "time": "16:00–17:00",
-              "text": "Return to the same Washington hotel; allow traffic and parking. No intercity drive tonight."
-            },
-            {
-              "time": "17:00–20:00",
-              "text": "Warm Chinese / Asian dinner near the hotel or Chinatown, then pack and relax. Keep ten hours of rest before the New York drive."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Washington, DC · family hotel with parking",
-            "city": "Washington, DC",
-            "url": "https://washington.org/find-dc-listings/hotels",
-            "status": "Suggested · two Washington nights, 6–8 February; unbooked, fresh three-person room and parking quote required."
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Tickets / budget",
-              "text": "Spy Museum recommends timed tickets; its main galleries usually take 2–3h. Reserve US$150 for the family pending a dated quote. This is a planning allowance; no ticket has been purchased."
-            }
-          ]
-        },
-        {
-          "day": 10,
-          "date": "2027-02-08",
-          "dateLabel": "Mon 08 Feb",
-          "title": "Washington → New York · The Met",
-          "schedule": "07:00–08:00 Breakfast, pack and check out of the Washington hotel; bring snacks and a takeaway lunch. 08:00–11:00 Drive northeast towards the Delaware I-95 service area; this is a travel leg, with no repeat city sightseeing. 11:00–11:30 Warm meal / comfort and fuel stop at a convenient I-95 service area in New Castle County, Delaware; use an earlier stop if needed. 11:30–14:30 Continue directly to the Manhattan hotel. Allow for New Jersey traffic and the Manhattan approach; the full journey window includes the break and buffer. 14:30–15:45 Park, leave luggage and transfer directly to The Met Fifth Avenue with entry security buffer. 15:45–17:00 The Met focused highlights: Egyptian art / Temple of Dendur and Arms and Armor. Monday closing is 17:00; book admission ahead. 17:00–19:30 Return towards the hotel, warm Asian dinner and check-in. No extra sightseeing stop tonight.",
-          "rest": "21:00–07:00",
-          "links": [
-            {
-              "label": "Washington → Delaware service area → Midtown New York",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Washington+DC&destination=Midtown+West+New+York&waypoints=Delaware+Welcome+Center+I-95+Newark+Delaware&travelmode=driving"
-            },
-            {
-              "label": "Midtown New York → The Met Fifth Avenue",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=The+Metropolitan+Museum+of+Art+1000+Fifth+Avenue+New+York&waypoints=&travelmode=driving"
-            },
-            {
-              "label": "The Met admission / hours",
-              "url": "https://www.metmuseum.org/plan-your-visit"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "Washington → Manhattan: plan about 4.5–5.5h driving plus a 30min Delaware break; reserve 08:00–14:30 overall for traffic. These are planning allowances, not a live Maps quote. If winter delays threaten The Met, shorten / omit museum time and preserve rest.",
-          "activities": [
-            {
-              "time": "07:00–08:00",
-              "text": "Breakfast, pack and check out of the Washington hotel; bring snacks and a takeaway lunch."
-            },
-            {
-              "time": "08:00–11:00",
-              "text": "Drive northeast towards the Delaware I-95 service area; this is a travel leg, with no repeat city sightseeing."
-            },
-            {
-              "time": "11:00–11:30",
-              "text": "Warm meal / comfort and fuel stop at a convenient I-95 service area in New Castle County, Delaware; use an earlier stop if needed."
-            },
-            {
-              "time": "11:30–14:30",
-              "text": "Continue directly to the Manhattan hotel. Allow for New Jersey traffic and the Manhattan approach; the full journey window includes the break and buffer."
-            },
-            {
-              "time": "14:30–15:45",
-              "text": "Park, leave luggage and transfer directly to The Met Fifth Avenue with entry security buffer."
-            },
-            {
-              "time": "15:45–17:00",
-              "text": "The Met focused highlights: Egyptian art / Temple of Dendur and Arms and Armor. Monday closing is 17:00; book admission ahead."
-            },
-            {
-              "time": "17:00–19:30",
-              "text": "Return towards the hotel, warm Asian dinner and check-in. No extra sightseeing stop tonight."
-            }
-          ],
-          "restWindow": "21:00–07:00",
-          "hotel": {
-            "name": "Fairfield Inn & Suites Manhattan/Times Square South",
-            "city": "Midtown West New York",
-            "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-08&checkout=2027-02-11&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-            "status": "Proposed · unbooked; 8–11 February needs a fresh quote"
-          },
-          "pits": [
-            {
-              "area": "delaware95",
-              "time": "11:00–11:30 · 30min"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Winter / entry timing",
-              "text": "The Met afternoon is conditional on road conditions and admission availability. If delayed, keep the hotel-rest window and do not repeat a previous city visit. No new hotel or ticket booking has been made."
-            }
-          ]
-        },
-        {
-          "day": 11,
-          "date": "2027-02-09",
-          "dateLabel": "Tue 09 Feb",
-          "title": "NYC: Statue of Liberty · MSG · NBC · Wicked",
-          "schedule": "08:10–08:50 Taxi to Battery Park / Castle Clinton after the ten-hour rest; carry breakfast and snacks. 09:00–12:30 Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking. 12:30–13:10 Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits. 13:10–13:30 MSG ticket / security and check-in buffer before the target tour. 13:30–14:30 Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included. 14:30–15:15 Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early. 15:30–17:00 Target The Tour at NBC Studios; reserve when February tickets open. 17:00–17:45 Warm snack / free buffer after NBC; no repeat Rockefeller shopping. 17:45–18:45 Times Square, warm dinner and Gershwin Theatre entry. 19:00–21:45 Target Wicked evening performance; actual performance / tickets to confirm. 21:45–22:20 Walk / taxi directly back to the proposed Times Square South hotel; allow 25–35min from Gershwin Theatre and keep rest at 22:30.",
-          "rest": "22:30–08:30",
-          "links": [
-            {
-              "label": "Midtown West New York → Battery Park New York → Madison Square Garden → 30 Rockefeller Plaza",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=30+Rockefeller+Plaza&waypoints=Battery+Park+New+York%7CMadison+Square+Garden&travelmode=driving"
-            },
-            {
-              "label": "30 Rockefeller Plaza → Times Square → Gershwin Theatre",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=30+Rockefeller+Plaza&destination=Gershwin+Theatre&travelmode=walking&waypoints=Times+Square"
-            },
-            {
-              "label": "MSG official tour bookings",
-              "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
-            },
-            {
-              "label": "NBC official tour bookings",
-              "url": "https://www.thetouratnbcstudios.com/book"
-            },
-            {
-              "label": "Wicked official calendar / tickets",
-              "url": "https://wickedthemusical.com/tickets/"
-            },
-            {
-              "label": "NBC arrival / booking guidance",
-              "url": "https://www.thetouratnbcstudios.com/faq"
-            },
-            {
-              "label": "Statue City Cruises official tickets",
-              "url": "https://www.cityexperiences.com/new-york/city-cruises/statue/"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "Taxi hotel → Battery Park 35–50min; ferry excursion 3.5h; Battery Park → MSG budget 30–40min. Later transfers follow the existing MSG / NBC / theatre sequence.",
-          "activities": [
-            {
-              "time": "08:10–08:50",
-              "text": "Taxi to Battery Park / Castle Clinton after the ten-hour rest; carry breakfast and snacks."
-            },
-            {
-              "time": "09:00–12:30",
-              "text": "Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking."
-            },
-            {
-              "time": "12:30–13:10",
-              "text": "Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits."
-            },
-            {
-              "time": "13:10–13:30",
-              "text": "MSG ticket / security and check-in buffer before the target tour."
-            },
-            {
-              "time": "13:30–14:30",
-              "text": "Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included."
-            },
-            {
-              "time": "14:30–15:15",
-              "text": "Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early."
-            },
-            {
-              "time": "15:30–17:00",
-              "text": "Target The Tour at NBC Studios; reserve when February tickets open."
-            },
-            {
-              "time": "17:00–17:45",
-              "text": "Warm snack / free buffer after NBC; no repeat Rockefeller shopping."
-            },
-            {
-              "time": "17:45–18:45",
-              "text": "Times Square, warm dinner and Gershwin Theatre entry."
-            },
-            {
-              "time": "19:00–21:45",
-              "text": "Target Wicked evening performance; actual performance / tickets to confirm."
-            },
-            {
-              "time": "21:45–22:20",
-              "text": "Walk / taxi directly back to the proposed Times Square South hotel; allow 25–35min from Gershwin Theatre and keep rest at 22:30."
-            }
-          ],
-          "restWindow": "22:30–08:30",
-          "hotel": {
-            "name": "Fairfield Inn & Suites Manhattan/Times Square South",
-            "city": "Midtown West New York",
-            "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-08&checkout=2027-02-11&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-            "status": "Proposed · unbooked; 8–11 February needs a fresh quote"
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Tickets / timing",
-              "text": "The Met currently lists US$30 per adult and US$17 per student: US$77 for two adults plus Olivia if her student eligibility is accepted; otherwise US$90. MSG, NBC and Wicked are paid, with prices and February slots to confirm before purchase."
-            },
-            {
-              "label": "Book in this order",
-              "text": "Check the actual Wicked performance first, then fit NBC and MSG around it. NBC usually releases tours about one month ahead, lasts 75–90min and recommends arrival 15min early. Do not treat the three target times as confirmed reservations."
-            },
-            {
-              "label": "If slots clash",
-              "text": "Keep The Met and the selected Broadway show. Ask for another same-day MSG or NBC slot before booking; if both cannot fit, one visit remains unresolved. Drop optional shopping first and preserve the 22:30 rest start."
-            },
-            {
-              "label": "Tickets / timing",
-              "text": "Book the ferry, MSG, NBC and Broadway as a compatible set. Do not buy a ferry slot that cannot return to Manhattan by 12:30. If the ferry runs late, the later tour sequence must be rebooked; the island visit cannot be guaranteed against weather."
-            }
-          ]
-        },
-        {
-          "day": 12,
-          "date": "2027-02-10",
-          "dateLabel": "Wed 10 Feb",
-          "title": "NYC: Central Park → Columbia → United Nations → Grand Central",
-          "schedule": "09:30–10:45 Short Central Park morning walk if paths are safe; otherwise a warm cafe near Morningside Heights. The Met is closed today and is scheduled for Monday. 10:45–11:45 Drive / taxi to Columbia and allow campus tour check-in. 12:00–13:00 Conditional Columbia University student-led general campus tour. Advance registration and access approval required; February slot not confirmed. 13:00–13:40 Warm lunch around Broadway / Morningside Heights. 13:40–14:30 Taxi directly to the UN Visitor Check-in Office, 801 First Avenue; allow 50 minutes. 14:30–15:30 UN registration / security: arrive a full 60 minutes before the target tour. Register online in advance; adults bring original government photo ID. 15:30–16:30 Target UN Headquarters standard guided tour. Request Chinese for the family when available; General Assembly / Security Council access depends on meetings. February tour slot not yet confirmed. 16:30–17:30 Walk along East 42nd Street to Grand Central Terminal; enjoy the main concourse, architecture and indoor shops without another sightseeing stop. 17:30–18:00 Walk / taxi directly to Koreatown / Herald Square for dinner, then return to the hotel. 18:00–19:30 Early warm dinner near the hotel; finish sightseeing and prepare for the 06:30 departure.",
-          "rest": "20:00–06:00",
-          "links": [
-            {
-              "label": "Midtown West New York → Central Park New York → Columbia University → United Nations Visitor Check In Office New York → Grand Central Terminal",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=Grand+Central+Terminal&waypoints=Central+Park+New+York%7CColumbia+University%7CUnited+Nations+Visitor+Check+In+Office+New+York&travelmode=driving"
-            },
-            {
-              "label": "UN guided tour booking",
-              "url": "https://www.un.org/en/visit/tour"
-            },
-            {
-              "label": "UN registration / arrival instructions",
-              "url": "https://www.un.org/en/visit/faq"
-            },
-            {
-              "label": "Columbia official campus tour registration",
-              "url": "https://apply.college.columbia.edu/portal/campus_visit"
-            }
-          ],
-          "tags": [
-            "fun"
-          ],
-          "transport": "Local car / taxi and short walks. Return to the hotel by 19:30; rest 20:00–06:00 before the Hanover drive.",
-          "activities": [
-            {
-              "time": "09:30–10:45",
-              "text": "Short Central Park morning walk if paths are safe; otherwise a warm cafe near Morningside Heights. The Met is closed today and is scheduled for Monday."
-            },
-            {
-              "time": "10:45–11:45",
-              "text": "Drive / taxi to Columbia and allow campus tour check-in."
-            },
-            {
-              "time": "12:00–13:00",
-              "text": "Conditional Columbia University student-led general campus tour. Advance registration and access approval required; February slot not confirmed."
-            },
-            {
-              "time": "13:00–13:40",
-              "text": "Warm lunch around Broadway / Morningside Heights."
-            },
-            {
-              "time": "13:40–14:30",
-              "text": "Taxi directly to the UN Visitor Check-in Office, 801 First Avenue; allow 50 minutes."
-            },
-            {
-              "time": "14:30–15:30",
-              "text": "UN registration / security: arrive a full 60 minutes before the target tour. Register online in advance; adults bring original government photo ID."
-            },
-            {
-              "time": "15:30–16:30",
-              "text": "Target UN Headquarters standard guided tour. Request Chinese for the family when available; General Assembly / Security Council access depends on meetings. February tour slot not yet confirmed."
-            },
-            {
-              "time": "16:30–17:30",
-              "text": "Walk along East 42nd Street to Grand Central Terminal; enjoy the main concourse, architecture and indoor shops without another sightseeing stop."
-            },
-            {
-              "time": "17:30–18:00",
-              "text": "Walk / taxi directly to Koreatown / Herald Square for dinner, then return to the hotel."
-            },
-            {
-              "time": "18:00–19:30",
-              "text": "Early warm dinner near the hotel; finish sightseeing and prepare for the 06:30 departure."
-            }
-          ],
-          "restWindow": "20:00–06:00",
-          "hotel": {
-            "name": "Fairfield Inn & Suites Manhattan/Times Square South",
-            "city": "Midtown West New York",
-            "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-08&checkout=2027-02-11&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-            "status": "Proposed · unbooked; 8–11 February needs a fresh quote"
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Reserve",
-              "text": "UChicago is registered. Columbia remains conditional: the official page checked 5 December advertises only mid-September to mid-December tours, with no February booking confirmed. Advance registration is required; no walk-on access. Keep the noon target pending release. A private admissions-officer meeting is not confirmed."
-            },
-            {
-              "label": "If unavailable",
-              "text": "If Columbia does not release a compatible noon tour, keep The Met and the UN, extend the museum visit and omit Columbia. Do not assume campus walk-in access or a private admissions meeting."
-            }
-          ]
-        },
-        {
-          "day": 13,
-          "date": "2027-02-11",
-          "dateLabel": "Thu 11 Feb",
-          "title": "New York → Dartmouth → Boston Hilton",
-          "schedule": "06:30–13:30 Drive to Hanover with a 30-minute warm meal / comfort stop around Brattleboro. Allow tour parking / check-in. 14:00–16:00 Target Dartmouth official guided tour and admissions introduction; arrange alumni contact within this window if possible. 16:00–19:30 Drive to Hilton Boston Logan Airport with a short comfort break; hotel check-in and dinner.",
-          "rest": "21:30–07:30",
-          "links": [
-            {
-              "label": "Midtown West New York → Brattleboro Vermont → Dartmouth College Hanover",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=Dartmouth+College+Hanover&travelmode=driving&waypoints=Brattleboro+Vermont"
-            },
-            {
-              "label": "Dartmouth College Hanover → Hilton Boston Logan Airport",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Dartmouth+College+Hanover&destination=Hilton+Boston+Logan+Airport&travelmode=driving"
-            },
-            {
-              "label": "Dartmouth official visits",
-              "url": "https://admissions.dartmouth.edu/visit"
-            }
-          ],
-          "tags": [
-            "schools",
-            "travel"
-          ],
-          "transport": "NYC → Hanover 5–6h driving + 30min Brattleboro stop; Hanover → Boston 2.5–3h + short break / traffic. Longest driving day: about 8–9h behind the wheel in total.",
-          "activities": [
-            {
-              "time": "06:30–13:30",
-              "text": "Drive to Hanover with a 30-minute warm meal / comfort stop around Brattleboro. Allow tour parking / check-in."
-            },
-            {
-              "time": "14:00–16:00",
-              "text": "Target Dartmouth official guided tour and admissions introduction; arrange alumni contact within this window if possible."
-            },
-            {
-              "time": "16:00–19:30",
-              "text": "Drive to Hilton Boston Logan Airport with a short comfort break; hotel check-in and dinner."
-            }
-          ],
-          "restWindow": "21:30–07:30",
-          "hotel": {
-            "name": "Hilton Boston Logan Airport",
-            "city": "Boston Logan Airport",
-            "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
-            "status": "BOOKED via Trip.com: 11–13 Feb, one room / two nights, two queen beds, maximum three guests. No meals included. Hotel check-in after 16:00. Total HK$3,911.73 including taxes; debit scheduled for 7 Feb 2027, not recorded as paid. Free cancellation before 9 Feb 23:59 hotel local time."
-          },
-          "pits": [
-            {
-              "area": "br",
-              "time": "Late morning · 30min"
-            }
-          ],
-          "practical": [
-            {
-              "label": "Booking / timing",
-              "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
-            },
-            {
-              "label": "Booking / timing",
-              "text": "Dartmouth afternoon slot must be confirmed. A storm or slower roads can invalidate this compressed day; do not replace ten-hour rest with late driving. Hilton is booked 11–13 February."
-            },
-            {
-              "label": "Tour availability",
-              "text": "Checked 5 December 2026: Dartmouth 11 February is not selectable on the official in-person calendar. The 14:00 visit remains provisional."
-            }
-          ]
-        },
-        {
-          "day": 14,
-          "date": "2027-02-12",
-          "dateLabel": "Fri 12 Feb",
-          "title": "Wellesley + Boston University → Hertz return",
-          "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:00 Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
-          "rest": "20:30–06:30",
-          "links": [
-            {
-              "label": "Hilton Boston Logan Airport → Wellesley College → Boston University → Hertz Boston Logan Airport Rental Car Center",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport&destination=Hertz+Boston+Logan+Airport+Rental+Car+Center&travelmode=driving&waypoints=Wellesley+College%7CBoston+University"
-            },
-            {
-              "label": "Wellesley official visits",
-              "url": "https://www.wellesley.edu/admission-aid/visit"
-            },
-            {
-              "label": "BU official visits",
-              "url": "https://www.bu.edu/admissions/visit-us/"
-            }
-          ],
-          "tags": [
-            "schools",
-            "travel"
-          ],
-          "transport": "Keep the car through the Boston campus day. Return at BOS Hertz 12 February 18:30; free Hilton shuttle back, subject to hotel arrangement.",
-          "activities": [
-            {
-              "time": "08:00–09:30",
-              "text": "Drive from the Hilton to Wellesley and complete tour check-in."
-            },
-            {
-              "time": "09:30–11:30",
-              "text": "Conditional Wellesley guided campus tour / admissions introduction."
-            },
-            {
-              "time": "11:30–13:00",
-              "text": "Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session."
-            },
-            {
-              "time": "13:00–13:30",
-              "text": "BU parking, visitor-center check-in and buffer before the registered information session."
-            },
-            {
-              "time": "13:30–15:30",
-              "text": "REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions."
-            },
-            {
-              "time": "15:30–17:00",
-              "text": "Early dinner near BU / Allston; no additional Boston sightseeing assumed."
-            },
-            {
-              "time": "17:00–18:30",
-              "text": "Drive to Logan, refuel and return the Hertz car by 18:30."
-            },
-            {
-              "time": "18:30–19:30",
-              "text": "Request Hilton’s rental-car-centre shuttle and return to the booked hotel."
-            }
-          ],
-          "restWindow": "20:30–06:30",
-          "hotel": {
-            "name": "Hilton Boston Logan Airport",
-            "city": "Boston Logan Airport",
-            "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
-            "status": "BOOKED via Trip.com: 11–13 Feb, one room / two nights, two queen beds, maximum three guests. No meals included. Hotel check-in after 16:00. Total HK$3,911.73 including taxes; debit scheduled for 7 Feb 2027, not recorded as paid. Free cancellation before 9 Feb 23:59 hotel local time."
-          },
-          "pits": [],
-          "practical": [
-            {
-              "label": "Booking / timing",
-              "text": "BU: REGISTERED for 12 February 13:30–15:30, as confirmed by the family on 5 December. Wellesley remains unregistered: its official page says the spring 2027 visit schedule will be posted on 11 December 2026. Keep a compatible morning slot; self-guided visits do not fulfil the guided-tour goal."
-            }
-          ]
-        },
-        {
-          "day": 15,
-          "date": "2027-02-13",
-          "dateLabel": "Sat 13 Feb",
-          "title": "Boston → Seoul · booked return flight",
-          "schedule": "06:30–07:30 EST Finish the protected ten-hour hotel rest, pack and check out. Breakfast is not included; use snacks / breakfast bought the previous evening or eat at the terminal after check-in. 07:30–08:10 Walk from Hilton to Terminal E using the covered airport walkway; allow 20–30min with luggage and keep an extra buffer. Alternatively request the free hotel shuttle. Arrive by 08:10; no rental return or paid airport taxi this morning. 08:10–11:10 Korean Air check-in, bags, security and boarding. 11:10 EST → 16:55 KST +1 day KE092 BOS → ICN; reserve at least ten hours for in-flight rest.",
-          "rest": "10h in-flight rest on KE092",
-          "links": [
-            {
-              "label": "Hilton Boston Logan Airport → Terminal E · covered walkway",
-              "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport+One+Hotel+Drive&destination=Boston+Logan+International+Airport+Terminal+E&travelmode=walking"
-            }
-          ],
-          "tags": [
-            "travel"
-          ],
-          "transport": "BOOKED KE092: BOS 13 Feb 11:10 EST → ICN 14 Feb 16:55 KST, 15h45. Leave Hilton 07:30; covered walkway to Terminal E, allow 20–30min plus buffer, or free hotel shuttle. Arrive by 08:10, three hours before departure.",
-          "activities": [
-            {
-              "time": "06:30–07:30 EST",
-              "text": "Finish the protected ten-hour hotel rest, pack and check out. Breakfast is not included; use snacks / breakfast bought the previous evening or eat at the terminal after check-in."
-            },
-            {
-              "time": "07:30–08:10",
-              "text": "Walk from Hilton to Terminal E using the covered airport walkway; allow 20–30min with luggage and keep an extra buffer. Alternatively request the free hotel shuttle. Arrive by 08:10; no rental return or paid airport taxi this morning."
-            },
-            {
-              "time": "08:10–11:10",
-              "text": "Korean Air check-in, bags, security and boarding."
-            },
-            {
-              "time": "11:10 EST → 16:55 KST +1 day",
-              "text": "KE092 BOS → ICN; reserve at least ten hours for in-flight rest."
-            }
-          ],
-          "restWindow": "10h in-flight rest on KE092",
-          "hotel": {
-            "name": "Overnight Korean Air flight",
-            "city": "In flight",
-            "url": null,
-            "status": ""
-          },
-          "pits": []
-        },
-        {
-          "day": 16,
-          "date": "2027-02-14",
-          "dateLabel": "Sun 14 Feb",
-          "title": "Seoul connection → Hong Kong 23:10",
-          "schedule": "16:55–20:00 KST Arrive ICN Terminal 2; airside transfer, warm meal and boarding. Bags are through-checked according to the booking email. 20:00 KST → 23:10 HKT KE2011 ICN → HKG. After 23:10 HKT Immigration, bags and private car / taxi home; the journey home may finish after midnight.",
-          "rest": "Long-haul rest on KE092, then rest at home",
-          "links": [
-            {
-              "label": "Hong Kong International Airport",
-              "url": "https://www.hongkongairport.com/"
-            }
-          ],
-          "tags": [
-            "travel"
-          ],
-          "transport": "BOOKED: KE092 arrives ICN Terminal 2 at 16:55 on 14 Feb. Connect 3h05, then KE2011 ICN 20:00 KST → HKG 23:10 HKT (4h10). Hong Kong arrival is on Sunday 14 February.",
-          "activities": [
-            {
-              "time": "16:55–20:00 KST",
-              "text": "Arrive ICN Terminal 2; airside transfer, warm meal and boarding. Bags are through-checked according to the booking email."
-            },
-            {
-              "time": "20:00 KST → 23:10 HKT",
-              "text": "KE2011 ICN → HKG."
-            },
-            {
-              "time": "After 23:10 HKT",
-              "text": "Immigration, bags and private car / taxi home; the journey home may finish after midnight."
-            }
-          ],
-          "restWindow": "Long-haul rest on KE092, then rest at home",
-          "hotel": {
-            "name": "Home after airport transfer",
-            "city": "Hong Kong",
-            "url": null,
-            "status": ""
-          },
-          "pits": []
-        }
-      ],
-      "lac": "Wellesley",
-      "domesticFlights": 1
+     "day": 0,
+     "date": "2027-01-29",
+     "dateLabel": "Fri 29 Jan",
+     "title": "Hong Kong airport → Seoul overnight flight",
+     "schedule": "29 Jan 20:45–21:55 Travel to HKG and check in; the booked flight departs after midnight on 30 January. 30 Jan 00:55–05:20 KE2012 HKG → ICN. Stay airside for the onward flight. 05:20–14:30 KST 9h10 connection in ICN Terminal 2: breakfast, lounge / airside rest and lunch; allow boarding time.",
+     "rest": "Long-haul rest block on KE017 next segment",
+     "links": [
+      {
+       "label": "Hong Kong International Airport",
+       "url": "https://www.hongkongairport.com/"
+      },
+      {
+       "label": "ICN Terminal 2 transfer",
+       "url": "https://www.airport.kr/"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "BOOKED Korean Air KE2012: HKG 30 Jan 00:55 → ICN 05:20 (3h25). Reach HKG on Friday 29 Jan by 21:55. Seoul connection 9h10; KE017 leaves 14:30. All times local.",
+     "activities": [
+      {
+       "time": "29 Jan 20:45–21:55",
+       "text": "Travel to HKG and check in; the booked flight departs after midnight on 30 January."
+      },
+      {
+       "time": "30 Jan 00:55–05:20",
+       "text": "KE2012 HKG → ICN. Stay airside for the onward flight."
+      },
+      {
+       "time": "05:20–14:30 KST",
+       "text": "9h10 connection in ICN Terminal 2: breakfast, lounge / airside rest and lunch; allow boarding time."
+      }
+     ],
+     "restWindow": "Long-haul rest block on KE017 next segment",
+     "hotel": {
+      "name": "In flight / ICN airside rest",
+      "city": "Seoul",
+      "url": null,
+      "status": ""
+     },
+     "pits": []
+    },
+    {
+     "day": 1,
+     "date": "2027-01-30",
+     "dateLabel": "Sat 30 Jan",
+     "title": "Arrive LA · SpaceX → Santa Monica sunset",
+     "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:50 SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour. 11:50–13:15 Drive toward Santa Monica, park and have a warm lunch nearby. 13:15–14:15 Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign. 14:15–15:45 Third Street Promenade shops, then walk toward the beach. 16:00–17:40 Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January. 17:40–18:20 Early warm Chinese / Asian dinner in Downtown Santa Monica. 18:20–20:20 Drive directly to the Anaheim hotel; settle in before 21:00.",
+     "rest": "21:00–07:00",
+     "links": [
+      {
+       "label": "Los Angeles International Airport → SpaceX 1 Rocket Road Hawthorne → Santa Monica Pier → Anaheim California",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Los+Angeles+International+Airport&destination=Anaheim+California&travelmode=driving&waypoints=SpaceX+1+Rocket+Road+Hawthorne%7CSanta+Monica+Pier"
+      },
+      {
+       "label": "Santa Monica Pier → Third Street Promenade Santa Monica → Santa Monica State Beach",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=Santa+Monica+State+Beach&travelmode=walking&waypoints=Third+Street+Promenade+Santa+Monica"
+      }
+     ],
+     "tags": [
+      "fun"
+     ],
+     "transport": "BOOKED KE017: ICN 30 Jan 14:30 → LAX 30 Jan 08:30, 11h flying. Allow 2–2.5h for entry, bags and rental collection. LAX → SpaceX 15–25min; SpaceX → Santa Monica 35–60min; Santa Monica → Anaheim 75–120min after dinner.",
+     "activities": [
+      {
+       "time": "14:30 KST → 08:30 PST",
+       "text": "KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity."
+      },
+      {
+       "time": "08:30–11:00",
+       "text": "US entry, baggage collection and California rental car."
+      },
+      {
+       "time": "11:00–11:30",
+       "text": "Drive to SpaceX in Hawthorne."
+      },
+      {
+       "time": "11:30–11:50",
+       "text": "SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour."
+      },
+      {
+       "time": "11:50–13:15",
+       "text": "Drive toward Santa Monica, park and have a warm lunch nearby."
+      },
+      {
+       "time": "13:15–14:15",
+       "text": "Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign."
+      },
+      {
+       "time": "14:15–15:45",
+       "text": "Third Street Promenade shops, then walk toward the beach."
+      },
+      {
+       "time": "16:00–17:40",
+       "text": "Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January."
+      },
+      {
+       "time": "17:40–18:20",
+       "text": "Early warm Chinese / Asian dinner in Downtown Santa Monica."
+      },
+      {
+       "time": "18:20–20:20",
+       "text": "Drive directly to the Anaheim hotel; settle in before 21:00."
+      }
+     ],
+     "restWindow": "21:00–07:00",
+     "hotel": {
+      "name": "Best Western Plus Stovall’s Inn",
+      "city": "Anaheim",
+      "url": "https://stovallshotels.com/",
+      "status": "Proposed · not booked; compare dated quote"
+     },
+     "pits": [],
+     "practical": [
+      {
+       "label": "Arrival day",
+       "text": "If immigration or fatigue delays you, omit the SpaceX photo stop first and keep Santa Monica arrival at 13:00–14:00, sunset and the 21:00 hotel-rest start. Eat a warm lunch near the pier; keep beach walking optional."
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "date": "2027-01-31",
+     "dateLabel": "Sun 31 Jan",
+     "title": "Disneyland Park · full day",
+     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–19:30 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 19:30–20:30 Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start.",
+     "rest": "20:45–06:45",
+     "links": [
+      {
+       "label": "Disneyland Park Anaheim",
+       "url": "https://disneyland.disney.go.com/"
+      }
+     ],
+     "tags": [
+      "fun"
+     ],
+     "transport": "Stovall’s Inn → Disneyland entrance: budget 20–25min walking each way. Breakfast is included in the quoted room rate; leave the park by 19:30 for the 20:45 rest start.",
+     "activities": [
+      {
+       "time": "08:00–09:30",
+       "text": "Breakfast, park reservation / tickets and walk to the entrance."
+      },
+      {
+       "time": "10:00–19:30",
+       "text": "Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm."
+      },
+      {
+       "time": "19:30–20:30",
+       "text": "Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start."
+      }
+     ],
+     "restWindow": "20:45–06:45",
+     "hotel": {
+      "name": "Best Western Plus Stovall’s Inn",
+      "city": "Anaheim",
+      "url": "https://stovallshotels.com/",
+      "status": "Proposed · not booked; compare dated quote"
+     },
+     "pits": [],
+     "practical": [
+      {
+       "label": "Reserve",
+       "text": "Disneyland needs a valid admission ticket and a park reservation for the same date, subject to the ticket rules. Keep lunch and early dinner inside the park; leave by 19:30 even if later entertainment is offered."
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "date": "2027-02-01",
+     "dateLabel": "Mon 01 Feb",
+     "title": "LA > Chicago",
+     "schedule": "07:00–09:00 PST Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing. 09:00–12:00 Check-in, security and early lunch; target 12:00 nonstop flight, not booked. 12:00 PST → 18:00 CST Fly LAX → ORD; eat during the journey. 18:00–20:30 CST Bags, collect one-way rental car, drive 60–90min to Evanston and check in.",
+     "rest": "21:00–07:00",
+     "links": [
+      {
+       "label": "Anaheim California → Los Angeles International Airport",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Anaheim+California&destination=Los+Angeles+International+Airport&travelmode=driving"
+      },
+      {
+       "label": "Chicago O Hare International Airport → Northwestern University Evanston",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Northwestern+University+Evanston&travelmode=driving"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "Anaheim → LAX allow 1.5–2h including rental return; leave 07:00. Target unbooked LAX 12:00 PST → ORD 18:00 CST, about 4h plus 2h clock change. Bags, rental pickup and Evanston drive allow 2–2.5h. Flying is retained because the road journey exceeds ten hours.",
+     "activities": [
+      {
+       "time": "07:00–09:00 PST",
+       "text": "Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing."
+      },
+      {
+       "time": "09:00–12:00",
+       "text": "Check-in, security and early lunch; target 12:00 nonstop flight, not booked."
+      },
+      {
+       "time": "12:00 PST → 18:00 CST",
+       "text": "Fly LAX → ORD; eat during the journey."
+      },
+      {
+       "time": "18:00–20:30 CST",
+       "text": "Bags, collect one-way rental car, drive 60–90min to Evanston and check in."
+      }
+     ],
+     "restWindow": "21:00–07:00",
+     "hotel": {
+      "name": "Graduate Evanston",
+      "city": "Evanston",
+      "url": "https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/",
+      "status": "Suggested"
+     },
+     "pits": []
+    },
+    {
+     "day": 4,
+     "date": "2027-02-02",
+     "dateLabel": "Tue 02 Feb",
+     "title": "University of Chicago → Northwestern → Smithsonian Starstruck",
+     "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
+     "rest": "20:30–06:30",
+     "links": [
+      {
+       "label": "Evanston → University of Chicago → Northwestern → Smithsonian Starstruck → Evanston",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston&destination=Graduate+Evanston&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7C108+West+Germania+Place+Chicago&travelmode=driving"
+      },
+      {
+       "label": "Starstruck official details / tickets",
+       "url": "https://smithsonianstarstruck.com/chicago/"
+      },
+      {
+       "label": "UChicago official tour registration",
+       "url": "https://prospects.uchicago.edu/portal/oncampusinfotours"
+      },
+      {
+       "label": "Northwestern official visits",
+       "url": "https://admissions.northwestern.edu/visit/visit-campus/"
+      }
+     ],
+     "tags": [
+      "schools"
+     ],
+     "transport": "Evanston → UChicago allow 1h45 including parking / check-in; UChicago → Northwestern allow 1h45; Northwestern → Starstruck allow 1h including check-in; Starstruck → Evanston allow 1h15. Driving times are planning allowances. Omit conditional VR if delays would reduce ten-hour rest.",
+     "activities": [
+      {
+       "time": "07:00–08:45",
+       "text": "Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session."
+      },
+      {
+       "time": "09:00–11:00",
+       "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
+      },
+      {
+       "time": "11:00–12:30",
+       "text": "Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30."
+      },
+      {
+       "time": "12:30–14:15",
+       "text": "Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in."
+      },
+      {
+       "time": "14:30–16:30",
+       "text": "Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked."
+      },
+      {
+       "time": "16:30–17:30",
+       "text": "Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in."
+      },
+      {
+       "time": "17:30–18:30",
+       "text": "Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot."
+      },
+      {
+       "time": "18:30–19:45",
+       "text": "Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight."
+      },
+      {
+       "time": "19:45–20:15",
+       "text": "Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure."
+      }
+     ],
+     "restWindow": "20:30–06:30",
+     "hotel": {
+      "name": "Graduate Evanston",
+      "city": "Evanston",
+      "url": "https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/",
+      "status": "Suggested"
+     },
+     "pits": [],
+     "practical": [
+      {
+       "label": "Reserve",
+       "text": "UChicago is registered; follow the confirmation email. Northwestern remains provisional pending a compatible official afternoon tour."
+      },
+      {
+       "label": "Ask on campus",
+       "text": "Ask how biology or economics can connect with Medill, science reporting and undergraduate research; clarify admission by undergraduate school and options for changing schools."
+      },
+      {
+       "label": "If unavailable",
+       "text": "Keep the campus visit, but request an admissions-designated student conversation or an official virtual Q&A before departure; a self-guided walk does not fulfil the guided-tour goal. Do not add a return journey to this city."
+      },
+      {
+       "label": "Reserve",
+       "text": "UChicago: REGISTERED for 2 February at 09:00, as confirmed by the family on 5 December. Northwestern: 2 February is still not selectable on the official calendar checked 5 December; the afternoon visit remains conditional. A private admissions-officer meeting is not confirmed."
+      },
+      {
+       "label": "Ask on campus",
+       "text": "Ask about economics mathematics requirements, biology / chemistry research, the Core curriculum and flexibility to explore subjects. For Columbia, distinguish undergraduate student journalism from its separate graduate journalism school."
+      },
+      {
+       "label": "Starstruck booking",
+       "text": "This is the Smithsonian Astrophysical Observatory / Fever VR experience, not Adler Planetarium. February 2027 dates, language options and ticket total need confirmation. Allow US$120 for three as a planning allowance, not a February quote; avoid booking a later session that cuts hotel rest."
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "date": "2027-02-03",
+     "dateLabel": "Wed 03 Feb",
+     "title": "Chicago → Notre Dame → Ann Arbor",
+     "schedule": "06:30 CT Depart Chicago / Evanston after breakfast. Indiana / Michigan are one hour ahead. 10:00–11:00 ET Notre Dame arrival, campus parking, snack and tour check-in. 11:00–13:00 Target official guided campus visit / admissions session. Use the Basilica / Grotto only if the tour allows time. 13:00–13:30 Quick warm lunch before departure. 13:30–17:30 Drive to Ann Arbor, with a 30-minute Kalamazoo food / comfort stop. 18:00–19:30 Dinner with the family friend if arranged; check in and rest.",
+     "rest": "21:00–07:00",
+     "links": [
+      {
+       "label": "Evanston Illinois → University of Notre Dame → Kalamazoo Mall Michigan → Ann Arbor Michigan",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Evanston+Illinois&destination=Ann+Arbor+Michigan&travelmode=driving&waypoints=University+of+Notre+Dame%7CKalamazoo+Mall+Michigan"
+      },
+      {
+       "label": "Notre Dame official visits",
+       "url": "https://admissions.nd.edu/visit-and-connect/visit-notre-dame/"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "Chicago → Notre Dame 2.5–3h driving + one-hour clock change; Notre Dame → Ann Arbor 3–3.5h + Kalamazoo break.",
+     "activities": [
+      {
+       "time": "06:30 CT",
+       "text": "Depart Chicago / Evanston after breakfast. Indiana / Michigan are one hour ahead."
+      },
+      {
+       "time": "10:00–11:00 ET",
+       "text": "Notre Dame arrival, campus parking, snack and tour check-in."
+      },
+      {
+       "time": "11:00–13:00",
+       "text": "Target official guided campus visit / admissions session. Use the Basilica / Grotto only if the tour allows time."
+      },
+      {
+       "time": "13:00–13:30",
+       "text": "Quick warm lunch before departure."
+      },
+      {
+       "time": "13:30–17:30",
+       "text": "Drive to Ann Arbor, with a 30-minute Kalamazoo food / comfort stop."
+      },
+      {
+       "time": "18:00–19:30",
+       "text": "Dinner with the family friend if arranged; check in and rest."
+      }
+     ],
+     "restWindow": "21:00–07:00",
+     "hotel": {
+      "name": "Ann Arbor · family room near campus",
+      "city": "Ann Arbor",
+      "url": "https://www.destinationannarbor.org/places-to-stay/",
+      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+     },
+     "pits": [
+      {
+       "area": "kz",
+       "time": "15:00–15:30 ET"
+      }
+     ],
+     "practical": [
+      {
+       "label": "Booking / timing",
+       "text": "Every campus time is a target, not a reservation. Preserve ten hours of hotel rest; shorten optional sightseeing if weather, traffic or border queues cause delays."
+      },
+      {
+       "label": "Tour availability",
+       "text": "Checked 5 December 2026: Notre Dame 3 February is not selectable on the official visit calendar; no tour reservation confirmed."
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "date": "2027-02-04",
+     "dateLabel": "Thu 04 Feb",
+     "title": "Michigan → Pittsburgh",
+     "schedule": "09:00–11:00 Michigan campus tour and admissions introduction if available. Confirm before arrival. 11:00–11:45 Early lunch and collect the car. 11:45–14:30 Drive east to Boardman, Ohio. 14:30–15:00 Warm drinks and fuel. 15:00–18:00 Continue to Pittsburgh and check in near campus. 18:00–20:00 Dinner on Forbes Avenue. Pack for tomorrow’s drive.",
+     "rest": "21:00–07:00",
+     "links": [
+      {
+       "label": "University of Michigan Ann Arbor → Boardman OH → Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Michigan+Ann+Arbor&destination=Carnegie+Mellon+University+5000+Forbes+Ave+Pittsburgh+PA&travelmode=driving&waypoints=Boardman+OH"
+      },
+      {
+       "label": "Michigan official visits",
+       "url": "https://admissions.umich.edu/explore-visit/visit-campus"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "Drive about 4h35 plus a break and winter buffer.",
+     "activities": [
+      {
+       "time": "09:00–11:00",
+       "text": "Michigan campus tour and admissions introduction if available. Confirm before arrival."
+      },
+      {
+       "time": "11:00–11:45",
+       "text": "Early lunch and collect the car."
+      },
+      {
+       "time": "11:45–14:30",
+       "text": "Drive east to Boardman, Ohio."
+      },
+      {
+       "time": "14:30–15:00",
+       "text": "Warm drinks and fuel."
+      },
+      {
+       "time": "15:00–18:00",
+       "text": "Continue to Pittsburgh and check in near campus."
+      },
+      {
+       "time": "18:00–20:00",
+       "text": "Dinner on Forbes Avenue. Pack for tomorrow’s drive."
+      }
+     ],
+     "restWindow": "21:00–07:00",
+     "hotel": {
+      "city": "Oakland Pittsburgh PA",
+      "name": "Oakland · near CMU",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20Oakland%20Pittsburgh%20PA",
+      "status": "Suggested · check parking and rates for three"
+     },
+     "pits": [
+      {
+       "area": "Boardman OH",
+       "time": "14:30–15:00"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 7,
+     "date": "2027-02-05",
+     "dateLabel": "Fri 05 Feb",
+     "title": "Carnegie Mellon → New York · Lunar New Year’s Eve",
+     "schedule": "09:30–10:00 Park and check in at CMU, 5000 Forbes Avenue. 10:00–12:15 Target CMU information session and student-led tour. Registration required. Ask about biological sciences, pre-health and economics. 12:15–13:00 Lunch in Oakland and depart. 13:00–17:00 Drive via Bedford with a 20-minute break, then continue to Harrisburg. 17:00–17:45 Early reunion dinner in Harrisburg. 17:45–21:30 Drive to Midtown, park and check in for three nights. If delayed, start Saturday later.",
+     "rest": "22:00–08:00",
+     "links": [
+      {
+       "label": "Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA → Bedford PA → Harrisburg PA → Fairfield Inn Times Square South Manhattan",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Carnegie+Mellon+University+5000+Forbes+Ave+Pittsburgh+PA&destination=Fairfield+Inn+Times+Square+South+Manhattan&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA"
+      },
+      {
+       "label": "CMU · 5 Feb 10:00",
+       "url": "https://admission.cmu.edu/portal/carnegie_mellon_campus_visit?id=65d90e0b-26a6-4643-b57d-23f58b005904"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "About 6h driving plus breaks and Manhattan traffic. Eat before arrival.",
+     "activities": [
+      {
+       "time": "09:30–10:00",
+       "text": "Park and check in at CMU, 5000 Forbes Avenue."
+      },
+      {
+       "time": "10:00–12:15",
+       "text": "Target CMU information session and student-led tour. Registration required. Ask about biological sciences, pre-health and economics."
+      },
+      {
+       "time": "12:15–13:00",
+       "text": "Lunch in Oakland and depart."
+      },
+      {
+       "time": "13:00–17:00",
+       "text": "Drive via Bedford with a 20-minute break, then continue to Harrisburg."
+      },
+      {
+       "time": "17:00–17:45",
+       "text": "Early reunion dinner in Harrisburg."
+      },
+      {
+       "time": "17:45–21:30",
+       "text": "Drive to Midtown, park and check in for three nights. If delayed, start Saturday later."
+      }
+     ],
+     "restWindow": "22:00–08:00",
+     "hotel": {
+      "name": "Fairfield Inn & Suites Manhattan/Times Square South",
+      "city": "Midtown West New York",
+      "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-05&checkout=2027-02-08&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+      "status": "5–8 Feb · three nights, unbooked"
+     },
+     "pits": [
+      {
+       "area": "Bedford PA",
+       "time": "15:00–15:20"
+      },
+      {
+       "area": "Harrisburg PA",
+       "time": "17:00–17:45"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 8,
+     "date": "2027-02-06",
+     "dateLabel": "Sat 06 Feb",
+     "title": "Chinatown New Year festival · The Met · Broadway",
+     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown, then taxi to Fifth Avenue. 14:30–16:45 The Met · Temple of Dendur and European paintings. Short Central Park walk if dry. 16:45–19:00 Return to Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
+     "rest": "22:30–08:30",
+     "links": [
+      {
+       "label": "Fairfield Inn Times Square South Manhattan → Sara D Roosevelt Park Grand Street Manhattan → Metropolitan Museum of Art Fifth Avenue → Times Square → Gershwin Theatre",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=Gershwin+Theatre&travelmode=driving&waypoints=Sara+D+Roosevelt+Park+Grand+Street+Manhattan%7CMetropolitan+Museum+of+Art+Fifth+Avenue%7CTimes+Square"
+      },
+      {
+       "label": "Better Chinatown USA · 6 Feb",
+       "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
+      },
+      {
+       "label": "The Met admission / hours",
+       "url": "https://www.metmuseum.org/plan-your-visit"
+      },
+      {
+       "label": "Wicked official calendar / tickets",
+       "url": "https://wickedthemusical.com/tickets/"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "Leave the car parked. Taxi between neighbourhoods and walk locally.",
+     "activities": [
+      {
+       "time": "09:30–10:30",
+       "text": "Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park."
+      },
+      {
+       "time": "10:30–13:00",
+       "text": "Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving."
+      },
+      {
+       "time": "13:00–14:30",
+       "text": "Dim sum in Chinatown, then taxi to Fifth Avenue."
+      },
+      {
+       "time": "14:30–16:45",
+       "text": "The Met · Temple of Dendur and European paintings. Short Central Park walk if dry."
+      },
+      {
+       "time": "16:45–19:00",
+       "text": "Return to Times Square, early dinner and theatre entry."
+      },
+      {
+       "time": "19:00–22:00",
+       "text": "Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked."
+      },
+      {
+       "time": "22:00–22:30",
+       "text": "Return to the hotel."
+      }
+     ],
+     "restWindow": "22:30–08:30",
+     "hotel": {
+      "name": "Fairfield Inn & Suites Manhattan/Times Square South",
+      "city": "Midtown West New York",
+      "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-05&checkout=2027-02-08&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+      "status": "5–8 Feb · three nights, unbooked"
+     },
+     "pits": [],
+     "practical": []
+    },
+    {
+     "day": 9,
+     "date": "2027-02-07",
+     "dateLabel": "Sun 07 Feb",
+     "title": "Statue of Liberty · MSG · NBC Studios",
+     "schedule": "08:30–09:15 Taxi to Battery Park. Bring breakfast. 09:15–12:30 Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking. 12:30–13:10 Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits. 13:10–13:30 MSG ticket / security and check-in buffer before the target tour. 13:30–14:30 Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included. 14:30–15:15 Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early. 15:30–17:00 Target The Tour at NBC Studios; reserve when February tickets open. 17:00–18:30 Rockefeller Center, FAO Schwarz and Fifth Avenue. 18:30–20:00 Dinner in Koreatown and return to the hotel.",
+     "rest": "21:00–07:00",
+     "links": [
+      {
+       "label": "Midtown West New York → Battery Park New York → Madison Square Garden → 30 Rockefeller Plaza",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=30+Rockefeller+Plaza&waypoints=Battery+Park+New+York%7CMadison+Square+Garden&travelmode=driving"
+      },
+      {
+       "label": "MSG official tour bookings",
+       "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
+      },
+      {
+       "label": "NBC official tour bookings",
+       "url": "https://www.thetouratnbcstudios.com/book"
+      },
+      {
+       "label": "NBC arrival / booking guidance",
+       "url": "https://www.thetouratnbcstudios.com/faq"
+      },
+      {
+       "label": "Statue City Cruises official tickets",
+       "url": "https://www.cityexperiences.com/new-york/city-cruises/statue/"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "Taxi and walking. Drop MSG first if the ferry runs late.",
+     "activities": [
+      {
+       "time": "08:30–09:15",
+       "text": "Taxi to Battery Park. Bring breakfast."
+      },
+      {
+       "time": "09:15–12:30",
+       "text": "Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking."
+      },
+      {
+       "time": "12:30–13:10",
+       "text": "Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits."
+      },
+      {
+       "time": "13:10–13:30",
+       "text": "MSG ticket / security and check-in buffer before the target tour."
+      },
+      {
+       "time": "13:30–14:30",
+       "text": "Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included."
+      },
+      {
+       "time": "14:30–15:15",
+       "text": "Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early."
+      },
+      {
+       "time": "15:30–17:00",
+       "text": "Target The Tour at NBC Studios; reserve when February tickets open."
+      },
+      {
+       "time": "17:00–18:30",
+       "text": "Rockefeller Center, FAO Schwarz and Fifth Avenue."
+      },
+      {
+       "time": "18:30–20:00",
+       "text": "Dinner in Koreatown and return to the hotel."
+      }
+     ],
+     "restWindow": "21:00–07:00",
+     "hotel": {
+      "name": "Fairfield Inn & Suites Manhattan/Times Square South",
+      "city": "Midtown West New York",
+      "url": "https://www.booking.com/hotel/us/fairfield-inn-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-02-05&checkout=2027-02-08&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
+      "status": "5–8 Feb · three nights, unbooked"
+     },
+     "pits": [],
+     "practical": []
+    },
+    {
+     "day": 10,
+     "date": "2027-02-08",
+     "dateLabel": "Mon 08 Feb",
+     "title": "United Nations or Columbia → Ithaca",
+     "schedule": "07:30–09:00 Check out. Brief Grand Central stop if time permits. Reach UN visitor check-in an hour before the tour. 09:00–11:00 UN security and 10:00 guided tour if reserved. Alternative only: Columbia morning campus visit if offered. 11:00–12:00 Collect the car and lunch for the road. 12:00–17:00 Drive to Ithaca with a 30-minute Scranton break. 17:00–20:00 Hotel check-in and dinner at Ithaca Commons.",
+     "rest": "21:30–07:30",
+     "links": [
+      {
+       "label": "Fairfield Inn Times Square South Manhattan → Grand Central Terminal → 801 First Avenue New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=801+First+Avenue+New+York&travelmode=driving&waypoints=Grand+Central+Terminal"
+      },
+      {
+       "label": "801 First Avenue New York → Scranton PA → Ithaca NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York&destination=Ithaca+NY&travelmode=driving&waypoints=Scranton+PA"
+      },
+      {
+       "label": "UN guided tour booking",
+       "url": "https://www.un.org/en/visit/tour"
+      },
+      {
+       "label": "UN registration / arrival instructions",
+       "url": "https://www.un.org/en/visit/faq"
+      },
+      {
+       "label": "Columbia official campus tour registration",
+       "url": "https://apply.college.columbia.edu/portal/campus_visit"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "Allow 4–5 hours by car including a Scranton stop.",
+     "activities": [
+      {
+       "time": "07:30–09:00",
+       "text": "Check out. Brief Grand Central stop if time permits. Reach UN visitor check-in an hour before the tour."
+      },
+      {
+       "time": "09:00–11:00",
+       "text": "UN security and 10:00 guided tour if reserved. Alternative only: Columbia morning campus visit if offered."
+      },
+      {
+       "time": "11:00–12:00",
+       "text": "Collect the car and lunch for the road."
+      },
+      {
+       "time": "12:00–17:00",
+       "text": "Drive to Ithaca with a 30-minute Scranton break."
+      },
+      {
+       "time": "17:00–20:00",
+       "text": "Hotel check-in and dinner at Ithaca Commons."
+      }
+     ],
+     "restWindow": "21:30–07:30",
+     "hotel": {
+      "name": "Ithaca · family hotel near Cornell",
+      "city": "Ithaca",
+      "url": "https://www.visitithaca.com/places-to-stay/",
+      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+     },
+     "pits": [
+      {
+       "area": "Scranton PA",
+       "time": "14:00–14:30"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 11,
+     "date": "2027-02-09",
+     "dateLabel": "Tue 09 Feb",
+     "title": "Cornell → Niagara Falls → Toronto",
+     "schedule": "08:30–10:15 Cornell visitor centre and 09:00 tour target. No confirmed slot. Use a campus walk if unavailable. 10:15–13:15 Drive to Batavia and stop for lunch. 13:15–15:45 Continue via Rainbow Bridge into Canada. Allow for queues and parking. 15:45–16:30 Table Rock viewpoints if paths are safe. Shorten this stop if delayed. 16:30–19:15 Drive into Toronto, park and check in. 19:15–20:45 Chinatown dinner.",
+     "rest": "21:30–07:30",
+     "links": [
+      {
+       "label": "Cornell University Ithaca NY → Batavia NY → Rainbow Bridge Niagara Falls → Table Rock Centre Niagara Falls Ontario → Downtown Toronto Ontario",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Cornell+University+Ithaca+NY&destination=Downtown+Toronto+Ontario&travelmode=driving&waypoints=Batavia+NY%7CRainbow+Bridge+Niagara+Falls%7CTable+Rock+Centre+Niagara+Falls+Ontario"
+      },
+      {
+       "label": "Cornell · 9 Feb",
+       "url": "https://www.cornell.edu/visit/plan/activities/?date=2-9-2027"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "About 5 hours driving plus lunch, border and parking. Verify Canadian entry, US re-entry and Hertz permission before leaving.",
+     "activities": [
+      {
+       "time": "08:30–10:15",
+       "text": "Cornell visitor centre and 09:00 tour target. No confirmed slot. Use a campus walk if unavailable."
+      },
+      {
+       "time": "10:15–13:15",
+       "text": "Drive to Batavia and stop for lunch."
+      },
+      {
+       "time": "13:15–15:45",
+       "text": "Continue via Rainbow Bridge into Canada. Allow for queues and parking."
+      },
+      {
+       "time": "15:45–16:30",
+       "text": "Table Rock viewpoints if paths are safe. Shorten this stop if delayed."
+      },
+      {
+       "time": "16:30–19:15",
+       "text": "Drive into Toronto, park and check in."
+      },
+      {
+       "time": "19:15–20:45",
+       "text": "Chinatown dinner."
+      }
+     ],
+     "restWindow": "21:30–07:30",
+     "hotel": {
+      "name": "Downtown Toronto · Chinatown / waterfront family room",
+      "city": "Toronto",
+      "url": "https://www.destinationtoronto.com/places-to-stay/",
+      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+     },
+     "pits": [
+      {
+       "area": "Batavia NY",
+       "time": "12:45–13:15"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 12,
+     "date": "2027-02-10",
+     "dateLabel": "Wed 10 Feb",
+     "title": "Toronto St. George → Montréal",
+     "schedule": "08:30–11:30 Check out and visit the University of Toronto. Take a guided tour only if it ends by 11:15. Otherwise walk King’s College Circle and University College. 11:30–15:00 Drive to Kingston for a 45-minute lunch break. 15:00–19:00 Continue to Montréal and check in. 19:00–21:00 Place d’Armes, Notre-Dame Basilica exterior and dinner in Old Montréal. Skip the walk in snow.",
+     "rest": "21:30–07:30",
+     "links": [
+      {
+       "label": "Nona Macdonald Visitors Centre Toronto → Kingston Ontario → Old Montreal Quebec",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Nona+Macdonald+Visitors+Centre+Toronto&destination=Old+Montreal+Quebec&travelmode=driving&waypoints=Kingston+Ontario"
+      },
+      {
+       "label": "St. George campus tours",
+       "url": "https://apply.adm.utoronto.ca/portal/StGeorgeCampusTours"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "About 5h30 driving via Highway 401 plus lunch and traffic.",
+     "activities": [
+      {
+       "time": "08:30–11:30",
+       "text": "Check out and visit the University of Toronto. Take a guided tour only if it ends by 11:15. Otherwise walk King’s College Circle and University College."
+      },
+      {
+       "time": "11:30–15:00",
+       "text": "Drive to Kingston for a 45-minute lunch break."
+      },
+      {
+       "time": "15:00–19:00",
+       "text": "Continue to Montréal and check in."
+      },
+      {
+       "time": "19:00–21:00",
+       "text": "Place d’Armes, Notre-Dame Basilica exterior and dinner in Old Montréal. Skip the walk in snow."
+      }
+     ],
+     "restWindow": "21:30–07:30",
+     "hotel": {
+      "city": "Old Montreal Quebec",
+      "name": "Old Montréal · hotel with parking",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20Old%20Montreal%20Quebec",
+      "status": "Suggested · check parking and rates for three"
+     },
+     "pits": [
+      {
+       "area": "Kingston Ontario",
+       "time": "14:15–15:00"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 13,
+     "date": "2027-02-11",
+     "dateLabel": "Thu 11 Feb",
+     "title": "Montréal → Dartmouth → Boston",
+     "schedule": "08:00–10:45 Drive south and clear US immigration en route to Burlington, Vermont. 10:45–11:15 Refreshments and fuel. Adjust to border queues. 11:15–14:00 Continue to Hanover, lunch and campus check-in. 14:00–16:00 Dartmouth guided tour and alumni conversation if arranged. Leave by 16:00. 16:00–20:00 Drive to Hilton Boston Logan Airport, check in and have dinner.",
+     "rest": "21:30–07:30",
+     "links": [
+      {
+       "label": "Old Montreal Quebec → Burlington VT → Dartmouth College Hanover NH",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Old+Montreal+Quebec&destination=Dartmouth+College+Hanover+NH&travelmode=driving&waypoints=Burlington+VT"
+      },
+      {
+       "label": "Dartmouth College Hanover → Hilton Boston Logan Airport",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Dartmouth+College+Hanover&destination=Hilton+Boston+Logan+Airport&travelmode=driving"
+      },
+      {
+       "label": "Dartmouth official visits",
+       "url": "https://admissions.dartmouth.edu/visit"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "About 5h30 driving before border, stops and campus. Notify Dartmouth if delayed.",
+     "activities": [
+      {
+       "time": "08:00–10:45",
+       "text": "Drive south and clear US immigration en route to Burlington, Vermont."
+      },
+      {
+       "time": "10:45–11:15",
+       "text": "Refreshments and fuel. Adjust to border queues."
+      },
+      {
+       "time": "11:15–14:00",
+       "text": "Continue to Hanover, lunch and campus check-in."
+      },
+      {
+       "time": "14:00–16:00",
+       "text": "Dartmouth guided tour and alumni conversation if arranged. Leave by 16:00."
+      },
+      {
+       "time": "16:00–20:00",
+       "text": "Drive to Hilton Boston Logan Airport, check in and have dinner."
+      }
+     ],
+     "restWindow": "21:30–07:30",
+     "hotel": {
+      "name": "Hilton Boston Logan Airport",
+      "city": "Boston Logan Airport",
+      "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
+      "status": "BOOKED via Trip.com: 11–13 Feb, one room / two nights, two queen beds, maximum three guests. No meals included. Hotel check-in after 16:00. Total HK$3,911.73 including taxes; debit scheduled for 7 Feb 2027, not recorded as paid. Free cancellation before 9 Feb 23:59 hotel local time."
+     },
+     "pits": [
+      {
+       "area": "Burlington VT",
+       "time": "10:45–11:15"
+      }
+     ],
+     "practical": []
+    },
+    {
+     "day": 14,
+     "date": "2027-02-12",
+     "dateLabel": "Fri 12 Feb",
+     "title": "Wellesley + Boston University → Hertz return",
+     "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:00 Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
+     "rest": "20:30–06:30",
+     "links": [
+      {
+       "label": "Hilton Boston Logan Airport → Wellesley College → Boston University → Hertz Boston Logan Airport Rental Car Center",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport&destination=Hertz+Boston+Logan+Airport+Rental+Car+Center&travelmode=driving&waypoints=Wellesley+College%7CBoston+University"
+      },
+      {
+       "label": "Wellesley official visits",
+       "url": "https://www.wellesley.edu/admission-aid/visit"
+      },
+      {
+       "label": "BU official visits",
+       "url": "https://www.bu.edu/admissions/visit-us/"
+      }
+     ],
+     "tags": [
+      "schools",
+      "travel"
+     ],
+     "transport": "Keep the car through the Boston campus day. Return at BOS Hertz 12 February 18:30; free Hilton shuttle back, subject to hotel arrangement.",
+     "activities": [
+      {
+       "time": "08:00–09:30",
+       "text": "Drive from the Hilton to Wellesley and complete tour check-in."
+      },
+      {
+       "time": "09:30–11:30",
+       "text": "Conditional Wellesley guided campus tour / admissions introduction."
+      },
+      {
+       "time": "11:30–13:00",
+       "text": "Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session."
+      },
+      {
+       "time": "13:00–13:30",
+       "text": "BU parking, visitor-center check-in and buffer before the registered information session."
+      },
+      {
+       "time": "13:30–15:30",
+       "text": "REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions."
+      },
+      {
+       "time": "15:30–17:00",
+       "text": "Early dinner near BU / Allston; no additional Boston sightseeing assumed."
+      },
+      {
+       "time": "17:00–18:30",
+       "text": "Drive to Logan, refuel and return the Hertz car by 18:30."
+      },
+      {
+       "time": "18:30–19:30",
+       "text": "Request Hilton’s rental-car-centre shuttle and return to the booked hotel."
+      }
+     ],
+     "restWindow": "20:30–06:30",
+     "hotel": {
+      "name": "Hilton Boston Logan Airport",
+      "city": "Boston Logan Airport",
+      "url": "https://www.hilton.com/en/hotels/boslhhh-hilton-boston-logan-airport/",
+      "status": "BOOKED via Trip.com: 11–13 Feb, one room / two nights, two queen beds, maximum three guests. No meals included. Hotel check-in after 16:00. Total HK$3,911.73 including taxes; debit scheduled for 7 Feb 2027, not recorded as paid. Free cancellation before 9 Feb 23:59 hotel local time."
+     },
+     "pits": [],
+     "practical": [
+      {
+       "label": "Booking / timing",
+       "text": "BU: REGISTERED for 12 February 13:30–15:30, as confirmed by the family on 5 December. Wellesley remains unregistered: its official page says the spring 2027 visit schedule will be posted on 11 December 2026. Keep a compatible morning slot; self-guided visits do not fulfil the guided-tour goal."
+      }
+     ]
+    },
+    {
+     "day": 15,
+     "date": "2027-02-13",
+     "dateLabel": "Sat 13 Feb",
+     "title": "Boston → Seoul · booked return flight",
+     "schedule": "06:30–07:30 EST Finish the protected ten-hour hotel rest, pack and check out. Breakfast is not included; use snacks / breakfast bought the previous evening or eat at the terminal after check-in. 07:30–08:10 Walk from Hilton to Terminal E using the covered airport walkway; allow 20–30min with luggage and keep an extra buffer. Alternatively request the free hotel shuttle. Arrive by 08:10; no rental return or paid airport taxi this morning. 08:10–11:10 Korean Air check-in, bags, security and boarding. 11:10 EST → 16:55 KST +1 day KE092 BOS → ICN; reserve at least ten hours for in-flight rest.",
+     "rest": "10h in-flight rest on KE092",
+     "links": [
+      {
+       "label": "Hilton Boston Logan Airport → Terminal E · covered walkway",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport+One+Hotel+Drive&destination=Boston+Logan+International+Airport+Terminal+E&travelmode=walking"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "BOOKED KE092: BOS 13 Feb 11:10 EST → ICN 14 Feb 16:55 KST, 15h45. Leave Hilton 07:30; covered walkway to Terminal E, allow 20–30min plus buffer, or free hotel shuttle. Arrive by 08:10, three hours before departure.",
+     "activities": [
+      {
+       "time": "06:30–07:30 EST",
+       "text": "Finish the protected ten-hour hotel rest, pack and check out. Breakfast is not included; use snacks / breakfast bought the previous evening or eat at the terminal after check-in."
+      },
+      {
+       "time": "07:30–08:10",
+       "text": "Walk from Hilton to Terminal E using the covered airport walkway; allow 20–30min with luggage and keep an extra buffer. Alternatively request the free hotel shuttle. Arrive by 08:10; no rental return or paid airport taxi this morning."
+      },
+      {
+       "time": "08:10–11:10",
+       "text": "Korean Air check-in, bags, security and boarding."
+      },
+      {
+       "time": "11:10 EST → 16:55 KST +1 day",
+       "text": "KE092 BOS → ICN; reserve at least ten hours for in-flight rest."
+      }
+     ],
+     "restWindow": "10h in-flight rest on KE092",
+     "hotel": {
+      "name": "Overnight Korean Air flight",
+      "city": "In flight",
+      "url": null,
+      "status": ""
+     },
+     "pits": []
+    },
+    {
+     "day": 16,
+     "date": "2027-02-14",
+     "dateLabel": "Sun 14 Feb",
+     "title": "Seoul connection → Hong Kong 23:10",
+     "schedule": "16:55–20:00 KST Arrive ICN Terminal 2; airside transfer, warm meal and boarding. Bags are through-checked according to the booking email. 20:00 KST → 23:10 HKT KE2011 ICN → HKG. After 23:10 HKT Immigration, bags and private car / taxi home; the journey home may finish after midnight.",
+     "rest": "Long-haul rest on KE092, then rest at home",
+     "links": [
+      {
+       "label": "Hong Kong International Airport",
+       "url": "https://www.hongkongairport.com/"
+      }
+     ],
+     "tags": [
+      "travel"
+     ],
+     "transport": "BOOKED: KE092 arrives ICN Terminal 2 at 16:55 on 14 Feb. Connect 3h05, then KE2011 ICN 20:00 KST → HKG 23:10 HKT (4h10). Hong Kong arrival is on Sunday 14 February.",
+     "activities": [
+      {
+       "time": "16:55–20:00 KST",
+       "text": "Arrive ICN Terminal 2; airside transfer, warm meal and boarding. Bags are through-checked according to the booking email."
+      },
+      {
+       "time": "20:00 KST → 23:10 HKT",
+       "text": "KE2011 ICN → HKG."
+      },
+      {
+       "time": "After 23:10 HKT",
+       "text": "Immigration, bags and private car / taxi home; the journey home may finish after midnight."
+      }
+     ],
+     "restWindow": "Long-haul rest on KE092, then rest at home",
+     "hotel": {
+      "name": "Home after airport transfer",
+      "city": "Hong Kong",
+      "url": null,
+      "status": ""
+     },
+     "pits": []
     }
-  ],
-  "places": {
-    "LA": [
-      -118.4085,
-      33.9416,
-      "Los Angeles / LAX"
-    ],
-    "Disney": [
-      -117.9189,
-      33.8121,
-      "Disneyland / Anaheim"
-    ],
-    "SpaceX": [
-      -118.3283,
-      33.9207,
-      "SpaceX Hawthorne"
-    ],
-    "UCLA": [
-      -118.4452,
-      34.0689,
-      "UCLA"
-    ],
-    "Santa Monica": [
-      -118.4965,
-      34.0092,
-      "Santa Monica Pier"
-    ],
-    "Chicago": [
-      -87.6298,
-      41.8781,
-      "Chicago / ORD"
-    ],
-    "NU": [
-      -87.6753,
-      42.0565,
-      "Northwestern, Evanston"
-    ],
-    "ND": [
-      -86.2352,
-      41.7052,
-      "Notre Dame"
-    ],
-    "Michigan": [
-      -83.7382,
-      42.2771,
-      "Michigan, Ann Arbor"
-    ],
-    "Cleveland": [
-      -81.6084,
-      41.5043,
-      "Case Western, Cleveland"
-    ],
-    "DC": [
-      -77.0199,
-      38.8882,
-      "Washington / Smithsonian"
-    ],
-    "NYC": [
-      -73.9855,
-      40.758,
-      "New York City"
-    ],
-    "Cornell": [
-      -76.4735,
-      42.4534,
-      "Cornell, Ithaca"
-    ],
-    "Dartmouth": [
-      -72.2887,
-      43.7044,
-      "Dartmouth, Hanover"
-    ],
-    "Amherst": [
-      -72.5185,
-      42.3717,
-      "Amherst College"
-    ],
-    "Williams": [
-      -73.203,
-      42.712,
-      "Williams, Williamstown"
-    ],
-    "Wellesley": [
-      -71.3059,
-      42.2936,
-      "Wellesley College"
-    ],
-    "Boston": [
-      -71.1097,
-      42.3505,
-      "Boston / Boston University"
-    ]
+   ],
+   "lac": "Wellesley",
+   "domesticFlights": 1
   }
+ ],
+ "places": {
+  "LA": [
+   -118.4085,
+   33.9416,
+   "Los Angeles / LAX"
+  ],
+  "Disney": [
+   -117.9189,
+   33.8121,
+   "Disneyland / Anaheim"
+  ],
+  "SpaceX": [
+   -118.3283,
+   33.9207,
+   "SpaceX Hawthorne"
+  ],
+  "UCLA": [
+   -118.4452,
+   34.0689,
+   "UCLA"
+  ],
+  "Santa Monica": [
+   -118.4965,
+   34.0092,
+   "Santa Monica Pier"
+  ],
+  "Chicago": [
+   -87.6298,
+   41.8781,
+   "Chicago / ORD"
+  ],
+  "NU": [
+   -87.6753,
+   42.0565,
+   "Northwestern, Evanston"
+  ],
+  "ND": [
+   -86.2352,
+   41.7052,
+   "Notre Dame"
+  ],
+  "Michigan": [
+   -83.7382,
+   42.2771,
+   "Michigan, Ann Arbor"
+  ],
+  "Cleveland": [
+   -81.6084,
+   41.5043,
+   "Case Western, Cleveland"
+  ],
+  "DC": [
+   -77.0199,
+   38.8882,
+   "Washington / Smithsonian"
+  ],
+  "NYC": [
+   -73.9855,
+   40.758,
+   "New York City"
+  ],
+  "Cornell": [
+   -76.4735,
+   42.4534,
+   "Cornell, Ithaca"
+  ],
+  "Dartmouth": [
+   -72.2887,
+   43.7044,
+   "Dartmouth, Hanover"
+  ],
+  "Amherst": [
+   -72.5185,
+   42.3717,
+   "Amherst College"
+  ],
+  "Williams": [
+   -73.203,
+   42.712,
+   "Williams, Williamstown"
+  ],
+  "Wellesley": [
+   -71.3059,
+   42.2936,
+   "Wellesley College"
+  ],
+  "Boston": [
+   -71.1097,
+   42.3505,
+   "Boston / Boston University"
+  ]
+ }
 }

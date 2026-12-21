@@ -1,684 +1,710 @@
 {
-  "schools": {
-    "northwestern": {
-      "name": "Northwestern University",
-      "usNews": 9,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": "=45",
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://news.northwestern.edu/for-journalists/news-releases/university-media-kit",
-      "qsSource": "https://www.topuniversities.com/universities/northwestern-university",
-      "usNewsVerification": "primary",
-      "id": "northwestern",
-      "city": "Evanston / Chicago",
-      "website": "https://www.northwestern.edu",
-      "zhName": "Northwestern University 西北大學"
-    },
-    "notredame": {
-      "name": "University of Notre Dame",
-      "usNews": 20,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": "=300",
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.wbiw.com/2026/09/23/the-2027-best-national-universities-indiana-institutions-stand-out-in-latest-rankings/",
-      "qsSource": "https://www.topuniversities.com/universities/university-notre-dame",
-      "usNewsVerification": "secondary",
-      "id": "notredame",
-      "city": "Notre Dame / South Bend",
-      "website": "https://www.nd.edu",
-      "zhName": "University of Notre Dame 聖母大學"
-    },
-    "michigan": {
-      "name": "University of Michigan, Ann Arbor",
-      "usNews": 25,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": 51,
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.cbsnews.com/detroit/news/how-michigan-schools-rank-2027-best-national-universities/",
-      "qsSource": "https://www.topuniversities.com/universities/university-michigan-ann-arbor",
-      "usNewsVerification": "secondary",
-      "id": "michigan",
-      "city": "Ann Arbor",
-      "website": "https://www.umich.edu",
-      "zhName": "University of Michigan 密歇根大學"
-    },
-    "cornell": {
-      "name": "Cornell University",
-      "usNews": 14,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": "=16",
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.cornellsun.com/article/2026/09/cornell-slides-to-no-14-in-u-s-news-national-rankings",
-      "qsSource": "https://www.topuniversities.com/universities/cornell-university",
-      "usNewsVerification": "secondary",
-      "id": "cornell",
-      "city": "Ithaca",
-      "website": "https://www.cornell.edu",
-      "zhName": "Cornell University 康奈爾大學"
-    },
-    "dartmouth": {
-      "name": "Dartmouth College",
-      "usNews": 12,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": "=270",
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2027-college-rankings",
-      "qsSource": "https://www.topuniversities.com/universities/dartmouth-college",
-      "usNewsVerification": "secondary",
-      "id": "dartmouth",
-      "city": "Hanover",
-      "website": "https://www.dartmouth.edu",
-      "zhName": "Dartmouth College 達特茅斯學院"
-    },
-    "bu": {
-      "name": "Boston University",
-      "usNews": 34,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": 94,
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.bu.edu/articles/2026/boston-university-achieves-highest-ever-ranking-from-u-s-news-world-report/",
-      "qsSource": "https://www.topuniversities.com/universities/boston-university",
-      "usNewsVerification": "primary",
-      "id": "bu",
-      "city": "Boston",
-      "website": "https://www.bu.edu",
-      "zhName": "Boston University 波士頓大學"
-    },
-    "wellesley": {
-      "name": "Wellesley College",
-      "usNews": 10,
-      "usNewsCategory": "National Liberal Arts Colleges",
-      "usNewsEdition": 2027,
-      "qs": null,
-      "qsEdition": 2027,
-      "qsStatus": "No overall WUR rank shown in official QS profile",
-      "usNewsSource": "https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2027-college-rankings",
-      "qsSource": "https://www.topuniversities.com/universities/wellesley-college",
-      "usNewsVerification": "secondary",
-      "id": "wellesley",
-      "city": "Wellesley / Boston",
-      "website": "https://www.wellesley.edu",
-      "zhName": "Wellesley College 韋爾斯利學院"
-    },
-    "uchicago": {
-      "id": "uchicago",
-      "name": "University of Chicago",
-      "zhName": "芝加哥 University of Chicago 芝加哥大學",
-      "city": "Chicago",
-      "usNews": 9,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": 24,
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://chicagomaroon.com/53794/news/uchicago-falls-to-no-9-in-2027-u-s-news-national-universities-ranking/",
-      "qsSource": "https://www.topuniversities.com/universities/university-chicago",
-      "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
-      "website": "https://www.uchicago.edu/"
-    },
-    "columbia": {
-      "id": "columbia",
-      "name": "Columbia University",
-      "zhName": "紐約 Columbia University 哥倫比亞大學",
-      "city": "New York City",
-      "usNews": 12,
-      "usNewsCategory": "National Universities",
-      "usNewsEdition": 2027,
-      "qs": "=43",
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "usNewsSource": "https://www.cornellsun.com/article/2026/09/cornell-slides-to-no-14-in-u-s-news-national-rankings",
-      "qsSource": "https://www.topuniversities.com/universities/columbia-university",
-      "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
-      "website": "https://www.columbia.edu/"
-    },
-    "toronto": {
-      "id": "toronto",
-      "name": "University of Toronto · St. George Campus",
-      "zhName": "多倫多 University of Toronto · St. George校區",
-      "city": "Toronto",
-      "website": "https://future.utoronto.ca/visit",
-      "usNews": null,
-      "usNewsCategory": "Outside US national university ranking",
-      "usNewsEdition": 2027,
-      "usNewsSource": "https://www.utoronto.ca/about-u-of-t/quick-facts",
-      "qs": 32,
-      "qsEdition": 2027,
-      "qsStatus": "ranked",
-      "qsSource": "https://www.topuniversities.com/universities/university-toronto"
-    }
+ "schools": {
+  "northwestern": {
+   "name": "Northwestern University",
+   "usNews": 9,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": "=45",
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://news.northwestern.edu/for-journalists/news-releases/university-media-kit",
+   "qsSource": "https://www.topuniversities.com/universities/northwestern-university",
+   "usNewsVerification": "primary",
+   "id": "northwestern",
+   "city": "Evanston / Chicago",
+   "website": "https://www.northwestern.edu",
+   "zhName": "Northwestern University 西北大學"
   },
-  "plans": {
-    "B": {
-      "visits": [
-        {
-          "id": "uchicago",
-          "day": 4,
-          "kind": "registered"
-        },
-        {
-          "id": "northwestern",
-          "day": 4,
-          "kind": "target"
-        },
-        {
-          "id": "notredame",
-          "day": 5,
-          "kind": "target"
-        },
-        {
-          "id": "michigan",
-          "day": 6,
-          "kind": "target"
-        },
-        {
-          "id": "toronto",
-          "day": 7,
-          "kind": "conditional"
-        },
-        {
-          "id": "cornell",
-          "day": 8,
-          "kind": "target"
-        },
-        {
-          "id": "columbia",
-          "day": 12,
-          "kind": "conditional"
-        },
-        {
-          "id": "dartmouth",
-          "day": 13,
-          "kind": "target"
-        },
-        {
-          "id": "wellesley",
-          "day": 14,
-          "kind": "target"
-        },
-        {
-          "id": "bu",
-          "day": 14,
-          "kind": "registered"
-        }
-      ],
-      "overview": [
-        {
-          "key": "LA",
-          "label": "Los Angeles",
-          "zhLabel": "洛杉磯",
-          "coords": [
-            -118.25,
-            34.05
-          ],
-          "days": "D1–2",
-          "mode": ""
-        },
-        {
-          "key": "Chicago",
-          "label": "Chicago / Evanston",
-          "zhLabel": "芝加哥／Evanston",
-          "coords": [
-            -87.67,
-            42.05
-          ],
-          "days": "D3–4",
-          "mode": "flight"
-        },
-        {
-          "key": "Notre Dame",
-          "label": "Notre Dame",
-          "zhLabel": "Notre Dame",
-          "coords": [
-            -86.24,
-            41.7
-          ],
-          "days": "D5",
-          "mode": "drive"
-        },
-        {
-          "key": "Ann Arbor",
-          "label": "Ann Arbor",
-          "zhLabel": "Ann Arbor",
-          "coords": [
-            -83.74,
-            42.28
-          ],
-          "days": "D5–6",
-          "mode": "drive"
-        },
-        {
-          "key": "Toronto",
-          "label": "Toronto · U of T St. George",
-          "zhLabel": "多倫多 · U of T St. George",
-          "coords": [
-            -79.38,
-            43.65
-          ],
-          "days": "D6–7",
-          "mode": "drive"
-        },
-        {
-          "key": "Niagara",
-          "label": "Niagara Falls",
-          "zhLabel": "Niagara Falls",
-          "coords": [
-            -79.08,
-            43.08
-          ],
-          "days": "D7",
-          "mode": "drive"
-        },
-        {
-          "key": "Ithaca",
-          "label": "Ithaca · Cornell",
-          "zhLabel": "Ithaca・Cornell",
-          "coords": [
-            -76.5,
-            42.44
-          ],
-          "days": "D7–8",
-          "mode": "drive"
-        },
-        {
-          "key": "Washington",
-          "label": "Washington, DC",
-          "zhLabel": "華盛頓",
-          "coords": [
-            -77.04,
-            38.9
-          ],
-          "days": "D8–10",
-          "mode": "drive"
-        },
-        {
-          "key": "NYC",
-          "label": "New York City",
-          "zhLabel": "紐約",
-          "coords": [
-            -73.99,
-            40.75
-          ],
-          "days": "D10–13",
-          "mode": "drive"
-        },
-        {
-          "key": "Hanover",
-          "label": "Hanover · Dartmouth",
-          "zhLabel": "Hanover・Dartmouth",
-          "coords": [
-            -72.29,
-            43.7
-          ],
-          "days": "D13",
-          "mode": "drive"
-        },
-        {
-          "key": "Boston",
-          "label": "Boston / Wellesley · Hilton Logan",
-          "zhLabel": "波士頓／Wellesley・Hilton Logan",
-          "coords": [
-            -71.06,
-            42.36
-          ],
-          "days": "D13–15",
-          "mode": "drive"
-        }
-      ],
-      "sights": [
-        {
-          "id": "spacex",
-          "name": "SpaceX · Hawthorne exterior",
-          "city": "Hawthorne / Los Angeles",
-          "nature": "Rocket display / company exterior photo",
-          "day": 1
-        },
-        {
-          "id": "santamonica",
-          "name": "Santa Monica Pier · State Beach · Third Street Promenade",
-          "city": "Los Angeles",
-          "nature": "13:15 arrival · Pier / shops / beach · stay through sunset",
-          "day": 1
-        },
-        {
-          "id": "disney",
-          "name": "Disneyland Park",
-          "city": "Anaheim",
-          "nature": "Theme park",
-          "day": 2
-        },
-        {
-          "id": "notredame",
-          "name": "Basilica / Grotto · Notre Dame",
-          "city": "Notre Dame",
-          "nature": "Campus architecture / peaceful outdoor setting",
-          "day": 5
-        },
-        {
-          "id": "smithsonian",
-          "name": "Smithsonian National Air and Space Museum",
-          "city": "Washington DC",
-          "nature": "Two-hour aviation / space highlights · timed entry required",
-          "day": 9
-        },
-        {
-          "id": "wicked",
-          "name": "Wicked · Gershwin Theatre",
-          "city": "New York City",
-          "nature": "Broadway musical; tickets pending",
-          "day": 11
-        },
-        {
-          "id": "rockefeller",
-          "name": "Fifth Avenue / Rockefeller Center · FAO / Jellycat / Nintendo",
-          "city": "New York City",
-          "nature": "Optional existing Midtown shopping window after NBC",
-          "day": 11
-        },
-        {
-          "id": "timessquare",
-          "name": "Times Square / Broadway",
-          "city": "New York City",
-          "nature": "Neon lights / famous city streets",
-          "day": 11
-        },
-        {
-          "id": "met",
-          "name": "The Met Fifth Avenue · Metropolitan Museum of Art",
-          "city": "New York City",
-          "nature": "Art museum · Egyptian art, armor and American art highlights",
-          "day": 10
-        },
-        {
-          "id": "nbc",
-          "name": "The Tour at NBC Studios · 30 Rockefeller Plaza",
-          "city": "New York City",
-          "nature": "Broadcast journalism / working-studio guided tour · target reservation",
-          "day": 11
-        },
-        {
-          "id": "msg",
-          "day": 11,
-          "name": "Madison Square Garden · Knicks / Rangers arena tour",
-          "city": "New York City",
-          "nature": "NY sports fallback · 60min guided arena tour · not a live game or player meeting"
-        },
-        {
-          "id": "liberty",
-          "name": "Statue of Liberty / Liberty Island",
-          "city": "New York City",
-          "nature": "Island ferry / monument / museum",
-          "day": 11
-        },
-        {
-          "id": "un",
-          "day": 12,
-          "name": "United Nations Headquarters",
-          "city": "New York City",
-          "nature": "Weekday guided tour · request Chinese · security registration / tickets required"
-        },
-        {
-          "id": "grandcentral",
-          "day": 12,
-          "name": "Grand Central Terminal · East 42nd Street",
-          "city": "New York City",
-          "nature": "Historic railway architecture / famous street"
-        },
-        {
-          "id": "toronto",
-          "name": "Toronto · downtown / Chinatown",
-          "city": "Toronto",
-          "nature": "Short city visit · one evening and one morning",
-          "day": 6
-        },
-        {
-          "id": "niagara",
-          "name": "Niagara Falls · Table Rock viewpoints",
-          "city": "Niagara Falls, Ontario",
-          "nature": "Short winter daylight viewpoint stop · no Journey Behind the Falls or cruise on this campus-tour day",
-          "day": 7
-        },
-        {
-          "id": "nationalmall",
-          "name": "White House · US Capitol · eastern National Mall",
-          "city": "Washington DC",
-          "nature": "Exterior photographs / short public-space walk · no interior government tours",
-          "day": 9
-        },
-        {
-          "id": "spymuseum",
-          "day": 9,
-          "name": "International Spy Museum",
-          "city": "Washington DC",
-          "nature": "Interactive espionage / undercover mission · 2.5h · timed tickets"
-        },
-        {
-          "id": "starstruck",
-          "day": 4,
-          "name": "Smithsonian Starstruck · Fever Hub Chicago",
-          "city": "Chicago",
-          "nature": "40min astronomy VR / about 1h overall · ages 10+ with adult · February sessions unconfirmed"
-        }
-      ],
-      "patches": {},
-      "detourNote": [
-        "Canada variation: driving times are estimates, not live Google Maps checks. Border allowances are additional and not guarantees. Confirm Hertz Canada permission / coverage; avoid Highway 407 until toll billing is clear.",
-        "加拿大版本：車程為估算，並非即時Google Maps核實；另加過境預留，並非保證。須確認Hertz加拿大許可／保障；未明確收費前避免Highway 407。"
-      ]
-    }
+  "notredame": {
+   "name": "University of Notre Dame",
+   "usNews": 20,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": "=300",
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.wbiw.com/2026/09/23/the-2027-best-national-universities-indiana-institutions-stand-out-in-latest-rankings/",
+   "qsSource": "https://www.topuniversities.com/universities/university-notre-dame",
+   "usNewsVerification": "secondary",
+   "id": "notredame",
+   "city": "Notre Dame / South Bend",
+   "website": "https://www.nd.edu",
+   "zhName": "University of Notre Dame 聖母大學"
   },
-  "areas": {
-    "kz": {
-      "name": "Kalamazoo · Downtown / Kalamazoo Mall",
-      "query": "Kalamazoo Mall Michigan",
-      "purpose": "Breakfast or a warm snack, with a brief look at the pedestrian shopping street; 30min.",
-      "source": "https://www.discoverkalamazoo.com/blog/post/spend-a-day-in-downtown-kalamazoo-mi/"
-    },
-    "br": {
-      "name": "Brattleboro · Downtown / Main Street",
-      "query": "Main Street Brattleboro Vermont",
-      "purpose": "Warm lunch and a brief town walk; 30min.",
-      "source": "https://www.brattleboro.com/taste-brattleboro/?category=restaurants"
-    },
-    "sarnia": {
-      "name": "Sarnia · waterfront / downtown",
-      "query": "Sarnia Ontario waterfront",
-      "purpose": "Warm lunch and toilets before the longer Ontario drive; allow 30 minutes.",
-      "source": "https://www.ontbluecoast.com/"
-    },
-    "harrisburg": {
-      "name": "Harrisburg · Susquehanna riverfront / downtown",
-      "query": "Harrisburg Pennsylvania Capitol",
-      "purpose": "Warm meal and short riverfront or Pennsylvania Capitol exterior stop, weather permitting; 45 minutes. No indoor Capitol tour assumed.",
-      "source": "https://www.visithersheyharrisburg.org/"
-    },
-    "batavia": {
-      "name": "Batavia · Genesee County",
-      "query": "Batavia New York downtown",
-      "purpose": "Warm meal, fuel and toilets between the border and Ithaca; 30 minutes.",
-      "source": "https://visitgeneseeny.com/"
-    },
-    "hamburg": {
-      "name": "Hamburg · Berks County, Pennsylvania",
-      "source": "https://www.visitpa.com/region/dutch-country-roads/hamburg",
-      "query": "Hamburg Pennsylvania I-78",
-      "purpose": "Warm takeaway lunch, toilets and fuel near the I-78 / Hamburg exits; 30min."
-    },
-    "delaware95": {
-      "name": "New Castle County, Delaware · I-95 service area",
-      "url": "https://www.google.com/maps/search/?api=1&query=Delaware+Welcome+Center+I-95+Newark+Delaware",
-      "source": "https://www.google.com/maps/search/?api=1&query=Delaware+Welcome+Center+I-95+Newark+Delaware",
-      "purpose": "Warm meal, toilets and fuel; 30min. Use an earlier rest stop if needed.",
-      "query": "Delaware Welcome Center I-95 Newark Delaware"
-    }
+  "michigan": {
+   "name": "University of Michigan, Ann Arbor",
+   "usNews": 25,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": 51,
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.cbsnews.com/detroit/news/how-michigan-schools-rank-2027-best-national-universities/",
+   "qsSource": "https://www.topuniversities.com/universities/university-michigan-ann-arbor",
+   "usNewsVerification": "secondary",
+   "id": "michigan",
+   "city": "Ann Arbor",
+   "website": "https://www.umich.edu",
+   "zhName": "University of Michigan 密歇根大學"
   },
-  "rankingEdition": 2027,
-  "checked": "2026-10-23",
-  "libertySource": "https://www.nps.gov/stli/planyourvisit/index.htm",
-  "metSource": "https://www.metmuseum.org/plan-your-visit",
-  "santaMonicaSunsetSource": "https://www.weather2travel.com/california/santa-monica/january/",
-  "nbcSource": "https://www.thetouratnbcstudios.com/faq",
-  "californiaMapsChecked": "23 October 2026: LAX–Apple Park 5h50; via Buttonwillow/Los Banos 6h16; Apple Park–Davis 1h50–2h24, current traffic, not February prediction.",
-  "sportsSources": {
-    "MSG": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour",
-    "status": "Arena tour fallback on 7 Feb if no LA conference championship visit; 2027 tour availability not confirmed; not a live game / player meeting."
+  "cornell": {
+   "name": "Cornell University",
+   "usNews": 14,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": "=16",
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.cornellsun.com/article/2026/09/cornell-slides-to-no-14-in-u-s-news-national-rankings",
+   "qsSource": "https://www.topuniversities.com/universities/cornell-university",
+   "usNewsVerification": "secondary",
+   "id": "cornell",
+   "city": "Ithaca",
+   "website": "https://www.cornell.edu",
+   "zhName": "Cornell University 康奈爾大學"
   },
-  "transportPreference": {
-    "mode": "private road travel",
-    "flightException": "one-way road journey over 10h",
-    "checked": "24 October 2026",
-    "maps": {
-      "Ann Arbor–Washington": "8h05 before breaks",
-      "Boston–NYC": "3h29–3h51 current traffic; itinerary budgets 5–6h",
-      "Washington–NYC": "3h41–3h58 current traffic; itinerary budgets 5–6h"
-    },
-    "ferry": "Statue of Liberty requires the island ferry; short sightseeing walks retained"
+  "dartmouth": {
+   "name": "Dartmouth College",
+   "usNews": 12,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": "=270",
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2027-college-rankings",
+   "qsSource": "https://www.topuniversities.com/universities/dartmouth-college",
+   "usNewsVerification": "secondary",
+   "id": "dartmouth",
+   "city": "Hanover",
+   "website": "https://www.dartmouth.edu",
+   "zhName": "Dartmouth College 達特茅斯學院"
   },
-  "bookedFlights": {
-    "outbound": [
-      {
-        "flight": "KE2012",
-        "from": "HKG",
-        "to": "ICN",
-        "departure": "2027-01-30 00:55 HKT",
-        "arrival": "2027-01-30 05:20 KST"
-      },
-      {
-        "flight": "KE017",
-        "from": "ICN",
-        "to": "LAX",
-        "departure": "2027-01-30 14:30 KST",
-        "arrival": "2027-01-30 08:30 PST"
-      }
-    ],
-    "inbound": [
-      {
-        "flight": "KE092",
-        "from": "BOS",
-        "to": "ICN",
-        "departure": "2027-02-13 11:10 EST",
-        "arrival": "2027-02-14 16:55 KST"
-      },
-      {
-        "flight": "KE2011",
-        "from": "ICN",
-        "to": "HKG",
-        "departure": "2027-02-14 20:00 KST",
-        "arrival": "2027-02-14 23:10 HKT"
-      }
-    ],
-    "checked": "2026-10-25",
-    "status": "Ticketed according to confirmation email"
+  "bu": {
+   "name": "Boston University",
+   "usNews": 34,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": 94,
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.bu.edu/articles/2026/boston-university-achieves-highest-ever-ranking-from-u-s-news-world-report/",
+   "qsSource": "https://www.topuniversities.com/universities/boston-university",
+   "usNewsVerification": "primary",
+   "id": "bu",
+   "city": "Boston",
+   "website": "https://www.bu.edu",
+   "zhName": "Boston University 波士頓大學"
   },
-  "routingPreference": "One continuous stay per city; no repeated sightseeing. Airport transfers and returning to the same overnight hotel are transport, not additional visits.",
-  "routeTimingChecks": {
-    "checked": "2026-10-25",
-    "source": "Google Maps driving directions, current traffic; winter planning buffers retained",
-    "Cornell via Oneonta to Amherst": "4h27 driving; allow 5–5.5h including stop and buffer",
-    "Amherst to Dartmouth": "1h43 driving; allow 2–2.5h"
+  "wellesley": {
+   "name": "Wellesley College",
+   "usNews": 10,
+   "usNewsCategory": "National Liberal Arts Colleges",
+   "usNewsEdition": 2027,
+   "qs": null,
+   "qsEdition": 2027,
+   "qsStatus": "No overall WUR rank shown in official QS profile",
+   "usNewsSource": "https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2027-college-rankings",
+   "qsSource": "https://www.topuniversities.com/universities/wellesley-college",
+   "usNewsVerification": "secondary",
+   "id": "wellesley",
+   "city": "Wellesley / Boston",
+   "website": "https://www.wellesley.edu",
+   "zhName": "Wellesley College 韋爾斯利學院"
   },
-  "detourCheck": {
-    "checked": "2026-10-25",
-    "source": "Google Maps in internal browser, current traffic; excludes sightseeing / meals / overnight duration",
-    "direct": "8h05",
-    "viaFlight93": "8h29 (+24min)",
-    "viaBrandywine": "8h20 (+15min)",
-    "bothPlusBedford": "8h47 (+42min)",
-    "BedfordViaFrederickToSmithsonian": "2h36",
-    "limit": "60min extra driving, cumulative; recheck road conditions before travel",
-    "ClevelandDirect": "5h56",
-    "ClevelandViaFlight93Bedford": "6h24 (+28min)",
-    "note": "The final plan omits the extra Frederick town detour.",
-    "BedfordDirectToSmithsonian": "2h25",
-    "CviaFallsSomersetBedford": "8h32 (+27min)"
+  "uchicago": {
+   "id": "uchicago",
+   "name": "University of Chicago",
+   "zhName": "芝加哥 University of Chicago 芝加哥大學",
+   "city": "Chicago",
+   "usNews": 9,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": 24,
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://chicagomaroon.com/53794/news/uchicago-falls-to-no-9-in-2027-u-s-news-national-universities-ranking/",
+   "qsSource": "https://www.topuniversities.com/universities/university-chicago",
+   "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
+   "website": "https://www.uchicago.edu/"
   },
-  "newVisitSources": {
-    "UN": "https://www.un.org/en/visit/tour",
-    "UNarrival": "https://www.un.org/en/visit/faq",
-    "MSG": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour",
-    "Flight93": "https://www.nps.gov/flni/planyourvisit/basicinfo.htm",
-    "Brandywine": "https://www.nps.gov/cuva/planyourvisit/half-day-visit.htm",
-    "BedfordInn": "https://www.bedfordpainn.com/",
-    "planetarium": "https://airandspace.si.edu/learn/programs/planetarium",
-    "UChicago": "https://prospects.uchicago.edu/portal/oncampusinfotours",
-    "Columbia": "https://apply.college.columbia.edu/portal/campus_visit"
+  "columbia": {
+   "id": "columbia",
+   "name": "Columbia University",
+   "zhName": "紐約 Columbia University 哥倫比亞大學",
+   "city": "New York City",
+   "usNews": 12,
+   "usNewsCategory": "National Universities",
+   "usNewsEdition": 2027,
+   "qs": "=43",
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "usNewsSource": "https://www.cornellsun.com/article/2026/09/cornell-slides-to-no-14-in-u-s-news-national-rankings",
+   "qsSource": "https://www.topuniversities.com/universities/columbia-university",
+   "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
+   "website": "https://www.columbia.edu/"
   },
-  "planningReview": {
-    "skill": "Travel Planner",
-    "source": "https://github.com/ZawYePhyo/travel-planner-skill",
-    "checked": "2026-10-25",
-    "scope": "Daily pacing, meal buffers, direct campus booking links, visit questions, timed-entry dependencies and weather alternatives. No new bookings or confirmed February tour inventory.",
-    "sources": [
-      "https://www.metmuseum.org/plan-your-visit",
-      "https://airandspace.si.edu/visit",
-      "https://www.si.edu/theaters/planetarium",
-      "https://www.thetouratnbcstudios.com/faq",
-      "https://www.nps.gov/stli/planyourvisit/fees.htm"
-    ]
+  "toronto": {
+   "id": "toronto",
+   "name": "University of Toronto · St. George Campus",
+   "zhName": "多倫多 University of Toronto · St. George校區",
+   "city": "Toronto",
+   "website": "https://future.utoronto.ca/visit",
+   "usNews": null,
+   "usNewsCategory": "Outside US national university ranking",
+   "usNewsEdition": 2027,
+   "usNewsSource": "https://www.utoronto.ca/about-u-of-t/quick-facts",
+   "qs": 32,
+   "qsEdition": 2027,
+   "qsStatus": "ranked",
+   "qsSource": "https://www.topuniversities.com/universities/university-toronto"
   },
-  "routeSelection": {
-    "B": {
-      "style": "Balanced",
-      "campuses": 10,
-      "bases": 11,
-      "places": 27
-    }
-  },
-  "designSkill": {
-    "name": "frontend-design",
-    "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
-    "updated": "2026-10-25"
-  },
-  "campusRegistrations": {
-    "reportedOn": "2026-12-05",
-    "source": "Confirmation emails verified in Gmail and school Outlook on 5 December 2026",
-    "registered": [
-      "uchicago",
-      "bu"
-    ]
-  },
-  "campusConfirmations": [
+  "cmu": {
+   "id": "cmu",
+   "name": "Carnegie Mellon University",
+   "zhName": "Carnegie Mellon 卡內基美隆大學",
+   "city": "Pittsburgh",
+   "usNews": null,
+   "qs": null,
+   "usNewsCategory": "National Universities",
+   "website": "https://admission.cmu.edu/portal/carnegie_mellon_campus_visit?id=65d90e0b-26a6-4643-b57d-23f58b005904",
+   "usNewsSource": "https://www.usnews.com/best-colleges/carnegie-mellon-university-3242",
+   "qsSource": "https://www.topuniversities.com/universities/carnegie-mellon-university"
+  }
+ },
+ "plans": {
+  "B": {
+   "visits": [
     {
-      "school": "UChicago",
-      "day": 4,
-      "when": [
-        "2 Feb 2027 · 09:00–about 11:00 CST",
-        "2027年2月2日 · 09:00–約11:00（中部時間）"
-      ],
-      "place": "Rosenwald Hall · 1101 E 58th Street, Chicago",
-      "arrival": [
-        "Allow at least 30 minutes to park and walk to Rosenwald Hall; check in with the student greeter. 45-minute admissions-officer presentation, then a 60–70-minute student-led tour.",
-        "泊車及步行至Rosenwald Hall最少預留30分鐘，向學生接待員報到。先由招生官主持45分鐘說明會，再由學生帶領60–70分鐘導覽。"
-      ],
-      "directions": "https://collegeadmissions.uchicago.edu/visit/directions-accommodations/location-and-directions",
-      "pdfUrl": "resources/uchicago-confirmation-public.pdf"
+     "id": "uchicago",
+     "day": 4,
+     "kind": "registered"
     },
     {
-      "school": "Boston University",
-      "day": 14,
-      "when": [
-        "12 Feb 2027 · 13:30–15:30 EST",
-        "2027年2月12日 · 13:30–15:30（東部時間）"
-      ],
-      "place": "Admissions Reception Center / Leventhal Visitor Center · 233 Bay State Road, Boston",
-      "arrival": [
-        "Arrive 20–30 minutes early: aim for 13:00–13:10. Allow time to park and locate the visitor center.",
-        "提前20–30分鐘抵達，目標13:00–13:10報到；另預留泊車及尋找訪客中心的時間。"
-      ],
-      "directions": "https://www.bu.edu/admissions/visit-us/campus/directions/",
-      "pdfUrl": "resources/boston-university-confirmation-public.pdf"
+     "id": "northwestern",
+     "day": 4,
+     "kind": "target"
+    },
+    {
+     "id": "notredame",
+     "day": 5,
+     "kind": "target"
+    },
+    {
+     "id": "michigan",
+     "day": 6,
+     "kind": "target"
+    },
+    {
+     "id": "cmu",
+     "day": 7,
+     "kind": "target"
+    },
+    {
+     "id": "columbia",
+     "day": 10,
+     "kind": "conditional"
+    },
+    {
+     "id": "cornell",
+     "day": 11,
+     "kind": "target"
+    },
+    {
+     "id": "toronto",
+     "day": 12,
+     "kind": "conditional"
+    },
+    {
+     "id": "dartmouth",
+     "day": 13,
+     "kind": "target"
+    },
+    {
+     "id": "wellesley",
+     "day": 14,
+     "kind": "target"
+    },
+    {
+     "id": "bu",
+     "day": 14,
+     "kind": "registered"
     }
+   ],
+   "overview": [
+    {
+     "key": "LA",
+     "label": "Los Angeles",
+     "zhLabel": "洛杉磯",
+     "coords": [
+      -118.25,
+      34.05
+     ],
+     "days": "D1–2",
+     "mode": ""
+    },
+    {
+     "key": "Chicago",
+     "label": "Chicago / Evanston",
+     "zhLabel": "芝加哥／Evanston",
+     "coords": [
+      -87.67,
+      42.05
+     ],
+     "days": "D3–4",
+     "mode": "flight"
+    },
+    {
+     "key": "Notre Dame",
+     "label": "Notre Dame",
+     "zhLabel": "Notre Dame",
+     "coords": [
+      -86.24,
+      41.7
+     ],
+     "days": "D5",
+     "mode": "drive"
+    },
+    {
+     "key": "Ann Arbor",
+     "label": "Ann Arbor",
+     "zhLabel": "Ann Arbor",
+     "coords": [
+      -83.74,
+      42.28
+     ],
+     "days": "D5–6",
+     "mode": "drive"
+    },
+    {
+     "key": "Pittsburgh",
+     "label": "Pittsburgh",
+     "zhLabel": "匹茲堡",
+     "coords": [
+      -79.94,
+      40.44
+     ],
+     "mode": "drive",
+     "days": "D6–7"
+    },
+    {
+     "key": "NYC",
+     "label": "New York City",
+     "zhLabel": "紐約",
+     "coords": [
+      -73.99,
+      40.75
+     ],
+     "days": "D7–10",
+     "mode": "drive"
+    },
+    {
+     "key": "Ithaca",
+     "label": "Ithaca · Cornell",
+     "zhLabel": "Ithaca・Cornell",
+     "coords": [
+      -76.5,
+      42.44
+     ],
+     "days": "D10–11",
+     "mode": "drive"
+    },
+    {
+     "key": "Niagara",
+     "label": "Niagara Falls",
+     "zhLabel": "Niagara Falls",
+     "coords": [
+      -79.08,
+      43.08
+     ],
+     "days": "D11",
+     "mode": "drive"
+    },
+    {
+     "key": "Toronto",
+     "label": "Toronto",
+     "zhLabel": "多倫多",
+     "coords": [
+      -79.38,
+      43.65
+     ],
+     "days": "D11–12",
+     "mode": "drive"
+    },
+    {
+     "key": "Montréal",
+     "label": "Montréal",
+     "zhLabel": "蒙特利爾",
+     "coords": [
+      -73.56,
+      45.5
+     ],
+     "mode": "drive",
+     "days": "D12–13"
+    },
+    {
+     "key": "Hanover",
+     "label": "Hanover · Dartmouth",
+     "zhLabel": "Hanover・Dartmouth",
+     "coords": [
+      -72.29,
+      43.7
+     ],
+     "days": "D13",
+     "mode": "drive"
+    },
+    {
+     "key": "Boston",
+     "label": "Boston / Wellesley · Hilton Logan",
+     "zhLabel": "波士頓／Wellesley・Hilton Logan",
+     "coords": [
+      -71.06,
+      42.36
+     ],
+     "days": "D13–15",
+     "mode": "drive"
+    }
+   ],
+   "sights": [
+    {
+     "id": "spacex",
+     "name": "SpaceX · Hawthorne exterior",
+     "city": "Hawthorne / Los Angeles",
+     "nature": "Rocket display / company exterior photo",
+     "day": 1
+    },
+    {
+     "id": "santamonica",
+     "name": "Santa Monica Pier · State Beach · Third Street Promenade",
+     "city": "Los Angeles",
+     "nature": "13:15 arrival · Pier / shops / beach · stay through sunset",
+     "day": 1
+    },
+    {
+     "id": "disney",
+     "name": "Disneyland Park",
+     "city": "Anaheim",
+     "nature": "Theme park",
+     "day": 2
+    },
+    {
+     "id": "starstruck",
+     "day": 4,
+     "name": "Smithsonian Starstruck · Fever Hub Chicago",
+     "city": "Chicago",
+     "nature": "40min astronomy VR / about 1h overall · ages 10+ with adult · February sessions unconfirmed"
+    },
+    {
+     "id": "notredame",
+     "name": "Basilica / Grotto · Notre Dame",
+     "city": "Notre Dame",
+     "nature": "Campus architecture / peaceful outdoor setting",
+     "day": 5
+    },
+    {
+     "id": "wicked",
+     "name": "Wicked · Gershwin Theatre",
+     "city": "New York City",
+     "nature": "Broadway musical; tickets pending",
+     "day": 8
+    },
+    {
+     "id": "timessquare",
+     "name": "Times Square / Broadway",
+     "city": "New York City",
+     "nature": "Neon lights / famous city streets",
+     "day": 8
+    },
+    {
+     "id": "met",
+     "name": "The Met Fifth Avenue · Metropolitan Museum of Art",
+     "city": "New York City",
+     "nature": "Art museum · Egyptian art, armor and American art highlights",
+     "day": 8
+    },
+    {
+     "id": "newyear",
+     "name": "Chinatown · Sara D. Roosevelt Park",
+     "city": "New York",
+     "nature": "Firecracker ceremony and cultural festival",
+     "day": 8
+    },
+    {
+     "id": "rockefeller",
+     "name": "Fifth Avenue / Rockefeller Center · FAO / Jellycat / Nintendo",
+     "city": "New York City",
+     "nature": "Optional existing Midtown shopping window after NBC",
+     "day": 9
+    },
+    {
+     "id": "nbc",
+     "name": "The Tour at NBC Studios · 30 Rockefeller Plaza",
+     "city": "New York City",
+     "nature": "Broadcast journalism / working-studio guided tour · target reservation",
+     "day": 9
+    },
+    {
+     "id": "msg",
+     "day": 9,
+     "name": "Madison Square Garden · Knicks / Rangers arena tour",
+     "city": "New York City",
+     "nature": "NY sports fallback · 60min guided arena tour · not a live game or player meeting"
+    },
+    {
+     "id": "liberty",
+     "name": "Statue of Liberty / Liberty Island",
+     "city": "New York City",
+     "nature": "Island ferry / monument / museum",
+     "day": 9
+    },
+    {
+     "id": "un",
+     "day": 10,
+     "name": "United Nations Headquarters",
+     "city": "New York City",
+     "nature": "Weekday guided tour · request Chinese · security registration / tickets required"
+    },
+    {
+     "id": "grandcentral",
+     "day": 10,
+     "name": "Grand Central Terminal · East 42nd Street",
+     "city": "New York City",
+     "nature": "Historic railway architecture / famous street"
+    },
+    {
+     "id": "toronto",
+     "name": "Toronto · downtown / Chinatown",
+     "city": "Toronto",
+     "nature": "Short city visit · one evening and one morning",
+     "day": 11
+    },
+    {
+     "id": "niagara",
+     "name": "Niagara Falls · Table Rock viewpoints",
+     "city": "Niagara Falls, Ontario",
+     "nature": "Short winter daylight viewpoint stop · no Journey Behind the Falls or cruise on this campus-tour day",
+     "day": 11
+    },
+    {
+     "id": "montreal",
+     "name": "Place d’Armes · Old Montréal",
+     "city": "Montréal",
+     "nature": "Historic square and basilica exterior",
+     "day": 12
+    }
+   ],
+   "patches": {},
+   "detourNote": [
+    "Stops are included in the daily times. If winter delays reduce overnight rest, move the next departure later.",
+    "每日時間已包括中途停留。如冬季路況延誤，請延遲翌日出發以保留十小時休息。"
+   ]
+  }
+ },
+ "areas": {
+  "kz": {
+   "name": "Kalamazoo · Downtown / Kalamazoo Mall",
+   "query": "Kalamazoo Mall Michigan",
+   "purpose": "Breakfast or a warm snack, with a brief look at the pedestrian shopping street; 30min.",
+   "source": "https://www.discoverkalamazoo.com/blog/post/spend-a-day-in-downtown-kalamazoo-mi/"
+  },
+  "Boardman OH": {
+   "name": "Boardman OH",
+   "query": "Boardman OH",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Boardman%20OH"
+  },
+  "Bedford PA": {
+   "name": "Bedford PA",
+   "query": "Bedford PA",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Bedford%20PA"
+  },
+  "Harrisburg PA": {
+   "name": "Harrisburg PA",
+   "query": "Harrisburg PA",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Harrisburg%20PA"
+  },
+  "Scranton PA": {
+   "name": "Scranton PA",
+   "query": "Scranton PA",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Scranton%20PA"
+  },
+  "Batavia NY": {
+   "name": "Batavia NY",
+   "query": "Batavia NY",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Batavia%20NY"
+  },
+  "Kingston Ontario": {
+   "name": "Kingston Ontario",
+   "query": "Kingston Ontario",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Kingston%20Ontario"
+  },
+  "Burlington VT": {
+   "name": "Burlington VT",
+   "query": "Burlington VT",
+   "purpose": "Meal, fuel and restroom break",
+   "source": "https://www.google.com/maps/search/?api=1&query=Burlington%20VT"
+  }
+ },
+ "rankingEdition": 2027,
+ "checked": "2026-10-23",
+ "libertySource": "https://www.nps.gov/stli/planyourvisit/index.htm",
+ "metSource": "https://www.metmuseum.org/plan-your-visit",
+ "santaMonicaSunsetSource": "https://www.weather2travel.com/california/santa-monica/january/",
+ "nbcSource": "https://www.thetouratnbcstudios.com/faq",
+ "californiaMapsChecked": "23 October 2026: LAX–Apple Park 5h50; via Buttonwillow/Los Banos 6h16; Apple Park–Davis 1h50–2h24, current traffic, not February prediction.",
+ "sportsSources": {
+  "MSG": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour",
+  "status": "Arena tour fallback on 7 Feb if no LA conference championship visit; 2027 tour availability not confirmed; not a live game / player meeting."
+ },
+ "transportPreference": {
+  "mode": "private road travel",
+  "flightException": "one-way road journey over 10h",
+  "checked": "24 October 2026",
+  "maps": {
+   "Ann Arbor–Washington": "8h05 before breaks",
+   "Boston–NYC": "3h29–3h51 current traffic; itinerary budgets 5–6h",
+   "Washington–NYC": "3h41–3h58 current traffic; itinerary budgets 5–6h"
+  },
+  "ferry": "Statue of Liberty requires the island ferry; short sightseeing walks retained"
+ },
+ "bookedFlights": {
+  "outbound": [
+   {
+    "flight": "KE2012",
+    "from": "HKG",
+    "to": "ICN",
+    "departure": "2027-01-30 00:55 HKT",
+    "arrival": "2027-01-30 05:20 KST"
+   },
+   {
+    "flight": "KE017",
+    "from": "ICN",
+    "to": "LAX",
+    "departure": "2027-01-30 14:30 KST",
+    "arrival": "2027-01-30 08:30 PST"
+   }
+  ],
+  "inbound": [
+   {
+    "flight": "KE092",
+    "from": "BOS",
+    "to": "ICN",
+    "departure": "2027-02-13 11:10 EST",
+    "arrival": "2027-02-14 16:55 KST"
+   },
+   {
+    "flight": "KE2011",
+    "from": "ICN",
+    "to": "HKG",
+    "departure": "2027-02-14 20:00 KST",
+    "arrival": "2027-02-14 23:10 HKT"
+   }
+  ],
+  "checked": "2026-10-25",
+  "status": "Ticketed according to confirmation email"
+ },
+ "routingPreference": "One continuous stay per city; no repeated sightseeing. Airport transfers and returning to the same overnight hotel are transport, not additional visits.",
+ "routeTimingChecks": {
+  "checked": "2026-10-25",
+  "source": "Google Maps driving directions, current traffic; winter planning buffers retained",
+  "Cornell via Oneonta to Amherst": "4h27 driving; allow 5–5.5h including stop and buffer",
+  "Amherst to Dartmouth": "1h43 driving; allow 2–2.5h"
+ },
+ "detourCheck": {
+  "checked": "2026-10-25",
+  "source": "Google Maps in internal browser, current traffic; excludes sightseeing / meals / overnight duration",
+  "direct": "8h05",
+  "viaFlight93": "8h29 (+24min)",
+  "viaBrandywine": "8h20 (+15min)",
+  "bothPlusBedford": "8h47 (+42min)",
+  "BedfordViaFrederickToSmithsonian": "2h36",
+  "limit": "60min extra driving, cumulative; recheck road conditions before travel",
+  "ClevelandDirect": "5h56",
+  "ClevelandViaFlight93Bedford": "6h24 (+28min)",
+  "note": "The final plan omits the extra Frederick town detour.",
+  "BedfordDirectToSmithsonian": "2h25",
+  "CviaFallsSomersetBedford": "8h32 (+27min)"
+ },
+ "newVisitSources": {
+  "UN": "https://www.un.org/en/visit/tour",
+  "UNarrival": "https://www.un.org/en/visit/faq",
+  "MSG": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour",
+  "Flight93": "https://www.nps.gov/flni/planyourvisit/basicinfo.htm",
+  "Brandywine": "https://www.nps.gov/cuva/planyourvisit/half-day-visit.htm",
+  "BedfordInn": "https://www.bedfordpainn.com/",
+  "planetarium": "https://airandspace.si.edu/learn/programs/planetarium",
+  "UChicago": "https://prospects.uchicago.edu/portal/oncampusinfotours",
+  "Columbia": "https://apply.college.columbia.edu/portal/campus_visit"
+ },
+ "planningReview": {
+  "skill": "Travel Planner",
+  "source": "https://github.com/ZawYePhyo/travel-planner-skill",
+  "checked": "2026-10-25",
+  "scope": "Daily pacing, meal buffers, direct campus booking links, visit questions, timed-entry dependencies and weather alternatives. No new bookings or confirmed February tour inventory.",
+  "sources": [
+   "https://www.metmuseum.org/plan-your-visit",
+   "https://airandspace.si.edu/visit",
+   "https://www.si.edu/theaters/planetarium",
+   "https://www.thetouratnbcstudios.com/faq",
+   "https://www.nps.gov/stli/planyourvisit/fees.htm"
   ]
+ },
+ "routeSelection": {
+  "B": {
+   "style": "Balanced",
+   "campuses": 11,
+   "bases": 12,
+   "places": 27
+  }
+ },
+ "designSkill": {
+  "name": "frontend-design",
+  "source": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "updated": "2026-10-25"
+ },
+ "campusRegistrations": {
+  "reportedOn": "2026-12-05",
+  "source": "Confirmation emails verified in Gmail and school Outlook on 5 December 2026",
+  "registered": [
+   "uchicago",
+   "bu"
+  ]
+ },
+ "campusConfirmations": [
+  {
+   "school": "UChicago",
+   "day": 4,
+   "when": [
+    "2 Feb 2027 · 09:00–about 11:00 CST",
+    "2027年2月2日 · 09:00–約11:00（中部時間）"
+   ],
+   "place": "Rosenwald Hall · 1101 E 58th Street, Chicago",
+   "arrival": [
+    "Allow at least 30 minutes to park and walk to Rosenwald Hall; check in with the student greeter. 45-minute admissions-officer presentation, then a 60–70-minute student-led tour.",
+    "泊車及步行至Rosenwald Hall最少預留30分鐘，向學生接待員報到。先由招生官主持45分鐘說明會，再由學生帶領60–70分鐘導覽。"
+   ],
+   "directions": "https://collegeadmissions.uchicago.edu/visit/directions-accommodations/location-and-directions",
+   "pdfUrl": "resources/uchicago-confirmation-public.pdf"
+  },
+  {
+   "school": "Boston University",
+   "day": 14,
+   "when": [
+    "12 Feb 2027 · 13:30–15:30 EST",
+    "2027年2月12日 · 13:30–15:30（東部時間）"
+   ],
+   "place": "Admissions Reception Center / Leventhal Visitor Center · 233 Bay State Road, Boston",
+   "arrival": [
+    "Arrive 20–30 minutes early: aim for 13:00–13:10. Allow time to park and locate the visitor center.",
+    "提前20–30分鐘抵達，目標13:00–13:10報到；另預留泊車及尋找訪客中心的時間。"
+   ],
+   "directions": "https://www.bu.edu/admissions/visit-us/campus/directions/",
+   "pdfUrl": "resources/boston-university-confirmation-public.pdf"
+  }
+ ]
 }
