@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "plans": [
   {
    "code": "B",
-   "title": "Balanced · Toronto & Niagara",
-   "why": "Drive from Chicago via Pittsburgh to celebrate Lunar New Year in New York, then visit Cornell, Niagara Falls, Toronto, Montréal and Dartmouth before Boston.",
-   "route": "Los Angeles → Chicago / Evanston → Notre Dame → Ann Arbor → Pittsburgh → New York City → Ithaca · Cornell → Niagara Falls → Toronto → Montréal → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
-   "trade": "Winter driving and two border crossings",
+   "title": "Balanced · New York & Washington, DC",
+   "why": "Lunar New Year in New York, museums in Washington and campuses in the Northeast",
+   "route": "Los Angeles → Chicago / Evanston → Notre Dame → Ann Arbor → Pittsburgh → New York City → Washington, DC → Ithaca · Cornell → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
+   "trade": "Early departures for Cornell and Dartmouth",
    "days": [
     {
      "day": 0,
@@ -56,23 +56,27 @@
      "day": 1,
      "date": "2027-01-30",
      "dateLabel": "Sat 30 Jan",
-     "title": "Arrive LA · SpaceX → Santa Monica sunset",
-     "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:50 SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour. 11:50–13:15 Drive toward Santa Monica, park and have a warm lunch nearby. 13:15–14:15 Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign. 14:15–15:45 Third Street Promenade shops, then walk toward the beach. 16:00–17:40 Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January. 17:40–18:20 Early warm Chinese / Asian dinner in Downtown Santa Monica. 18:20–20:20 Drive directly to the Anaheim hotel; settle in before 21:00.",
-     "rest": "21:00–07:00",
+     "title": "SpaceX → Griffith Observatory → Santa Monica → Hermosa Beach",
+     "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:40 SpaceX rocket photo from the public sidewalk. 11:40–13:15 Drive to Griffith Observatory. Pick up lunch on the way and allow for parking and walking uphill. 13:15–14:40 Griffith Observatory · La La Land. Eat outside, then see the rotunda murals, the Foucault pendulum and the Hollywood Sign from the terraces. Free admission, no planetarium show planned. 14:40–16:00 Return to the car and drive to Santa Monica Pier. Park near the beach. 16:00–17:30 Santa Monica Pier · Route 66 sign, Pacific Park and a beach walk. Watch sunset around 17:20. 17:30–18:40 Drive south to Hermosa Beach and park near Pier Plaza. 18:40–19:05 The Lighthouse Café, 30 Pier Ave. Photograph the jazz club exterior, then walk onto Hermosa Beach Pier where Sebastian sings “City of Stars” in La La Land. 19:05–19:45 Dinner around Pier Plaza. Choose takeaway if running late. 19:45–21:45 Drive to Anaheim and check in. Allow two hours including parking and check-in.",
+     "rest": "22:00–08:00",
      "links": [
       {
-       "label": "Los Angeles International Airport → SpaceX 1 Rocket Road Hawthorne → Santa Monica Pier → Anaheim California",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Los+Angeles+International+Airport&destination=Anaheim+California&travelmode=driving&waypoints=SpaceX+1+Rocket+Road+Hawthorne%7CSanta+Monica+Pier"
+       "label": "Los Angeles International Airport → SpaceX 1 Rocket Road Hawthorne → Griffith Observatory Los Angeles → Santa Monica Pier",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Los+Angeles+International+Airport&destination=Santa+Monica+Pier&waypoints=SpaceX+1+Rocket+Road+Hawthorne%7CGriffith+Observatory+Los+Angeles&travelmode=driving"
       },
       {
-       "label": "Santa Monica Pier → Third Street Promenade Santa Monica → Santa Monica State Beach",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=Santa+Monica+State+Beach&travelmode=walking&waypoints=Third+Street+Promenade+Santa+Monica"
+       "label": "Santa Monica Pier → The Lighthouse Cafe 30 Pier Ave Hermosa Beach → Best Western Plus Stovalls Inn Anaheim CA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&waypoints=The+Lighthouse+Cafe+30+Pier+Ave+Hermosa+Beach&travelmode=driving"
+      },
+      {
+       "label": "The Lighthouse Café → Hermosa Beach Pier",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=The+Lighthouse+Cafe+Hermosa+Beach&destination=Hermosa+Beach+Pier&travelmode=walking"
       }
      ],
      "tags": [
       "fun"
      ],
-     "transport": "BOOKED KE017: ICN 30 Jan 14:30 → LAX 30 Jan 08:30, 11h flying. Allow 2–2.5h for entry, bags and rental collection. LAX → SpaceX 15–25min; SpaceX → Santa Monica 35–60min; Santa Monica → Anaheim 75–120min after dinner.",
+     "transport": "KE017 · ICN 14:30 → LAX 08:30 booked. Allow 30 min to SpaceX, 95 min for Griffith including lunch pickup and parking, 80 min to Santa Monica, 70 min to Hermosa and 2 h to Anaheim including check-in.",
      "activities": [
       {
        "time": "14:30 KST → 08:30 PST",
@@ -87,35 +91,43 @@
        "text": "Drive to SpaceX in Hawthorne."
       },
       {
-       "time": "11:30–11:50",
-       "text": "SpaceX exterior / rocket-display photograph from publicly accessible areas; no headquarters tour."
+       "time": "11:30–11:40",
+       "text": "SpaceX rocket photo from the public sidewalk."
       },
       {
-       "time": "11:50–13:15",
-       "text": "Drive toward Santa Monica, park and have a warm lunch nearby."
+       "time": "11:40–13:15",
+       "text": "Drive to Griffith Observatory. Pick up lunch on the way and allow for parking and walking uphill."
       },
       {
-       "time": "13:15–14:15",
-       "text": "Arrive at Santa Monica Pier between 13:00 and 14:00; ocean views and the Route 66 sign."
+       "time": "13:15–14:40",
+       "text": "Griffith Observatory · La La Land. Eat outside, then see the rotunda murals, the Foucault pendulum and the Hollywood Sign from the terraces. Free admission, no planetarium show planned."
       },
       {
-       "time": "14:15–15:45",
-       "text": "Third Street Promenade shops, then walk toward the beach."
+       "time": "14:40–16:00",
+       "text": "Return to the car and drive to Santa Monica Pier. Park near the beach."
       },
       {
-       "time": "16:00–17:40",
-       "text": "Santa Monica State Beach sunset; stay on the coast until sunset and afterglow, around 17:20–17:30 in late January."
+       "time": "16:00–17:30",
+       "text": "Santa Monica Pier · Route 66 sign, Pacific Park and a beach walk. Watch sunset around 17:20."
       },
       {
-       "time": "17:40–18:20",
-       "text": "Early warm Chinese / Asian dinner in Downtown Santa Monica."
+       "time": "17:30–18:40",
+       "text": "Drive south to Hermosa Beach and park near Pier Plaza."
       },
       {
-       "time": "18:20–20:20",
-       "text": "Drive directly to the Anaheim hotel; settle in before 21:00."
+       "time": "18:40–19:05",
+       "text": "The Lighthouse Café, 30 Pier Ave. Photograph the jazz club exterior, then walk onto Hermosa Beach Pier where Sebastian sings “City of Stars” in La La Land."
+      },
+      {
+       "time": "19:05–19:45",
+       "text": "Dinner around Pier Plaza. Choose takeaway if running late."
+      },
+      {
+       "time": "19:45–21:45",
+       "text": "Drive to Anaheim and check in. Allow two hours including parking and check-in."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "22:00–08:00",
      "hotel": {
       "name": "Best Western Plus Stovall’s Inn",
       "city": "Anaheim",
@@ -126,7 +138,7 @@
      "practical": [
       {
        "label": "Arrival day",
-       "text": "If immigration or fatigue delays you, omit the SpaceX photo stop first and keep Santa Monica arrival at 13:00–14:00, sunset and the 21:00 hotel-rest start. Eat a warm lunch near the pier; keep beach walking optional."
+       "text": "Skip SpaceX if immigration is slow. Check traffic at 14:15 and leave Griffith early if needed for sunset. If tired or delayed after sunset, go directly to Anaheim."
       }
      ]
     },
@@ -138,6 +150,14 @@
      "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–19:30 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 19:30–20:30 Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start.",
      "rest": "20:45–06:45",
      "links": [
+      {
+       "label": "Best Western Plus Stovalls Inn Anaheim CA → Disneyland Park Anaheim California",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&destination=Disneyland+Park+Anaheim+California&travelmode=walking"
+      },
+      {
+       "label": "Disneyland Park Anaheim California → Best Western Plus Stovalls Inn Anaheim CA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Disneyland+Park+Anaheim+California&destination=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&travelmode=walking"
+      },
       {
        "label": "Disneyland Park Anaheim",
        "url": "https://disneyland.disney.go.com/"
@@ -185,12 +205,12 @@
      "rest": "21:00–07:00",
      "links": [
       {
-       "label": "Anaheim California → Los Angeles International Airport",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Anaheim+California&destination=Los+Angeles+International+Airport&travelmode=driving"
+       "label": "Best Western Plus Stovalls Inn Anaheim CA → Los Angeles International Airport",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&destination=Los+Angeles+International+Airport&travelmode=driving"
       },
       {
-       "label": "Chicago O Hare International Airport → Northwestern University Evanston",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Northwestern+University+Evanston&travelmode=driving"
+       "label": "Chicago O Hare International Airport → Graduate Evanston Illinois",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Graduate+Evanston+Illinois&travelmode=driving"
       }
      ],
      "tags": [
@@ -402,9 +422,9 @@
      "day": 6,
      "date": "2027-02-04",
      "dateLabel": "Thu 04 Feb",
-     "title": "Michigan → Pittsburgh",
-     "schedule": "09:00–11:00 Michigan campus tour and admissions introduction if available. Confirm before arrival. 11:00–11:45 Early lunch and collect the car. 11:45–14:30 Drive east to Boardman, Ohio. 14:30–15:00 Warm drinks and fuel. 15:00–18:00 Continue to Pittsburgh and check in near campus. 18:00–20:00 Dinner on Forbes Avenue. Pack for tomorrow’s drive.",
-     "rest": "21:00–07:00",
+     "title": "Michigan → Pittsburgh · Carnegie Mellon",
+     "schedule": "09:00–11:00 University of Michigan tour if confirmed. 11:00–11:30 Early lunch and collect car. 11:30–15:00 Drive to Boardman with a 30-minute refreshment stop there. 15:00–17:15 Continue to Pittsburgh and park near CMU. 17:15–18:00 Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy. 18:00–20:00 Check in near campus and have dinner on Forbes Avenue.",
+     "rest": "20:45–06:45",
      "links": [
       {
        "label": "University of Michigan Ann Arbor → Boardman OH → Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA",
@@ -413,40 +433,44 @@
       {
        "label": "Michigan official visits",
        "url": "https://admissions.umich.edu/explore-visit/visit-campus"
+      },
+      {
+       "label": "CMU · self-guided campus tour",
+       "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour"
       }
      ],
      "tags": [
       "schools",
       "travel"
      ],
-     "transport": "Drive about 4h35 plus a break and winter buffer.",
+     "transport": "About 4h35 behind the wheel. Shorten the campus walk if delayed.",
      "activities": [
       {
        "time": "09:00–11:00",
-       "text": "Michigan campus tour and admissions introduction if available. Confirm before arrival."
+       "text": "University of Michigan tour if confirmed."
       },
       {
-       "time": "11:00–11:45",
-       "text": "Early lunch and collect the car."
+       "time": "11:00–11:30",
+       "text": "Early lunch and collect car."
       },
       {
-       "time": "11:45–14:30",
-       "text": "Drive east to Boardman, Ohio."
+       "time": "11:30–15:00",
+       "text": "Drive to Boardman with a 30-minute refreshment stop there."
       },
       {
-       "time": "14:30–15:00",
-       "text": "Warm drinks and fuel."
+       "time": "15:00–17:15",
+       "text": "Continue to Pittsburgh and park near CMU."
       },
       {
-       "time": "15:00–18:00",
-       "text": "Continue to Pittsburgh and check in near campus."
+       "time": "17:15–18:00",
+       "text": "Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy."
       },
       {
        "time": "18:00–20:00",
-       "text": "Dinner on Forbes Avenue. Pack for tomorrow’s drive."
+       "text": "Check in near campus and have dinner on Forbes Avenue."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "20:45–06:45",
      "hotel": {
       "city": "Oakland Pittsburgh PA",
       "name": "Oakland · near CMU",
@@ -465,51 +489,46 @@
      "day": 7,
      "date": "2027-02-05",
      "dateLabel": "Fri 05 Feb",
-     "title": "Carnegie Mellon → New York · Lunar New Year’s Eve",
-     "schedule": "09:30–10:00 Park and check in at CMU, 5000 Forbes Avenue. 10:00–12:15 Target CMU information session and student-led tour. Registration required. Ask about biological sciences, pre-health and economics. 12:15–13:00 Lunch in Oakland and depart. 13:00–17:00 Drive via Bedford with a 20-minute break, then continue to Harrisburg. 17:00–17:45 Early reunion dinner in Harrisburg. 17:45–21:30 Drive to Midtown, park and check in for three nights. If delayed, start Saturday later.",
-     "rest": "22:00–08:00",
+     "title": "Pittsburgh → New York · Reunion dinner",
+     "schedule": "07:15–09:40 Depart Pittsburgh after breakfast. Stop for coffee and fuel in Bedford. 09:40–12:30 Continue east and have lunch in Harrisburg. 12:30–16:30 Drive to Manhattan. Allow for the Hudson crossing, parking and a short break if needed. 16:30–18:30 Check in for three nights. Browse Herald Square if on time. 18:30–20:30 Chinese New Year’s Eve reunion dinner in Midtown near Koreatown. Reserve a Chinese restaurant ahead. Walk back to the hotel.",
+     "rest": "21:30–07:30",
      "links": [
       {
        "label": "Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA → Bedford PA → Harrisburg PA → Fairfield Inn Times Square South Manhattan",
        "url": "https://www.google.com/maps/dir/?api=1&origin=Carnegie+Mellon+University+5000+Forbes+Ave+Pittsburgh+PA&destination=Fairfield+Inn+Times+Square+South+Manhattan&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA"
       },
       {
-       "label": "CMU · 5 Feb 10:00",
-       "url": "https://admission.cmu.edu/portal/carnegie_mellon_campus_visit?id=65d90e0b-26a6-4643-b57d-23f58b005904"
+       "label": "Fairfield Inn Times Square South Manhattan → Koreatown Manhattan NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=Koreatown+Manhattan+NY&travelmode=driving"
       }
      ],
      "tags": [
-      "schools",
       "travel"
      ],
-     "transport": "About 6h driving plus breaks and Manhattan traffic. Eat before arrival.",
+     "transport": "Drive about 6h25 plus two stops, winter traffic and parking. Keep a flexible dinner reservation.",
      "activities": [
       {
-       "time": "09:30–10:00",
-       "text": "Park and check in at CMU, 5000 Forbes Avenue."
+       "time": "07:15–09:40",
+       "text": "Depart Pittsburgh after breakfast. Stop for coffee and fuel in Bedford."
       },
       {
-       "time": "10:00–12:15",
-       "text": "Target CMU information session and student-led tour. Registration required. Ask about biological sciences, pre-health and economics."
+       "time": "09:40–12:30",
+       "text": "Continue east and have lunch in Harrisburg."
       },
       {
-       "time": "12:15–13:00",
-       "text": "Lunch in Oakland and depart."
+       "time": "12:30–16:30",
+       "text": "Drive to Manhattan. Allow for the Hudson crossing, parking and a short break if needed."
       },
       {
-       "time": "13:00–17:00",
-       "text": "Drive via Bedford with a 20-minute break, then continue to Harrisburg."
+       "time": "16:30–18:30",
+       "text": "Check in for three nights. Browse Herald Square if on time."
       },
       {
-       "time": "17:00–17:45",
-       "text": "Early reunion dinner in Harrisburg."
-      },
-      {
-       "time": "17:45–21:30",
-       "text": "Drive to Midtown, park and check in for three nights. If delayed, start Saturday later."
+       "time": "18:30–20:30",
+       "text": "Chinese New Year’s Eve reunion dinner in Midtown near Koreatown. Reserve a Chinese restaurant ahead. Walk back to the hotel."
       }
      ],
-     "restWindow": "22:00–08:00",
+     "restWindow": "21:30–07:30",
      "hotel": {
       "name": "Fairfield Inn & Suites Manhattan/Times Square South",
       "city": "Midtown West New York",
@@ -519,11 +538,11 @@
      "pits": [
       {
        "area": "Bedford PA",
-       "time": "15:00–15:20"
+       "time": "09:15–09:40"
       },
       {
        "area": "Harrisburg PA",
-       "time": "17:00–17:45"
+       "time": "11:45–12:30"
       }
      ],
      "practical": []
@@ -682,17 +701,21 @@
      "day": 10,
      "date": "2027-02-08",
      "dateLabel": "Mon 08 Feb",
-     "title": "United Nations or Columbia → Ithaca",
-     "schedule": "07:30–09:00 Check out. Brief Grand Central stop if time permits. Reach UN visitor check-in an hour before the tour. 09:00–11:00 UN security and 10:00 guided tour if reserved. Alternative only: Columbia morning campus visit if offered. 11:00–12:00 Collect the car and lunch for the road. 12:00–17:00 Drive to Ithaca with a 30-minute Scranton break. 17:00–20:00 Hotel check-in and dinner at Ithaca Commons.",
-     "rest": "21:30–07:30",
+     "title": "New York → Washington, DC",
+     "schedule": "07:30–09:00 Check out. Grand Central if time permits. Reach UN check-in one hour early. 09:00–11:00 UN security and 10:00 guided tour if reserved. A morning Columbia tour is an alternative. 11:00–12:00 Early lunch and collect the car. 12:00–17:30 Drive to Washington via Newark, Delaware. Stop for 30 minutes and check in for two nights. 17:30–19:00 Lincoln Memorial and Reflecting Pool toward the WWII Memorial if paths are clear. 19:00–20:30 Dinner near the hotel and rest.",
+     "rest": "21:00–07:00",
      "links": [
+      {
+       "label": "801 First Avenue New York → Newark Delaware → National Mall Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York&destination=National+Mall+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
+      },
       {
        "label": "Fairfield Inn Times Square South Manhattan → Grand Central Terminal → 801 First Avenue New York",
        "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=801+First+Avenue+New+York&travelmode=driving&waypoints=Grand+Central+Terminal"
       },
       {
-       "label": "801 First Avenue New York → Scranton PA → Ithaca NY",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York&destination=Ithaca+NY&travelmode=driving&waypoints=Scranton+PA"
+       "label": "National Mall Washington DC → Lincoln Memorial Washington DC → World War II Memorial Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=National+Mall+Washington+DC&destination=World+War+II+Memorial+Washington+DC&travelmode=driving&waypoints=Lincoln+Memorial+Washington+DC"
       },
       {
        "label": "UN guided tour booking",
@@ -711,40 +734,44 @@
       "schools",
       "travel"
      ],
-     "transport": "Allow 4–5 hours by car including a Scranton stop.",
+     "transport": "Allow 4h driving plus the Delaware stop and I-95 congestion. Skip the memorials if delayed.",
      "activities": [
       {
        "time": "07:30–09:00",
-       "text": "Check out. Brief Grand Central stop if time permits. Reach UN visitor check-in an hour before the tour."
+       "text": "Check out. Grand Central if time permits. Reach UN check-in one hour early."
       },
       {
        "time": "09:00–11:00",
-       "text": "UN security and 10:00 guided tour if reserved. Alternative only: Columbia morning campus visit if offered."
+       "text": "UN security and 10:00 guided tour if reserved. A morning Columbia tour is an alternative."
       },
       {
        "time": "11:00–12:00",
-       "text": "Collect the car and lunch for the road."
+       "text": "Early lunch and collect the car."
       },
       {
-       "time": "12:00–17:00",
-       "text": "Drive to Ithaca with a 30-minute Scranton break."
+       "time": "12:00–17:30",
+       "text": "Drive to Washington via Newark, Delaware. Stop for 30 minutes and check in for two nights."
       },
       {
-       "time": "17:00–20:00",
-       "text": "Hotel check-in and dinner at Ithaca Commons."
+       "time": "17:30–19:00",
+       "text": "Lincoln Memorial and Reflecting Pool toward the WWII Memorial if paths are clear."
+      },
+      {
+       "time": "19:00–20:30",
+       "text": "Dinner near the hotel and rest."
       }
      ],
-     "restWindow": "21:30–07:30",
+     "restWindow": "21:00–07:00",
      "hotel": {
-      "name": "Ithaca · family hotel near Cornell",
-      "city": "Ithaca",
-      "url": "https://www.visitithaca.com/places-to-stay/",
-      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+      "city": "Washington, DC",
+      "name": "National Mall / L’Enfant Plaza · family room with parking",
+      "url": "https://washington.org/find-dc-listings/hotels",
+      "status": "8–10 February · two nights, unbooked. Check parking and rates for three."
      },
      "pits": [
       {
-       "area": "Scranton PA",
-       "time": "14:00–14:30"
+       "area": "Newark Delaware",
+       "time": "14:30–15:00"
       }
      ],
      "practical": []
@@ -753,116 +780,130 @@
      "day": 11,
      "date": "2027-02-09",
      "dateLabel": "Tue 09 Feb",
-     "title": "Cornell → Niagara Falls → Toronto",
-     "schedule": "08:30–10:15 Cornell visitor centre and 09:00 tour target. No confirmed slot. Use a campus walk if unavailable. 10:15–13:15 Drive to Batavia and stop for lunch. 13:15–15:45 Continue via Rainbow Bridge into Canada. Allow for queues and parking. 15:45–16:30 Table Rock viewpoints if paths are safe. Shorten this stop if delayed. 16:30–19:15 Drive into Toronto, park and check in. 19:15–20:45 Chinatown dinner.",
-     "rest": "21:30–07:30",
+     "title": "Washington landmarks & museums · optional Virginia",
+     "schedule": "08:00–10:00 White House exterior, then transfer to the US Capitol for photos. Walk west along the National Mall. 10:00–12:00 Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration. 12:00–13:15 Lunch and transfer to L’Enfant Plaza. 13:15–15:45 International Spy Museum interactive mission. Timed tickets needed. 15:45–17:30 Optional Virginia side trip. Drive to Old Town Alexandria for King Street and the Potomac waterfront before dark. In bad weather stay in DC for the Wharf. 17:30–19:45 Early dinner, then return to the same DC hotel. Pack for Cornell.",
+     "rest": "20:45–06:45",
      "links": [
       {
-       "label": "Cornell University Ithaca NY → Batavia NY → Rainbow Bridge Niagara Falls → Table Rock Centre Niagara Falls Ontario → Downtown Toronto Ontario",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Cornell+University+Ithaca+NY&destination=Downtown+Toronto+Ontario&travelmode=driving&waypoints=Batavia+NY%7CRainbow+Bridge+Niagara+Falls%7CTable+Rock+Centre+Niagara+Falls+Ontario"
+       "label": "White House Washington DC → US Capitol Washington DC → National Mall Washington DC → National Air and Space Museum Washington DC → International Spy Museum Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=White+House+Washington+DC&destination=International+Spy+Museum+Washington+DC&travelmode=driving&waypoints=US+Capitol+Washington+DC%7CNational+Mall+Washington+DC%7CNational+Air+and+Space+Museum+Washington+DC"
       },
       {
-       "label": "Cornell · 9 Feb",
-       "url": "https://www.cornell.edu/visit/plan/activities/?date=2-9-2027"
+       "label": "International Spy Museum Washington DC → Waterfront Park Old Town Alexandria VA → National Mall Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=International+Spy+Museum+Washington+DC&destination=National+Mall+Washington+DC&travelmode=driving&waypoints=Waterfront+Park+Old+Town+Alexandria+VA"
+      },
+      {
+       "label": "Spy Museum tickets",
+       "url": "https://www.spymuseum.org/visit/"
+      },
+      {
+       "label": "Smithsonian timed entry",
+       "url": "https://airandspace.si.edu/visit/museum-dc"
+      },
+      {
+       "label": "Old Town Alexandria",
+       "url": "https://visitalexandria.com/old-town/"
       }
      ],
      "tags": [
-      "schools",
       "travel"
      ],
-     "transport": "About 5 hours driving plus lunch, border and parking. Verify Canadian entry, US re-entry and Hertz permission before leaving.",
+     "transport": "Park once near the Mall. Walk or take short taxis. Optional Alexandria loop adds about 32 min of driving before traffic and parking.",
      "activities": [
       {
-       "time": "08:30–10:15",
-       "text": "Cornell visitor centre and 09:00 tour target. No confirmed slot. Use a campus walk if unavailable."
+       "time": "08:00–10:00",
+       "text": "White House exterior, then transfer to the US Capitol for photos. Walk west along the National Mall."
       },
       {
-       "time": "10:15–13:15",
-       "text": "Drive to Batavia and stop for lunch."
+       "time": "10:00–12:00",
+       "text": "Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration."
+      },
+      {
+       "time": "12:00–13:15",
+       "text": "Lunch and transfer to L’Enfant Plaza."
       },
       {
        "time": "13:15–15:45",
-       "text": "Continue via Rainbow Bridge into Canada. Allow for queues and parking."
+       "text": "International Spy Museum interactive mission. Timed tickets needed."
       },
       {
-       "time": "15:45–16:30",
-       "text": "Table Rock viewpoints if paths are safe. Shorten this stop if delayed."
+       "time": "15:45–17:30",
+       "text": "Optional Virginia side trip. Drive to Old Town Alexandria for King Street and the Potomac waterfront before dark. In bad weather stay in DC for the Wharf."
       },
       {
-       "time": "16:30–19:15",
-       "text": "Drive into Toronto, park and check in."
-      },
-      {
-       "time": "19:15–20:45",
-       "text": "Chinatown dinner."
+       "time": "17:30–19:45",
+       "text": "Early dinner, then return to the same DC hotel. Pack for Cornell."
       }
      ],
-     "restWindow": "21:30–07:30",
+     "restWindow": "20:45–06:45",
      "hotel": {
-      "name": "Downtown Toronto · Chinatown / waterfront family room",
-      "city": "Toronto",
-      "url": "https://www.destinationtoronto.com/places-to-stay/",
-      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+      "city": "Washington, DC",
+      "name": "National Mall / L’Enfant Plaza · family room with parking",
+      "url": "https://washington.org/find-dc-listings/hotels",
+      "status": "8–10 February · two nights, unbooked. Check parking and rates for three."
      },
-     "pits": [
-      {
-       "area": "Batavia NY",
-       "time": "12:45–13:15"
-      }
-     ],
+     "pits": [],
      "practical": []
     },
     {
      "day": 12,
      "date": "2027-02-10",
      "dateLabel": "Wed 10 Feb",
-     "title": "Toronto St. George → Montréal",
-     "schedule": "08:30–11:30 Check out and visit the University of Toronto. Take a guided tour only if it ends by 11:15. Otherwise walk King’s College Circle and University College. 11:30–15:00 Drive to Kingston for a 45-minute lunch break. 15:00–19:00 Continue to Montréal and check in. 19:00–21:00 Place d’Armes, Notre-Dame Basilica exterior and dinner in Old Montréal. Skip the walk in snow.",
-     "rest": "21:30–07:30",
+     "title": "Washington → Ithaca · Cornell",
+     "schedule": "07:00–09:50 Drive north via Harrisburg and stop for coffee. 09:50–12:20 Continue to Williamsport and stop for lunch. 12:20–15:00 Drive to Cornell, park and reach the visitor centre. 15:00–16:45 Cornell campus visit. Only take a guided slot if confirmed and on time. Otherwise explore the Arts Quad and library exteriors independently. 17:00–19:15 Check in, have dinner at Ithaca Commons and prepare for the early drive.",
+     "rest": "20:00–06:00",
      "links": [
       {
-       "label": "Nona Macdonald Visitors Centre Toronto → Kingston Ontario → Old Montreal Quebec",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Nona+Macdonald+Visitors+Centre+Toronto&destination=Old+Montreal+Quebec&travelmode=driving&waypoints=Kingston+Ontario"
+       "label": "National Mall Washington DC → Harrisburg PA → Williamsport PA → Cornell University Ithaca NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=National+Mall+Washington+DC&destination=Cornell+University+Ithaca+NY&travelmode=driving&waypoints=Harrisburg+PA%7CWilliamsport+PA"
       },
       {
-       "label": "St. George campus tours",
-       "url": "https://apply.adm.utoronto.ca/portal/StGeorgeCampusTours"
+       "label": "Cornell · 10 Feb",
+       "url": "https://www.cornell.edu/visit/plan/activities/?date=2-10-2027"
       }
      ],
      "tags": [
       "schools",
       "travel"
      ],
-     "transport": "About 5h30 driving via Highway 401 plus lunch and traffic.",
+     "transport": "About 5h50 driving plus two stops. Afternoon tour unconfirmed. Avoid losing rest to a late arrival.",
      "activities": [
       {
-       "time": "08:30–11:30",
-       "text": "Check out and visit the University of Toronto. Take a guided tour only if it ends by 11:15. Otherwise walk King’s College Circle and University College."
+       "time": "07:00–09:50",
+       "text": "Drive north via Harrisburg and stop for coffee."
       },
       {
-       "time": "11:30–15:00",
-       "text": "Drive to Kingston for a 45-minute lunch break."
+       "time": "09:50–12:20",
+       "text": "Continue to Williamsport and stop for lunch."
       },
       {
-       "time": "15:00–19:00",
-       "text": "Continue to Montréal and check in."
+       "time": "12:20–15:00",
+       "text": "Drive to Cornell, park and reach the visitor centre."
       },
       {
-       "time": "19:00–21:00",
-       "text": "Place d’Armes, Notre-Dame Basilica exterior and dinner in Old Montréal. Skip the walk in snow."
+       "time": "15:00–16:45",
+       "text": "Cornell campus visit. Only take a guided slot if confirmed and on time. Otherwise explore the Arts Quad and library exteriors independently."
+      },
+      {
+       "time": "17:00–19:15",
+       "text": "Check in, have dinner at Ithaca Commons and prepare for the early drive."
       }
      ],
-     "restWindow": "21:30–07:30",
+     "restWindow": "20:00–06:00",
      "hotel": {
-      "city": "Old Montreal Quebec",
-      "name": "Old Montréal · hotel with parking",
-      "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20Old%20Montreal%20Quebec",
-      "status": "Suggested · check parking and rates for three"
+      "name": "Ithaca · family hotel near Cornell",
+      "city": "Ithaca",
+      "url": "https://www.visitithaca.com/places-to-stay/",
+      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
      },
      "pits": [
       {
-       "area": "Kingston Ontario",
-       "time": "14:15–15:00"
+       "area": "Harrisburg PA",
+       "time": "09:30–09:50"
+      },
+      {
+       "area": "Williamsport PA",
+       "time": "11:45–12:20"
       }
      ],
      "practical": []
@@ -871,13 +912,13 @@
      "day": 13,
      "date": "2027-02-11",
      "dateLabel": "Thu 11 Feb",
-     "title": "Montréal → Dartmouth → Boston",
-     "schedule": "08:00–10:45 Drive south and clear US immigration en route to Burlington, Vermont. 10:45–11:15 Refreshments and fuel. Adjust to border queues. 11:15–14:00 Continue to Hanover, lunch and campus check-in. 14:00–16:00 Dartmouth guided tour and alumni conversation if arranged. Leave by 16:00. 16:00–20:00 Drive to Hilton Boston Logan Airport, check in and have dinner.",
+     "title": "Ithaca → Dartmouth → Boston",
+     "schedule": "06:15–08:35 Leave Ithaca and stop for breakfast in Oneonta. 08:35–11:30 Drive through eastern New York into Vermont. Break for fuel and an early lunch in Bennington. 11:30–13:45 Continue to Hanover. Park and check in for the campus visit. 14:00–16:00 Target Dartmouth guided visit and alumni chat. Unconfirmed. Keep a short campus walk as backup. 16:00–20:00 Drive to Hilton Boston Logan Airport, check in and have dinner.",
      "rest": "21:30–07:30",
      "links": [
       {
-       "label": "Old Montreal Quebec → Burlington VT → Dartmouth College Hanover NH",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Old+Montreal+Quebec&destination=Dartmouth+College+Hanover+NH&travelmode=driving&waypoints=Burlington+VT"
+       "label": "Ithaca NY → Oneonta NY → Bennington VT → Dartmouth College Hanover NH",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Ithaca+NY&destination=Dartmouth+College+Hanover+NH&travelmode=driving&waypoints=Oneonta+NY%7CBennington+VT"
       },
       {
        "label": "Dartmouth College Hanover → Hilton Boston Logan Airport",
@@ -892,23 +933,23 @@
       "schools",
       "travel"
      ],
-     "transport": "About 5h30 driving before border, stops and campus. Notify Dartmouth if delayed.",
+     "transport": "Longest day. Drive about 5h35 to Hanover plus stops, then 2h10 to Logan before traffic. Shorten Dartmouth if delayed and leave by 16:00.",
      "activities": [
       {
-       "time": "08:00–10:45",
-       "text": "Drive south and clear US immigration en route to Burlington, Vermont."
+       "time": "06:15–08:35",
+       "text": "Leave Ithaca and stop for breakfast in Oneonta."
       },
       {
-       "time": "10:45–11:15",
-       "text": "Refreshments and fuel. Adjust to border queues."
+       "time": "08:35–11:30",
+       "text": "Drive through eastern New York into Vermont. Break for fuel and an early lunch in Bennington."
       },
       {
-       "time": "11:15–14:00",
-       "text": "Continue to Hanover, lunch and campus check-in."
+       "time": "11:30–13:45",
+       "text": "Continue to Hanover. Park and check in for the campus visit."
       },
       {
        "time": "14:00–16:00",
-       "text": "Dartmouth guided tour and alumni conversation if arranged. Leave by 16:00."
+       "text": "Target Dartmouth guided visit and alumni chat. Unconfirmed. Keep a short campus walk as backup."
       },
       {
        "time": "16:00–20:00",
@@ -924,8 +965,12 @@
      },
      "pits": [
       {
-       "area": "Burlington VT",
-       "time": "10:45–11:15"
+       "area": "Oneonta NY",
+       "time": "08:15–08:35"
+      },
+      {
+       "area": "Bennington VT",
+       "time": "11:00–11:30"
       }
      ],
      "practical": []

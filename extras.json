@@ -14,7 +14,7 @@
    "id": "northwestern",
    "city": "Evanston / Chicago",
    "website": "https://www.northwestern.edu",
-   "zhName": "Northwestern University 西北大學"
+   "zhName": "Northwestern University 西北大学"
   },
   "notredame": {
    "name": "University of Notre Dame",
@@ -30,7 +30,7 @@
    "id": "notredame",
    "city": "Notre Dame / South Bend",
    "website": "https://www.nd.edu",
-   "zhName": "University of Notre Dame 聖母大學"
+   "zhName": "University of Notre Dame 圣母大学"
   },
   "michigan": {
    "name": "University of Michigan, Ann Arbor",
@@ -46,7 +46,7 @@
    "id": "michigan",
    "city": "Ann Arbor",
    "website": "https://www.umich.edu",
-   "zhName": "University of Michigan 密歇根大學"
+   "zhName": "University of Michigan 密歇根大学"
   },
   "cornell": {
    "name": "Cornell University",
@@ -62,7 +62,7 @@
    "id": "cornell",
    "city": "Ithaca",
    "website": "https://www.cornell.edu",
-   "zhName": "Cornell University 康奈爾大學"
+   "zhName": "Cornell University 康奈尔大学"
   },
   "dartmouth": {
    "name": "Dartmouth College",
@@ -78,7 +78,7 @@
    "id": "dartmouth",
    "city": "Hanover",
    "website": "https://www.dartmouth.edu",
-   "zhName": "Dartmouth College 達特茅斯學院"
+   "zhName": "Dartmouth College 达特茅斯学院"
   },
   "bu": {
    "name": "Boston University",
@@ -94,7 +94,7 @@
    "id": "bu",
    "city": "Boston",
    "website": "https://www.bu.edu",
-   "zhName": "Boston University 波士頓大學"
+   "zhName": "Boston University 波士顿大学"
   },
   "wellesley": {
    "name": "Wellesley College",
@@ -110,12 +110,12 @@
    "id": "wellesley",
    "city": "Wellesley / Boston",
    "website": "https://www.wellesley.edu",
-   "zhName": "Wellesley College 韋爾斯利學院"
+   "zhName": "Wellesley College 韦尔斯利学院"
   },
   "uchicago": {
    "id": "uchicago",
    "name": "University of Chicago",
-   "zhName": "芝加哥 University of Chicago 芝加哥大學",
+   "zhName": "芝加哥 University of Chicago 芝加哥大学",
    "city": "Chicago",
    "usNews": 9,
    "usNewsCategory": "National Universities",
@@ -131,7 +131,7 @@
   "columbia": {
    "id": "columbia",
    "name": "Columbia University",
-   "zhName": "紐約 Columbia University 哥倫比亞大學",
+   "zhName": "纽约 Columbia University 哥伦比亚大学",
    "city": "New York City",
    "usNews": 12,
    "usNewsCategory": "National Universities",
@@ -144,30 +144,15 @@
    "usNewsVerification": "student newspaper reporting U.S. News; checked 25 October 2026",
    "website": "https://www.columbia.edu/"
   },
-  "toronto": {
-   "id": "toronto",
-   "name": "University of Toronto · St. George Campus",
-   "zhName": "多倫多 University of Toronto · St. George校區",
-   "city": "Toronto",
-   "website": "https://future.utoronto.ca/visit",
-   "usNews": null,
-   "usNewsCategory": "Outside US national university ranking",
-   "usNewsEdition": 2027,
-   "usNewsSource": "https://www.utoronto.ca/about-u-of-t/quick-facts",
-   "qs": 32,
-   "qsEdition": 2027,
-   "qsStatus": "ranked",
-   "qsSource": "https://www.topuniversities.com/universities/university-toronto"
-  },
   "cmu": {
    "id": "cmu",
    "name": "Carnegie Mellon University",
-   "zhName": "Carnegie Mellon 卡內基美隆大學",
+   "zhName": "Carnegie Mellon 卡内基美隆大学",
    "city": "Pittsburgh",
    "usNews": null,
    "qs": null,
    "usNewsCategory": "National Universities",
-   "website": "https://admission.cmu.edu/portal/carnegie_mellon_campus_visit?id=65d90e0b-26a6-4643-b57d-23f58b005904",
+   "website": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
    "usNewsSource": "https://www.usnews.com/best-colleges/carnegie-mellon-university-3242",
    "qsSource": "https://www.topuniversities.com/universities/carnegie-mellon-university"
   }
@@ -197,8 +182,8 @@
     },
     {
      "id": "cmu",
-     "day": 7,
-     "kind": "target"
+     "day": 6,
+     "kind": "self"
     },
     {
      "id": "columbia",
@@ -207,11 +192,6 @@
     },
     {
      "id": "cornell",
-     "day": 11,
-     "kind": "target"
-    },
-    {
-     "id": "toronto",
      "day": 12,
      "kind": "conditional"
     },
@@ -235,7 +215,7 @@
     {
      "key": "LA",
      "label": "Los Angeles",
-     "zhLabel": "洛杉磯",
+     "zhLabel": "洛杉矶",
      "coords": [
       -118.25,
       34.05
@@ -279,7 +259,7 @@
     {
      "key": "Pittsburgh",
      "label": "Pittsburgh",
-     "zhLabel": "匹茲堡",
+     "zhLabel": "匹兹堡",
      "coords": [
       -79.94,
       40.44
@@ -290,12 +270,23 @@
     {
      "key": "NYC",
      "label": "New York City",
-     "zhLabel": "紐約",
+     "zhLabel": "纽约",
      "coords": [
       -73.99,
       40.75
      ],
      "days": "D7–10",
+     "mode": "drive"
+    },
+    {
+     "key": "Washington",
+     "label": "Washington, DC",
+     "zhLabel": "华盛顿",
+     "days": "D10–12",
+     "coords": [
+      -77.04,
+      38.9
+     ],
      "mode": "drive"
     },
     {
@@ -306,41 +297,8 @@
       -76.5,
       42.44
      ],
-     "days": "D10–11",
+     "days": "D12–13",
      "mode": "drive"
-    },
-    {
-     "key": "Niagara",
-     "label": "Niagara Falls",
-     "zhLabel": "Niagara Falls",
-     "coords": [
-      -79.08,
-      43.08
-     ],
-     "days": "D11",
-     "mode": "drive"
-    },
-    {
-     "key": "Toronto",
-     "label": "Toronto",
-     "zhLabel": "多倫多",
-     "coords": [
-      -79.38,
-      43.65
-     ],
-     "days": "D11–12",
-     "mode": "drive"
-    },
-    {
-     "key": "Montréal",
-     "label": "Montréal",
-     "zhLabel": "蒙特利爾",
-     "coords": [
-      -73.56,
-      45.5
-     ],
-     "mode": "drive",
-     "days": "D12–13"
     },
     {
      "key": "Hanover",
@@ -356,7 +314,7 @@
     {
      "key": "Boston",
      "label": "Boston / Wellesley · Hilton Logan",
-     "zhLabel": "波士頓／Wellesley・Hilton Logan",
+     "zhLabel": "波士顿／Wellesley・Hilton Logan",
      "coords": [
       -71.06,
       42.36
@@ -374,10 +332,24 @@
      "day": 1
     },
     {
+     "id": "griffith",
+     "name": "Griffith Observatory",
+     "city": "Los Angeles",
+     "nature": "La La Land · astronomy and skyline",
+     "day": 1
+    },
+    {
      "id": "santamonica",
-     "name": "Santa Monica Pier · State Beach · Third Street Promenade",
+     "name": "Santa Monica Pier · State Beach",
      "city": "Los Angeles",
      "nature": "13:15 arrival · Pier / shops / beach · stay through sunset",
+     "day": 1
+    },
+    {
+     "id": "hermosa",
+     "name": "The Lighthouse Café · Hermosa Beach Pier",
+     "city": "Hermosa Beach",
+     "nature": "La La Land · jazz club exterior and pier",
      "day": 1
     },
     {
@@ -472,31 +444,45 @@
      "nature": "Historic railway architecture / famous street"
     },
     {
-     "id": "toronto",
-     "name": "Toronto · downtown / Chinatown",
-     "city": "Toronto",
-     "nature": "Short city visit · one evening and one morning",
+     "id": "smithsonian",
+     "name": "Smithsonian National Air and Space Museum",
+     "city": "Washington DC",
+     "nature": "Two-hour aviation / space highlights · timed entry required",
      "day": 11
     },
     {
-     "id": "niagara",
-     "name": "Niagara Falls · Table Rock viewpoints",
-     "city": "Niagara Falls, Ontario",
-     "nature": "Short winter daylight viewpoint stop · no Journey Behind the Falls or cruise on this campus-tour day",
+     "id": "nationalmall",
+     "name": "White House · US Capitol · eastern National Mall",
+     "city": "Washington DC",
+     "nature": "Exterior photographs / short public-space walk · no interior government tours",
      "day": 11
     },
     {
-     "id": "montreal",
-     "name": "Place d’Armes · Old Montréal",
-     "city": "Montréal",
-     "nature": "Historic square and basilica exterior",
-     "day": 12
+     "id": "spymuseum",
+     "day": 11,
+     "name": "International Spy Museum",
+     "city": "Washington DC",
+     "nature": "Interactive espionage / undercover mission · 2.5h · timed tickets"
+    },
+    {
+     "id": "lincoln",
+     "name": "Lincoln Memorial",
+     "city": "Washington DC",
+     "day": 10,
+     "nature": "Evening walk by the Reflecting Pool"
+    },
+    {
+     "id": "alexandria",
+     "name": "Old Town Alexandria",
+     "city": "Alexandria, VA",
+     "day": 11,
+     "nature": "Optional King Street walk and waterfront dinner"
     }
    ],
    "patches": {},
    "detourNote": [
     "Stops are included in the daily times. If winter delays reduce overnight rest, move the next departure later.",
-    "每日時間已包括中途停留。如冬季路況延誤，請延遲翌日出發以保留十小時休息。"
+    "每日时间已包括中途停留。如冬季路况延误，请延迟翌日出发以保留十小时休息。"
    ]
   }
  },
@@ -525,29 +511,29 @@
    "purpose": "Meal, fuel and restroom break",
    "source": "https://www.google.com/maps/search/?api=1&query=Harrisburg%20PA"
   },
-  "Scranton PA": {
-   "name": "Scranton PA",
-   "query": "Scranton PA",
+  "Newark Delaware": {
+   "name": "Newark Delaware",
+   "query": "Newark Delaware",
    "purpose": "Meal, fuel and restroom break",
-   "source": "https://www.google.com/maps/search/?api=1&query=Scranton%20PA"
+   "source": "https://www.google.com/maps/search/?api=1&query=Newark%20Delaware"
   },
-  "Batavia NY": {
-   "name": "Batavia NY",
-   "query": "Batavia NY",
+  "Williamsport PA": {
+   "name": "Williamsport PA",
+   "query": "Williamsport PA",
    "purpose": "Meal, fuel and restroom break",
-   "source": "https://www.google.com/maps/search/?api=1&query=Batavia%20NY"
+   "source": "https://www.google.com/maps/search/?api=1&query=Williamsport%20PA"
   },
-  "Kingston Ontario": {
-   "name": "Kingston Ontario",
-   "query": "Kingston Ontario",
+  "Oneonta NY": {
+   "name": "Oneonta NY",
+   "query": "Oneonta NY",
    "purpose": "Meal, fuel and restroom break",
-   "source": "https://www.google.com/maps/search/?api=1&query=Kingston%20Ontario"
+   "source": "https://www.google.com/maps/search/?api=1&query=Oneonta%20NY"
   },
-  "Burlington VT": {
-   "name": "Burlington VT",
-   "query": "Burlington VT",
+  "Bennington VT": {
+   "name": "Bennington VT",
+   "query": "Bennington VT",
    "purpose": "Meal, fuel and restroom break",
-   "source": "https://www.google.com/maps/search/?api=1&query=Burlington%20VT"
+   "source": "https://www.google.com/maps/search/?api=1&query=Bennington%20VT"
   }
  },
  "rankingEdition": 2027,
@@ -657,9 +643,9 @@
  "routeSelection": {
   "B": {
    "style": "Balanced",
-   "campuses": 11,
-   "bases": 12,
-   "places": 27
+   "campuses": 10,
+   "bases": 10,
+   "places": 29
   }
  },
  "designSkill": {
@@ -681,12 +667,12 @@
    "day": 4,
    "when": [
     "2 Feb 2027 · 09:00–about 11:00 CST",
-    "2027年2月2日 · 09:00–約11:00（中部時間）"
+    "2027年2月2日 · 09:00–约11:00（中部时间）"
    ],
    "place": "Rosenwald Hall · 1101 E 58th Street, Chicago",
    "arrival": [
     "Allow at least 30 minutes to park and walk to Rosenwald Hall; check in with the student greeter. 45-minute admissions-officer presentation, then a 60–70-minute student-led tour.",
-    "泊車及步行至Rosenwald Hall最少預留30分鐘，向學生接待員報到。先由招生官主持45分鐘說明會，再由學生帶領60–70分鐘導覽。"
+    "停车及步行至Rosenwald Hall最少预留30分钟，向学生接待员报到。先由招生官主持45分钟说明会，再由学生带领60–70分钟导览。"
    ],
    "directions": "https://collegeadmissions.uchicago.edu/visit/directions-accommodations/location-and-directions",
    "pdfUrl": "resources/uchicago-confirmation-public.pdf"
@@ -696,12 +682,12 @@
    "day": 14,
    "when": [
     "12 Feb 2027 · 13:30–15:30 EST",
-    "2027年2月12日 · 13:30–15:30（東部時間）"
+    "2027年2月12日 · 13:30–15:30（东部时间）"
    ],
    "place": "Admissions Reception Center / Leventhal Visitor Center · 233 Bay State Road, Boston",
    "arrival": [
     "Arrive 20–30 minutes early: aim for 13:00–13:10. Allow time to park and locate the visitor center.",
-    "提前20–30分鐘抵達，目標13:00–13:10報到；另預留泊車及尋找訪客中心的時間。"
+    "提前20–30分钟抵达，目标13:00–13:10报到；另预留停车及寻找访客中心的时间。"
    ],
    "directions": "https://www.bu.edu/admissions/visit-us/campus/directions/",
    "pdfUrl": "resources/boston-university-confirmation-public.pdf"

@@ -23,7 +23,7 @@
    "breakfast": true,
    "parking": [
     "Parking extra; confirm current fee",
-    "泊車另計；須確認最新收費"
+    "停车另计；须确认最新收费"
    ],
    "url": "https://www.booking.com/hotel/us/best-western-stovall-s-inn.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
    "routes": "B"
@@ -45,7 +45,7 @@
    "breakfast": true,
    "parking": [
     "US$30/night parking, separately budgeted",
-    "泊車每晚 US$30，另行預算"
+    "停车每晚 US$30，另行预算"
    ],
    "url": "https://www.booking.com/hotel/us/best-western-plus-park-place-inn-mini-suites.html?checkin=2027-01-30&checkout=2027-02-01&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
    "routes": "B"
@@ -67,7 +67,7 @@
    "breakfast": false,
    "parking": [
     "US$35/night valet; public garage alternative",
-    "代客泊車每晚 US$35；亦可比較公共停車場"
+    "代客停车每晚 US$35；亦可比较公共停车场"
    ],
    "url": "https://www.booking.com/hotel/us/graduate-evanston.html?checkin=2027-02-01&checkout=2027-02-03&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
    "routes": "B"
@@ -88,14 +88,14 @@
    "cap": 2500,
    "note": [
     "Hilton Boston Logan is booked: HK$3,911.73 for two nights, debit scheduled 7 Feb; not paid yet. This forecast replaces two estimated nights with that total; the other 12 nights remain allowances / researched quotes. No breakfast at Hilton.",
-    "Hilton Boston Logan已訂：兩晚HK$3,911.73，預定2月7日扣款，尚未付款。估算已用此總額取代原先兩晚預留，其餘12晚仍為估算／查詢報價。Hilton不包早餐。"
+    "Hilton Boston Logan已订：两晚HK$3,911.73，预定2月7日扣款，尚未付款。估算已用此总额取代原先两晚预留，其余12晚仍为估算／查询报价。Hilton不包早餐。"
    ]
   },
   {
    "key": "hertz",
    "name": [
     "Hertz · both rentals",
-    "Hertz・兩段租車"
+    "Hertz・两段租车"
    ],
    "range": [
     1400,
@@ -105,7 +105,7 @@
    "cap": 1300,
    "note": [
     "Includes an extra US$100–250 allowance (central US$150) to keep the eastern rental until 12 Feb 18:30; this is not a Hertz quote. Reprice rental days, coverage, taxes and toll package before booking. Fuel, tolls and parking separate.",
-    "已加US$100–250預留（中位US$150），把東部租車保留至2月12日18:30，並非Hertz報價。預訂前重新確認租車日數、保障、稅項及路費套餐；油費、路費及泊車另計。"
+    "已加US$100–250预留（中位US$150），把东部租车保留至2月12日18:30，并非Hertz报价。预订前重新确认租车日数、保障、税项及路费套餐；油费、路费及停车另计。"
    ]
   },
   {
@@ -122,14 +122,14 @@
    "cap": 600,
    "note": [
     "One checked bag per person allowed for in the estimate. Exact flights and fares unconfirmed.",
-    "估算已預留每人一件寄艙行李；實際航班及票價未確認。"
+    "估算已预留每人一件寄舱行李；实际航班及票价未确认。"
    ]
   },
   {
    "key": "food",
    "name": [
     "Meals · 15 US days",
-    "餐飲・15 個美國日"
+    "餐饮・15 个美国日"
    ],
    "range": [
     1200,
@@ -139,14 +139,14 @@
    "cap": 1200,
    "note": [
     "US$80–110 per family per day, including meal taxes / ordinary tips. Use included hotel breakfasts, warm Asian meals and casual food; no shopping.",
-    "全家每日 US$80–110，包含餐飲稅及一般小費。利用酒店早餐、熱食亞洲餐及簡便餐飲；不包括購物。"
+    "全家每日 US$80–110，包含餐饮税及一般小费。利用酒店早餐、热食亚洲餐及简便餐饮；不包括购物。"
    ]
   },
   {
    "key": "activities",
    "name": [
     "Admissions & experiences",
-    "門票及體驗"
+    "门票及体验"
    ],
    "range": [
     1500,
@@ -156,14 +156,14 @@
    "cap": 1450,
    "note": [
     "Disneyland, one Broadway show, NBC, MSG, Met, UN, island ferry and a planetarium allowance. No helicopter or live-game tickets.",
-    "包含 Disneyland、一場 Broadway、NBC、MSG、Met、UN、上島渡輪及天文館預留；不包括直升機或現場球賽。"
+    "包含 Disneyland、一场 Broadway、NBC、MSG、Met、UN、上岛渡轮及天文馆预留；不包括直升机或现场球赛。"
    ]
   },
   {
    "key": "road",
    "name": [
     "Fuel, tolls, parking & taxis",
-    "油費、路費、泊車及的士"
+    "油费、路费、停车及出租车"
    ],
    "range": [
     750,
@@ -173,14 +173,14 @@
    "cap": 650,
    "note": [
     "Includes NYC taxis, Hilton self-parking on 11 Feb (currently US$58/day; billing to confirm) and US$40–70 allowance for BU / Boston parking. Hilton’s free rental-car shuttle and Terminal E walkway replace the two Boston hotel / airport taxis.",
-    "包含紐約的士、11日晚Hilton自行泊車（現行US$58／日，計費待確認）及BU／波士頓泊車US$40–70預留。Hilton免費租車中心接駁及Terminal E有蓋步道取代兩段波士頓酒店／機場的士。"
+    "包含纽约出租车、11日晚Hilton自行停车（现行US$58／日，计费待确认）及BU／波士顿停车US$40–70预留。Hilton免费租车中心接驳及Terminal E有盖步道取代两段波士顿酒店／机场出租车。"
    ]
   },
   {
    "key": "other",
    "name": [
     "Travel insurance, data & laundry",
-    "旅遊保險、上網及洗衣"
+    "旅游保险、上网及洗衣"
    ],
    "range": [
     150,
@@ -190,14 +190,14 @@
    "cap": 150,
    "note": [
     "Planning allowance; entry permissions, shopping, souvenirs and any extra Seoul stopover spend excluded. Add these if applicable.",
-    "預算估算；不包括入境證件、購物、紀念品或首爾轉機額外消費，如適用須另加。"
+    "预算估算；不包括入境证件、购物、纪念品或首尔转机额外消费，如适用须另加。"
    ]
   },
   {
    "key": "reserve",
    "name": [
     "Unspent contingency",
-    "保留備用金"
+    "保留备用金"
    ],
    "range": [
     750,
@@ -207,7 +207,7 @@
    "cap": 533,
    "note": [
     "Keep available for winter disruption and rate changes; do not spend this on upgrades.",
-    "保留應付冬季延誤及價格變動，勿用於升級消費。"
+    "保留应付冬季延误及价格变动，勿用于升级消费。"
    ]
   }
  ],
@@ -218,7 +218,7 @@
    "https://www.hilton.com/en/hotels/chiskhx-hampton-suites-chicago-north-shore-skokie/",
    [
     "Breakfast and parking included; 20–35min planning drive to Northwestern. Date-specific rate not obtained.",
-    "包含早餐及泊車；往 Northwestern 預留 20–35 分鐘開車，未取得指定日期報價。"
+    "包含早餐及停车；往 Northwestern 预留 20–35 分钟开车，未取得指定日期报价。"
    ]
   ],
   [
@@ -227,7 +227,7 @@
    "https://www.hilton.com/en/hotels/arbvwhx-hampton-ann-arbor-south/",
    [
     "Breakfast / parking included; budget US$140–190 for a family room including tax, unquoted.",
-    "包含早餐及泊車；全家房間含稅估算 US$140–190，未報價。"
+    "包含早餐及停车；全家房间含税估算 US$140–190，未报价。"
    ]
   ],
   [
@@ -236,7 +236,7 @@
    "https://www.newparkeventvenue.com/book-a-suite",
    [
     "Keep one specialty night if affordable; confirm winter operation, three-person occupancy and cleaning fees. Allow US$220–320 all-in, unquoted.",
-    "預算容許可保留一晚特色住宿；須確認冬季營業、三人入住及清潔費。全包估算 US$220–320，未報價。"
+    "预算容许可保留一晚特色住宿；须确认冬季营业、三人入住及清洁费。全包估算 US$220–320，未报价。"
    ]
   ]
  ],
@@ -245,20 +245,20 @@
    "id": "island",
    "name": [
     "Statue City Cruises · island visit",
-    "Statue City Cruises・上島參觀"
+    "Statue City Cruises・上岛参观"
    ],
    "cost": 78,
    "price": [
     "US$26 × 3 = US$78 · current published fare",
-    "US$26 × 3 = US$78・現行公布票價"
+    "US$26 × 3 = US$78・现行公布票价"
    ],
    "time": [
     "Sun 7 Feb · 09:15–12:30",
-    "2月7日週日・09:15–12:30"
+    "2月7日周日・09:15–12:30"
    ],
    "text": [
     "The only option here that lands on Liberty Island. Includes island grounds and museum; no Ellis Island stop in this schedule, no crown climb. Best for learning the history.",
-    "本比較中唯一登上 Liberty Island 的選項。包含島上景點及博物館；本行程不前往 Ellis Island，亦不攀登皇冠，最適合深入了解歷史。"
+    "本比较中唯一登上 Liberty Island 的选项。包含岛上景点及博物馆；本行程不前往 Ellis Island，亦不攀登皇冠，最适合深入了解历史。"
    ],
    "source": "https://www.nps.gov/stli/planyourvisit/fees.htm",
    "stops": [
@@ -272,20 +272,20 @@
    "id": "free",
    "name": [
     "Staten Island Ferry · harbour view",
-    "Staten Island Ferry・海港遠眺"
+    "Staten Island Ferry・海港远眺"
    ],
    "cost": 0,
    "price": [
     "Free · no island landing",
-    "免費・不登 Liberty Island"
+    "免费・不登 Liberty Island"
    ],
    "time": [
     "Sun 7 Feb · 09:00–10:30 return excursion",
-    "2月7日週日・09:00–10:30 來回"
+    "2月7日周日・09:00–10:30 来回"
    ],
    "text": [
     "About 25min each crossing plus terminal waiting and reboarding. View the Statue from a distance; then use 10:30–12:15 for Wall Street / Federal Hall exterior and the 9/11 Memorial plaza. Museum not included.",
-    "每程約25分鐘，另計候船及重新登船。從遠處觀看 Statue；10:30–12:15 可選 Wall Street／Federal Hall 外觀及 9/11 Memorial 廣場，不包括博物館。"
+    "每程约25分钟，另计候船及重新登船。从远处观看 Statue；10:30–12:15 可选 Wall Street／Federal Hall 外观及 9/11 Memorial 广场，不包括博物馆。"
    ],
    "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
    "stops": [
@@ -309,11 +309,11 @@
    ],
    "time": [
     "Sun 7 Feb · target 10:00–11:00 sailing",
-    "2月7日週日・目標10:00–11:00航程"
+    "2月7日周日・目标10:00–11:00航程"
    ],
    "text": [
     "A narrated skyline / Statue photo cruise from Pier 83, with indoor seating. No island landing. Reserve only if a winter departure returns by 11:15; otherwise choose the island or free ferry. Allow 30–45min boarding buffer.",
-    "由 Pier 83 出發，沿途講解城市天際線及拍攝 Statue，設室內座位，不登島。只選擇可在11:15前返回的冬季班次，另預留30–45分鐘登船；否則選上島或免費渡輪。"
+    "由 Pier 83 出发，沿途讲解城市天际线及拍摄 Statue，设室内座位，不登岛。只选择可在11:15前返回的冬季班次，另预留30–45分钟登船；否则选上岛或免费渡轮。"
    ],
    "source": "https://www.circleline.com/sightseeing-cruises/statue-of-liberty/liberty-cruise",
    "stops": [
@@ -327,27 +327,27 @@
    "id": "heli",
    "name": [
     "HeliNY · New Yorker helicopter",
-    "HeliNY・New Yorker 直升機"
+    "HeliNY・New Yorker 直升机"
    ],
    "cost": 912,
    "price": [
     "US$304/person · US$912 family before any further tax / extras",
-    "每人 US$304・全家 US$912，其他適用稅項及附加消費另計"
+    "每人 US$304・全家 US$912，其他适用税项及附加消费另计"
    ],
    "time": [
     "Monday 8 Feb only · conditional 10:00 flight",
-    "只安排2月8日週一・暫定10:00起飛"
+    "只安排2月8日周一・暂定10:00起飞"
    ],
    "text": [
     "Monday only. Replaces the UN or Columbia visit. Confirm weather and flight before paying.",
-    "只限週一，取代聯合國或哥倫比亞大學行程。付款前確認天氣及航班。"
+    "只限周一，取代联合国或哥伦比亚大学行程。付款前确认天气及航班。"
    ],
    "source": "https://heliny.com/helicopter-tours/the-new-yorker-tour/",
    "stops": [
     "Fairfield Inn Times Square South Manhattan",
     "Downtown Manhattan Heliport",
-    "Scranton PA",
-    "Ithaca NY"
+    "Newark Delaware",
+    "National Mall Washington DC"
    ]
   }
  ],
@@ -416,14 +416,14 @@
    ],
    "room": [
     "Two queen beds · accessible room with bathtub · three guests",
-    "兩張Queen床・無障礙浴缸房・三位住客"
+    "两张Queen床・无障碍浴缸房・三位住客"
    ]
   }
  ],
  "routeNotes": {
   "B": [
-   "4 Feb Pittsburgh · 5–8 New York · 8 Ithaca · 9 Toronto · 10 Montréal · 11–13 Boston. Reprice rooms, parking and cross-border driving. Budget remains provisional.",
-   "2月4日匹茲堡、5–8日紐約、8日 Ithaca、9日多倫多、10日蒙特利爾、11–13日波士頓。房價、泊車及跨境車費待重估。"
+   "4 Feb Pittsburgh · 5–8 New York · 8–10 Washington · 10 Ithaca · 11–13 Boston. Recheck hotel rates, parking and tolls. Shopping and museum tickets need fresh quotes.",
+   "2月4日匹兹堡、5–8日纽约、8–10日华盛顿、10日 Ithaca、11–13日波士顿。酒店、停车、路费、购物及博物馆门票待重估。"
   ]
  }
 }
