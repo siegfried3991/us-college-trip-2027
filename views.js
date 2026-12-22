@@ -63,22 +63,23 @@ function layoutTrip(){
    if(n===0){
     west.innerHTML='<div class="legTitle">'+L('29 Jan · Airport check-in by 21:55','1月29日 · 21:55 前抵达香港机场办理登机')+'</div><div class="airlegs"><b>HKG → ICN</b><span>KE2012 · 30 Jan · 00:55 → 05:20</span><b>ICN → LAX</b><span>KE017 · 30 Jan · 14:30 → 08:30</span><small>'+L('Local times · Arrive on 30 January','均为当地时间 · 1月30日抵达洛杉矶')+'</small></div>';return;
    }
-   const park=n===2,back=n===3;
+   if(n===2)return renderPark(west);
+   const back=n===3;
    const ca=[[84,63,'Santa Monica',1,75,-26],[177,167,'LAX',1,-58,6],[254,212,'SpaceX',1,12,49],[605,296,'Anaheim',2,-21,53],[181,278,'Hermosa Beach',1,0,59],[404,72,L('Griffith Observatory','格里菲斯天文台'),1,123,-21]];
-   const places=park?[[243,311,"Stovall’s Inn",2,-101,8],[379,104,L('Disneyland Park','迪士尼乐园'),2,113,7]]:ca;
-   const header=n===0?L('29–30 Jan · Hong Kong → Seoul → Los Angeles','1月29至30日 · 香港 → 首尔 → 洛杉矶'):back?L('1 Feb · LAX → Chicago · flight pending','2月1日 · 洛杉矶 → 芝加哥 · 机票待订'):park?L('31 Jan · Anaheim · 20–25 min each way','1月31日 · Anaheim · 单程步行20–25分钟'):L('30 Jan · Los Angeles → Anaheim','1月30日 · 洛杉矶 → Anaheim');
-   const bg=park?`<rect width="688" height="382" fill="#f4f1e9"/><rect x="75" y="-30" width="482" height="117" rx="32" fill="#c9e6cc"/><rect x="280" y="146" width="270" height="115" rx="20" fill="#d1e8cf"/><path d="M0 283H688 M250 382V215Q250 162 201 113L168 0 M582 0V382 M0 128H572" stroke="white" stroke-width="18" fill="none"/><g class="minor"><text x="423" y="207">California Adventure</text><text x="445" y="290">W Katella Ave</text><text x="133" y="82">Downtown Disney</text><text x="581" y="178" transform="rotate(90 581 178)">Harbor Blvd</text></g>`:`<path fill="#f6f5ec" d="M0 0H688V382H436L378 319 339 313 299 306 280 346 239 347 199 310 182 262 155 223 127 160 117 117 84 63 39 49 0 45Z"/><path fill="#d7e8d5" d="M0 0H405L330 28 238 12 156 37 75 19 0 27ZM688 64L608 100 568 90 688 8Z"/><path d="M72 41L359 54 432 149 490 376M223 0L236 222 260 328M305 0L312 222 365 311M0 34L349 16 467 59 621 44M195 279L435 199 688 182M556 0L557 382M390 21L666 353" fill="none" stroke="#fff" stroke-width="7"/><g class="minor"><text x="345" y="40">${L('Los Angeles','洛杉矶')}</text><text x="368" y="295">Long Beach</text><text x="83" y="221">${L('Pacific Ocean','太平洋')}</text></g>`;
-   const paths=park?['M243 311 Q175 190 379 104']:back?['M605 296 Q430 135 177 167']:['M177 167 Q220 166 254 212','M254 212 Q367 176 404 72','M404 72 Q223 138 84 63','M84 63 Q119 203 181 278','M181 278 Q382 232 605 296'];
-   const ink=park?'#087458':'#176ed1';
+   const places=ca;
+   const header=back?L('1 Feb · LAX → Chicago · flight pending','2月1日 · 洛杉矶 → 芝加哥 · 机票待订'):L('30 Jan · Los Angeles → Anaheim','1月30日 · 洛杉矶 → Anaheim');
+   const bg=`<path fill="#f6f5ec" d="M0 0H688V382H436L378 319 339 313 299 306 280 346 239 347 199 310 182 262 155 223 127 160 117 117 84 63 39 49 0 45Z"/><path fill="#d7e8d5" d="M0 0H405L330 28 238 12 156 37 75 19 0 27ZM688 64L608 100 568 90 688 8Z"/><path d="M72 41L359 54 432 149 490 376M223 0L236 222 260 328M305 0L312 222 365 311M0 34L349 16 467 59 621 44M195 279L435 199 688 182M556 0L557 382M390 21L666 353" fill="none" stroke="#fff" stroke-width="7"/><g class="minor"><text x="345" y="40">${L('Los Angeles','洛杉矶')}</text><text x="368" y="295">Long Beach</text><text x="83" y="221">${L('Pacific Ocean','太平洋')}</text></g>`;
+   const paths=back?['M605 296 Q430 135 177 167']:['M177 167 Q220 166 254 212','M254 212 Q367 176 404 72','M404 72 Q223 138 84 63','M84 63 Q119 203 181 278','M181 278 Q382 232 605 296'];
+   const ink='#176ed1';
    west.innerHTML='<div class="legTitle">'+header+'</div><div class="westPlot"><svg viewBox="0 0 688 382" role="img" aria-label="'+header+'"><defs><marker id="toward" markerUnits="userSpaceOnUse" markerWidth="21" markerHeight="21" refX="10" refY="10" orient="auto"><path d="M0 0L20 10 0 20 5 10Z" fill="'+ink+'"/></marker></defs>'+bg+paths.map(path=>{
     const nums=path.match(/[0-9]+/g).map(Number),[x,y,c,d,u,v]=nums;
     const half='M'+x+' '+y+' Q'+[(x+c)/2,(y+d)/2,(x+2*c+u)/4,(y+2*d+v)/4].join(' ');
-    return '<path d="'+path+'" stroke="white" stroke-width="12" fill="none"/><path d="'+path+'" stroke="'+ink+'" stroke-width="6" fill="none" '+(park?'stroke-dasharray="8 7"':'')+'/><path d="'+half+'" fill="none" stroke="none" marker-end="url(#toward)"/>';
+    return '<path d="'+path+'" stroke="white" stroke-width="12" fill="none"/><path d="'+path+'" stroke="'+ink+'" stroke-width="6" fill="none"/><path d="'+half+'" fill="none" stroke="none" marker-end="url(#toward)"/>';
    }).join('')+places.filter((_,i)=>!back||i===1||i===3).map(([x,y,name,day,dx,dy])=>'<text x="'+(x+dx)+'" y="'+(y+dy)+'">'+name+'</text>').join('')+'</svg><small>'+L('Schematic','路线示意图')+'</small></div>';
    const plot=west.lastChild;
    places.forEach(([x,y,name,day],i)=>{
-    const id=park?i+1:[4,1,2,6,5,3][i];
-    const b=btn(back?['',2,'',1][i]:id,()=>{focusDay=park?2:back?3:1;paint();sheet.querySelector('h2').textContent=name;sheet.querySelector('p').textContent=park?dual(journey[2][2]):back?dual(journey[3][1]):[L('16:00 until sunset','16:00 到达，停留至日落'),L('08:30 arrival · collect rental car','08:30 抵达，入境后取车'),L('11:30 · Rocket photo stop','11:30 · 火箭外观拍照'),L('Evening · Hotel check-in','晚间 · 办理入住'),L('18:40 · The Lighthouse Café & pier','18:40 · The Lighthouse Café 及码头'),L('13:15 · Terrace and Hollywood Sign','13:15 · 露台远眺好莱坞标志')][i]});
+    const id=[4,1,2,6,5,3][i];
+    const b=btn(back?['',2,'',1][i]:id,()=>{focusDay=back?3:1;paint();sheet.querySelector('h2').textContent=name;sheet.querySelector('p').textContent=back?dual(journey[3][1]):[L('16:00 until sunset','16:00 到达，停留至日落'),L('08:30 arrival · collect rental car','08:30 抵达，入境后取车'),L('11:30 · Rocket photo stop','11:30 · 火箭外观拍照'),L('Evening · Hotel check-in','晚间 · 办理入住'),L('18:40 · The Lighthouse Café & pier','18:40 · The Lighthouse Café 及码头'),L('13:15 · Terrace and Hollywood Sign','13:15 · 露台远眺好莱坞标志')][i]});
     if(back&&i!==1&&i!==3)return;
     b.className='pin';b.style.left=x/6.88+'%';b.style.top=y/3.82+'%';b.setAttribute('aria-label',name);b.setAttribute('aria-pressed',true);plot.append(b);
    });
@@ -230,6 +231,10 @@ function layoutTrip(){
   link.href='https://www.instagram.com/thelighthousecafe/';link.target='_blank';link.rel='noopener noreferrer';
   link.className='venueProfile';link.textContent='The Lighthouse Café · Instagram ↗';
   post.append(link);
+ }
+ if(n===2){
+  const openMap=btn(L('Disneyland Park map · rides, food & services ↑','园内地图 · 游乐设施、餐饮和洗手间 ↑'),()=>{window.pickPost(2);feature.scrollIntoView({block:'start',behavior:smooth()});feature.querySelector('.parkTabs button').focus({preventScroll:true})});
+  openMap.className='parkJump';post.append(openMap);
  }
  const sub=document.createElement('div');sub.className='digest';
  sub.append(s.querySelector('.journey'));

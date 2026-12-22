@@ -205,3 +205,34 @@ dialog.reel{margin:auto;background:#10141a;border:none;max-width:100%;max-height
 .reelPhoto.widePhoto img{height:54%;top:41%;object-fit:contain}
 .post .venueProfile{display:block;width:fit-content;margin:10px 15px;padding:9px 13px;color:#733073;border-radius:18px;background:#fff1f7;font-size:14px;font-weight:600;text-decoration:none}
 @media(max-height:510px){.reelInfo .cafeSocial:not([hidden]){margin-top:3px;padding:3px 10px}}
+.insidePark{background:white;color:#173953;container-type:inline-size}
+.parkTop,.parkTabs{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 6px;gap:4px}
+.parkTop b{font-size:17px}.parkTop a,.post .parkJump{font-size:13px;font-weight:650;color:#075bab;text-decoration:none}
+.parkTabs{padding:5px 10px 10px}
+.parkTabs button{flex:1;white-space:nowrap;background:#edf3fa;font-size:clamp(11px,3.35cqw,14px);font-weight:620;border-radius:12px;min-height:39px;padding:3px 7px}
+.parkTabs button[aria-pressed=true]{background:#123c60;color:white}
+.parkPlan{position:relative;max-width:455px;margin:auto}
+.parkPlan svg text{font:650 12px system-ui;fill:#36584d;stroke:none}
+.parkPins{position:absolute;inset:0;container-type:inline-size}
+.parkPins button{position:absolute;transform:translate(-50%,-50%);background:#fffc;color:#153756;box-shadow:0 1px 3px #32473830;border:1px solid #fff;border-radius:9px;font:650 clamp(10px,3.04cqw,14px)/1.14 system-ui;max-width:24%;padding:4px 5px;min-height:29px;letter-spacing:-.025em;white-space:normal}
+.parkPins button:after{content:'';position:absolute;inset:-6px -1px}
+.parkPins button[aria-pressed=true]{color:white;background:#145da1;border-color:#145da1}
+.parkPins[data-kind="1"] button[aria-pressed=true]{background:#99432e;border-color:#99432e}
+.parkPins[data-kind="2"] button{color:#116a5b;min-width:36px}
+.parkPins[data-kind="2"] button[aria-pressed=true]{background:#006b57;color:white;border-color:#006b57}
+.parkPins button:focus-visible,.parkTabs button:focus-visible{outline:3px solid #30324e;outline-offset:2px}
+.parkDetail{padding:12px 15px 17px;display:grid;gap:4px;background:#f1f7ff;border-bottom:1px solid #d6e6f4;line-height:1.4;font-size:14px}
+.parkDetail b{font-size:16px}
+.post .parkJump{display:block;padding:11px 14px;background:#edf6ff;border:0;border-radius:14px;margin:10px 14px;cursor:pointer}
+body[data-view=maps] .feature:has(.insidePark){position:static}
+.parkPins button{width:max-content}
+.parkPins[data-kind="0"] button:nth-child(2){max-width:27%}
+.parkPins[data-kind="0"] button:nth-child(9){max-width:31%}
+.parkPins[data-kind="0"] button:first-child{max-width:22%}
+.parkPins[data-kind="0"] button:nth-child(6){max-width:23%}
+.parkPins[data-kind="0"] button:nth-child(8){max-width:28%}
+@container(max-width:345px){.parkPins button{padding-inline:3px}}
+.parkTabs button{flex:1 1 auto;padding-inline:4px}
+.parkTabs button:last-child{flex-grow:1.45}
+.parkPins[data-kind="3"] button{max-width:22%}
+.parkPins[data-kind="3"] button[aria-pressed=true]{background:#673797;border-color:#673797}
