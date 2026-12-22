@@ -114,9 +114,9 @@ function layoutTrip(){
  ];
  const stories=[];
  for(const [name,days,cover] of groups){
-  const frames=days.flatMap(n=>pics[n].map(pic=>({pic,n,img:pic.querySelector('img')}))).filter(({n,img})=>{
+  const frames=days.flatMap(n=>pics[n].map(pic=>({pic,n,img:pic.querySelector('img')}))).filter(({n,img,pic})=>{
    if(n===10)return (name==='DC')===img.src.includes('story-lincoln');
-   if(n===6)return (name==='Pittsburgh')===img.src.includes('story-pittsburgh');
+   if(n===6)return (name==='Pittsburgh')===['cmu','pittsburgh'].includes(pic.dataset.place);
    return true;
   });
   if(!frames.length)continue;
@@ -143,6 +143,13 @@ function layoutTrip(){
    sync();
   });
   head.append(fit,pause,control('×',L('Close','关闭'),close));
+  const social=document.createElement('a');
+  social.className='cafeSocial';
+  social.href='https://www.instagram.com/thelighthousecafe/';
+  social.target='_blank';social.rel='noopener noreferrer';
+  social.textContent='Instagram · @thelighthousecafe ↗';
+  social.onclick=()=>{paused=true;sync()};
+  actions.before(social);
   const go=btn('',()=>{const day=group.frames[i].n;close();jump(day)});
   actions.append(control('‹',L('Previous photo','上一张'),()=>step(-1)),go,control('›',L('Next photo','下一张'),()=>step(1)));
   function sync(){
@@ -164,6 +171,8 @@ function layoutTrip(){
    head.firstChild.textContent=group.name+'   '+(i+1)+' / '+group.frames.length;
    q('small').textContent=fmt(n);q('h2').textContent=tr(img.alt);
    q('a').href=credit.href;q('a').textContent=credit.textContent;
+   social.hidden=!['sign','cafe','jazz'].includes(pic.dataset.place);
+   stage.classList.toggle('widePhoto',!social.hidden);
    go.textContent=L('View itinerary','查看当天行程')+' ↗';
    meter.innerHTML=group.frames.map((_,j)=>'<i class="'+(j<i?'done':j===i?'now':'')+'"></i>').join('');
    sync();
@@ -215,6 +224,12 @@ function layoutTrip(){
    pics[n].forEach((pic,i)=>{const dot=btn('',()=>gallery.scrollTo({left:i*gallery.clientWidth,behavior:smooth()}));dot.setAttribute('aria-label',L('Photo ','照片 ')+(i+1));nav.append(dot)});
    const sync=()=>[...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',Math.round(gallery.scrollLeft/gallery.clientWidth)===i));gallery.onscroll=sync;post.append(nav);sync();
   }
+ }
+ if(n===1){
+  const link=document.createElement('a');
+  link.href='https://www.instagram.com/thelighthousecafe/';link.target='_blank';link.rel='noopener noreferrer';
+  link.className='venueProfile';link.textContent='The Lighthouse Café · Instagram ↗';
+  post.append(link);
  }
  const sub=document.createElement('div');sub.className='digest';
  sub.append(s.querySelector('.journey'));
