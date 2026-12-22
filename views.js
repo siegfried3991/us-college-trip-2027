@@ -113,6 +113,15 @@ function layoutTrip(){
   ['LA',[1],'story-griffith'],['Disney',[2]],['Chicago',[4]],['Notre Dame',[5]],['Michigan',[6]],['Pittsburgh',[6],'story-pittsburgh'],
   ['NYC',[7,8,9,10],'timessquare'],['DC',[10,11],'story-lincoln'],['Cornell',[12]],['Dartmouth',[13]],['Boston',[14]]
  ];
+ const videoCredits={"griffith": {"author": "the Dronalist", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Hollywood_Sign,_Hollywoodland,_Griffith_Observatory,_Los_Feliz_and_Hollywood_Heights,_Los_Angeles,_California,_USA.webm"}, "la": {"author": "the Dronalist", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Santa_Monica_Pier,_Santa_Monica_Ferris_Wheel,_the_boardwalk_and_downtown_Santa_Monica,_California,_USA.webm"}, "train": {"author": "coolgurl5555", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Casie’s_Jr._Circus_Train.webm"}, "disney": {"author": "Trenth486", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Disneyland_Anahiem_New_Year's_Day_Countdown_2022.webm"}, "chicago": {"author": "Mike Collins", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Chicago_Skyline_Timelapse_from_Lake_Michigan_Shore.webm"}, "nyc": {"author": "FASTILY", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Times_Square_1_2023-06-10.webm"}, "nyca": {"author": "the Dronalist", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Aerial_views_at_night_of_Times_Square,_Midtown_Manhattan,_Times_Square_Tower,_One_Times_Square,_One_Five_One,_New_York_City,_USA.webm"}, "liberty": {"author": "U.S. National Park Service", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Liberty_Island_from_boat-S_to_N_(3m19s).webm"}, "dc": {"author": "G. Edward Johnson", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Washington_Monument_flags_2022-03-28_18-48-12_1.webm"}, "boston": {"author": "FASTILY", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Boston_Harbor_1_2019-12-11.webm"}};
+ const clipsByCity={
+  LA:[['griffith','griffith','Hollywood Sign & Griffith Observatory|好莱坞标志与格里菲斯天文台'],['la','santamonica','Santa Monica Pier at sunset|日落时分的 Santa Monica 码头']],
+  Disney:[['train','disney','Casey Jr. Circus Train|小飞象马戏团小火车'],['disney','disney','New Year’s Eve fireworks · 2021 archive|跨年烟花 · 2021 年影像']],
+  Chicago:[['chicago','uchicago','Chicago skyline · time-lapse|芝加哥天际线 · 延时摄影']],
+  NYC:[['nyc','timessquare','Times Square at street level|时代广场街景'],['nyca','timessquare','Times Square after dark|俯瞰时代广场夜景'],['liberty','liberty','Liberty Island from the water|船上远眺自由女神像']],
+  DC:[['dc','nationalmall','Flags at the Washington Monument|华盛顿纪念碑下的旗帜']],
+  Boston:[['boston','bu','Boston Harbor in winter|波士顿港冬景']]
+ };
  const stories=[];
  for(const [name,days,cover] of groups){
   const frames=days.flatMap(n=>pics[n].map(pic=>({pic,n,img:pic.querySelector('img')}))).filter(({n,img,pic})=>{
@@ -123,23 +132,32 @@ function layoutTrip(){
   if(!frames.length)continue;
   const thumb=(frames.find(f=>cover&&f.img.src.includes(cover))||frames[0]).img.cloneNode();
   thumb.alt='';thumb.loading='eager';
+  const count=frames.length;
+  for(const [key,place,caption] of clipsByCity[name]||[]){
+   const match=frames.find(f=>!f.clip&&f.pic.dataset.place===place);
+   if(!match)continue;
+   const clip={...videoCredits[key],src:'visit-'+key+'.mp4',title:dual(caption)};
+   frames.splice(count===frames.length?0:frames.indexOf(match)+1,0,{...match,clip});
+  }
+  const hasVideo=frames.length>count;
   const item={name,frames},b=btn('',()=>openStory(item));
+  b.classList.toggle("hasClip",hasVideo);
   stories.push(item);b.dataset.post=name==='Pittsburgh'?6:days[0];b.dataset.days=days.join(',');
-  b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-label',name+' · '+frames.length+L(frames.length===1?' photo':' photos',' 张照片'));
+  b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-label',name+' · '+count+L(count===1?' photo':' photos',' 张照片')+(hasVideo?' · '+(frames.length-count)+L(frames.length-count===1?' video clip':' video clips',' 段短片'):''));
   b.append(thumb,document.createTextNode(name));album.append(b);
  }
  function openStory(group){
   const viewer=document.createElement('dialog');
-  viewer.className='reel';viewer.setAttribute('aria-label',L('Trip photos','行程相册'));
+  viewer.className='reel';viewer.setAttribute('aria-label',L('Trip photos and videos','行程影像'));
   viewer.innerHTML='<div class="reelPhoto"><img alt=""><div class="reelMeter"></div><div class="reelHead"><b></b></div><div class="reelInfo"><small></small><h2></h2><a target="_blank" rel="noopener"></a><div></div></div></div>';
   document.body.append(viewer);
   const q=s=>viewer.querySelector(s),stage=q('.reelPhoto'),photoEl=q('img'),head=q('.reelHead'),meter=q('.reelMeter'),actions=q('.reelInfo div');
-  let i=0,start,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i=0,start,video,loadTimer,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const close=()=>viewer.close(),pause=btn('',()=>{paused=!paused;sync()});
   const control=(text,name,fn)=>{const b=btn(text,fn);b.setAttribute('aria-label',name);return b};
   const fit=control('⛶',L('Show full image','查看完整照片'),()=>{
    const full=stage.classList.toggle('full');
-   fit.setAttribute('aria-pressed',full);
+   fit.setAttribute('aria-pressed',full);fit.setAttribute('aria-label',full?L('Fill frame','填充画面'):L('Show full image','查看完整照片'));
    if(full)paused=true;
    sync();
   });
@@ -153,9 +171,51 @@ function layoutTrip(){
   actions.before(social);
   const go=btn('',()=>{const day=group.frames[i].n;close();jump(day)});
   actions.append(control('‹',L('Previous photo','上一张'),()=>step(-1)),go,control('›',L('Next photo','下一张'),()=>step(1)));
+  function removeClip(){
+   clearTimeout(loadTimer);
+   if(video){
+    const old=video;video=null;
+    old.pause();old.removeAttribute('src');old.load();old.remove();
+   }
+   meter.classList.remove('film');
+   stage.classList.remove('playingClip');
+   photoEl.hidden=false;
+  }
+  function mountClip(clip){
+   const v=video=document.createElement('video');
+   v.muted=true;v.defaultMuted=true;v.playsInline=true;v.preload='auto';
+   v.setAttribute('aria-label',clip.title);
+   meter.classList.add('film');
+   const fail=()=>{
+    if(v!==video)return;
+    removeClip();
+    const {img,pic}=group.frames[i],credit=pic.querySelector('figcaption a');
+    q('small').textContent=fmt(group.frames[i].n)+L(' · Photo preview',' · 照片预览');
+    q('h2').textContent=tr(img.alt);q('a').href=credit.href;q('a').textContent=credit.textContent;
+    sync();
+   };
+   v.onerror=fail;loadTimer=setTimeout(fail,12000);
+   v.onloadeddata=()=>{
+    if(video!==v)return;
+    clearTimeout(loadTimer);photoEl.hidden=true;stage.classList.add('playingClip');
+   };
+   v.ontimeupdate=()=>{if(video===v&&v.duration)meter.style.setProperty('--played',v.currentTime/v.duration)};
+   v.onended=()=>{if(video===v)step(1)};
+   meter.style.setProperty('--played',0);
+   photoEl.after(v);v.src=clip.src;
+  }
   function sync(){
    pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?L('Play','播放'):L('Pause','暂停'));
-   meter.classList.toggle('paused',paused||document.hidden);
+   const stop=paused||document.hidden||meter.classList.contains('held');
+   meter.classList.toggle('paused',stop);
+   if(video){
+    const v=video;
+    if(stop)v.pause();
+    else v.play().catch(err=>{
+     if(video!==v||err.name==='AbortError')return;
+     if(err.name==='NotAllowedError'){paused=true;sync()}else v.onerror();
+    });
+   }
   }
   function step(dir){
    i+=dir;
@@ -167,20 +227,27 @@ function layoutTrip(){
    draw();
   }
   function draw(){
-   const {pic,n,img}=group.frames[i],credit=pic.querySelector('figcaption a');
+   removeClip();
+   const {pic,n,img,clip}=group.frames[i],credit=pic.querySelector('figcaption a');
    photoEl.src=img.src;photoEl.alt=tr(img.alt);stage.style.backgroundImage='url("'+img.src+'")';
    head.firstChild.textContent=group.name+'   '+(i+1)+' / '+group.frames.length;
    q('small').textContent=fmt(n);q('h2').textContent=tr(img.alt);
    q('a').href=credit.href;q('a').textContent=credit.textContent;
+   if(clip){
+    q('small').textContent=fmt(n)+L(' · 7s silent excerpt',' · 7 秒无声片段');
+    q('h2').textContent=clip.title;
+    q('a').href=clip.url;q('a').textContent=clip.author+' · '+clip.license+' ↗';
+   }
    social.hidden=!['sign','cafe','jazz'].includes(pic.dataset.place);
    stage.classList.toggle('widePhoto',!social.hidden);
    go.textContent=L('View itinerary','查看当天行程')+' ↗';
    meter.innerHTML=group.frames.map((_,j)=>'<i class="'+(j<i?'done':j===i?'now':'')+'"></i>').join('');
+   stage.classList.toggle('full',Boolean(clip));fit.setAttribute('aria-pressed',Boolean(clip));fit.setAttribute('aria-label',clip?L('Fill frame','填充画面'):L('Show full image','查看完整照片'));if(clip)mountClip(clip);
    sync();
   }
-  meter.onanimationend=e=>{if(e.target===meter.querySelector('.now'))step(1)};
-  stage.onpointerdown=e=>{if(e.target.closest('button,a'))return;start=[e.clientX,e.clientY];stage.setPointerCapture(e.pointerId);meter.classList.add('held')};
-  stage.onpointercancel=()=>{start=null;meter.classList.remove('held')};
+  meter.onanimationend=e=>{if(!video&&e.target===meter.querySelector('.now'))step(1)};
+  stage.onpointerdown=e=>{if(e.target.closest('button,a'))return;start=[e.clientX,e.clientY];stage.setPointerCapture(e.pointerId);meter.classList.add('held');sync()};
+  stage.onpointercancel=()=>{start=null;meter.classList.remove('held');sync()};
   stage.onpointerup=e=>{
    if(!start)return;
    const [x,y]=start,dx=e.clientX-x,dy=e.clientY-y;stage.onpointercancel();
@@ -189,9 +256,9 @@ function layoutTrip(){
   };
   viewer.onkeydown=e=>{if(['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(['ArrowRight','ArrowDown'].includes(e.key)?1:-1)}};
   document.addEventListener('visibilitychange',sync);
-  viewer.onclose=()=>{document.removeEventListener('visibilitychange',sync);viewer.remove()};
+  viewer.onclose=()=>{removeClip();document.removeEventListener('visibilitychange',sync);viewer.remove()};
   viewer.onclick=e=>{if(e.target===viewer)close()};
-  draw();viewer.showModal();
+  viewer.showModal();draw();
  }
  const layout=document.createElement('div');layout.className='combined';feature.before(layout);layout.append(feature,list);
  const regionTabs=feature.querySelector('.mapRegions');
