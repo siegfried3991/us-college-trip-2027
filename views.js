@@ -3,9 +3,9 @@ function clearTripFilters(){}
 const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
 ['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Leave for Anaheim|出发去 Anaheim'],
-['08:00 Breakfast and walk to the park|早餐后步行往乐园','10:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','19:30 Walk back and pack for Chicago|步行回酒店，准备翌日飞往芝加哥'],
-['07:00 Drive to LAX and return the car|前往洛杉矶机场还车','12:00 Target nonstop to Chicago, unbooked|暂定直飞芝加哥，待订','18:00 Chicago time · Pick up Hertz and drive to Evanston|芝加哥时间，Hertz 取车后往 Evanston'],
-['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','14:30 Northwestern and Medill if available|西北大学及 Medill，待确认','17:30 Starstruck VR if available|Starstruck 星空体验，待确认'],
+['08:00 Breakfast and walk to the park|早餐后步行往乐园','10:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','18:00 Walk back and pack for Chicago|步行回酒店，准备翌日飞往芝加哥'],
+['05:15 Drive to LAX and return Hertz car|前往洛杉矶机场还车','09:30 Flight target · arrive ORD by 15:30, unbooked|航班待订，目标 15:30 前抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
+['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Starstruck only if time permits|时间允许才去 Starstruck'],
 ['06:30 Leave Evanston, clocks forward one hour|离开 Evanston，时钟拨快一小时','11:00 Notre Dame campus tour, pending|圣母大学导览，待订','15:00 Kalamazoo break en route to Ann Arbor|在 Kalamazoo 休息，再往 Ann Arbor'],
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
 ["09:15 Bedford fuel stop|Bedford 加油", "11:45 Harrisburg lunch|Harrisburg 午餐", "16:30 Midtown hotel and Herald Square|曼哈顿中城入住及 Herald Square", "18:30 Reunion dinner in New York · reserve ahead|纽约除夕团年饭，需订座"],
@@ -98,7 +98,7 @@ function layoutTrip(){
    [...dates.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
    if(opening)drawWest(n);
    pins.forEach((b,i)=>b.setAttribute('aria-pressed',idx==null?target[i]===n:i===idx));
-   sheet.innerHTML='<div class="sheetdate">'+fmt(n)+'</div><h2>'+(n===2?L('Disneyland · Anaheim','迪士尼乐园 · Anaheim'):label(n))+'</h2><p>'+(n===2?L('10:00–19:30 planned park visit · tickets pending','预计10:00–19:30 游园・门票待订'):dual(journey[n][1]))+'</p><div class="pair">'+pairs[n]+'</div><div class="sheetactions"></div>';
+   sheet.innerHTML='<div class="sheetdate">'+fmt(n)+'</div><h2>'+(n===2?L('Disneyland · Anaheim','迪士尼乐园 · Anaheim'):label(n))+'</h2><p>'+(n===2?L('10:00–18:00 planned park visit · tickets pending','预计10:00–18:00 游园・门票待订'):dual(journey[n][1]))+'</p><div class="pair">'+pairs[n]+'</div><div class="sheetactions"></div>';
    const acts=sheet.lastChild;
    acts.append(btn(L('See post','查看行程'),()=>jump(n)));
    const m=linkFor(n);if(m)acts.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
@@ -307,6 +307,11 @@ function layoutTrip(){
  sub.append(s.querySelector('.journey'));
  if(m)sub.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
  post.append(sub);
+ if(n===3||n===4){
+  const dining=document.createElement('a');dining.className='venueProfile';dining.target='_blank';dining.rel='noopener';
+  dining.href=n===3?'https://resy.com/cities/chicago-il/venues/bavettes-bar-and-boeuf?date=2027-02-01&seats=3':'https://www.asadorbastian.com/location/asador-bastian/';
+  dining.textContent=n===3?L('Bavette’s · Resy for 3 ↗','Bavette’s · Resy 三人桌 ↗'):L('Asador Bastian · Walk-in details ↗','Asador Bastian · 营业时间及地址 ↗');post.append(dining);
+ }
  const times=document.createElement('ol');times.className='mini-times';
  const lines=[...highlights[n]];
  if(n===10&&tripPrefs.harbor==='heli')lines[0]='08:30 Helicopter transfer · flight pending|往直升机场，航班待订';

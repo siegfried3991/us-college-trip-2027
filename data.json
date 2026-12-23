@@ -147,8 +147,8 @@
      "date": "2027-01-31",
      "dateLabel": "Sun 31 Jan",
      "title": "Disneyland Park · full day",
-     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–19:30 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 19:30–20:30 Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start.",
-     "rest": "20:45–06:45",
+     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–18:00 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 18:00–19:15 Walk 20–25 min to Stovall’s Inn and pack for the early flight.",
+     "rest": "19:15–05:15",
      "links": [
       {
        "label": "Best Western Plus Stovalls Inn Anaheim CA → Disneyland Park Anaheim California",
@@ -166,22 +166,22 @@
      "tags": [
       "fun"
      ],
-     "transport": "Stovall’s Inn → Disneyland entrance: budget 20–25min walking each way. Breakfast is included in the quoted room rate; leave the park by 19:30 for the 20:45 rest start.",
+     "transport": "Walk 20–25 min each way. Leave by 18:00 to protect ten hours of rest.",
      "activities": [
       {
        "time": "08:00–09:30",
        "text": "Breakfast, park reservation / tickets and walk to the entrance."
       },
       {
-       "time": "10:00–19:30",
+       "time": "10:00–18:00",
        "text": "Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm."
       },
       {
-       "time": "19:30–20:30",
-       "text": "Walk 20–25min back to Stovall’s Inn, pack and settle in before the 20:45 rest start."
+       "time": "18:00–19:15",
+       "text": "Walk 20–25 min to Stovall’s Inn and pack for the early flight."
       }
      ],
-     "restWindow": "20:45–06:45",
+     "restWindow": "19:15–05:15",
      "hotel": {
       "name": "Best Western Plus Stovall’s Inn",
       "city": "Anaheim",
@@ -192,7 +192,7 @@
      "practical": [
       {
        "label": "Reserve",
-       "text": "Disneyland needs a valid admission ticket and a park reservation for the same date, subject to the ticket rules. Keep lunch and early dinner inside the park; leave by 19:30 even if later entertainment is offered."
+       "text": "Check park hours and reserve admission for the same date. Eat dinner before leaving at 18:00."
       }
      ]
     },
@@ -200,42 +200,50 @@
      "day": 3,
      "date": "2027-02-01",
      "dateLabel": "Mon 01 Feb",
-     "title": "LA > Chicago",
-     "schedule": "07:00–09:00 PST Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing. 09:00–12:00 Check-in, security and early lunch; target 12:00 nonstop flight, not booked. 12:00 PST → 18:00 CST Fly LAX → ORD; eat during the journey. 18:00–20:30 CST Bags, collect one-way rental car, drive 60–90min to Evanston and check in.",
-     "rest": "21:00–07:00",
+     "title": "Los Angeles → Chicago · Bavette’s Bar & Boeuf",
+     "schedule": "05:15–07:15 PST Anaheim → LAX. Refuel, return the car and transfer to the terminal. 07:15–09:30 PST Bag drop, security and breakfast. 09:30 PST → 15:30 CST Flight planning target only. Choose a nonstop reaching ORD by 15:30. The previous 18:00 arrival misses dinner. 15:30–18:15 CST Collect bags and Hertz car. Drive directly to River North, allowing 60–90 min for traffic and parking. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
+     "rest": "21:15–07:15",
      "links": [
       {
        "label": "Best Western Plus Stovalls Inn Anaheim CA → Los Angeles International Airport",
        "url": "https://www.google.com/maps/dir/?api=1&origin=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&destination=Los+Angeles+International+Airport&travelmode=driving"
       },
       {
-       "label": "Chicago O Hare International Airport → Graduate Evanston Illinois",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Graduate+Evanston+Illinois&travelmode=driving"
+       "label": "Chicago O Hare International Airport → Bavettes Bar and Boeuf 218 W Kinzie St Chicago → Graduate Evanston Illinois",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Graduate+Evanston+Illinois&waypoints=Bavettes+Bar+and+Boeuf+218+W+Kinzie+St+Chicago&travelmode=driving"
       }
      ],
      "tags": [
       "travel"
      ],
-     "transport": "Anaheim → LAX allow 1.5–2h including rental return; leave 07:00. Target unbooked LAX 12:00 PST → ORD 18:00 CST, about 4h plus 2h clock change. Bags, rental pickup and Evanston drive allow 2–2.5h. Flying is retained because the road journey exceeds ten hours.",
+     "transport": "Unbooked · target LAX 09:30 → ORD 15:30. Airport → Bavette’s → Evanston. Check actual flight before purchasing.",
      "activities": [
       {
-       "time": "07:00–09:00 PST",
-       "text": "Drive directly from Anaheim to LAX; return the California car. This is an airport transfer, with no repeat LA sightseeing."
+       "time": "05:15–07:15 PST",
+       "text": "Anaheim → LAX. Refuel, return the car and transfer to the terminal."
       },
       {
-       "time": "09:00–12:00",
-       "text": "Check-in, security and early lunch; target 12:00 nonstop flight, not booked."
+       "time": "07:15–09:30 PST",
+       "text": "Bag drop, security and breakfast."
       },
       {
-       "time": "12:00 PST → 18:00 CST",
-       "text": "Fly LAX → ORD; eat during the journey."
+       "time": "09:30 PST → 15:30 CST",
+       "text": "Flight planning target only. Choose a nonstop reaching ORD by 15:30. The previous 18:00 arrival misses dinner."
       },
       {
-       "time": "18:00–20:30 CST",
-       "text": "Bags, collect one-way rental car, drive 60–90min to Evanston and check in."
+       "time": "15:30–18:15 CST",
+       "text": "Collect bags and Hertz car. Drive directly to River North, allowing 60–90 min for traffic and parking."
+      },
+      {
+       "time": "18:30–20:00 CST",
+       "text": "★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong."
+      },
+      {
+       "time": "20:00–21:15 CST",
+       "text": "Drive to Graduate Evanston and check in. Allow 45–60 min on the road."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "21:15–07:15",
      "hotel": {
       "name": "Graduate Evanston",
       "city": "Evanston",
@@ -248,13 +256,13 @@
      "day": 4,
      "date": "2027-02-02",
      "dateLabel": "Tue 02 Feb",
-     "title": "University of Chicago → Northwestern → Smithsonian Starstruck",
-     "schedule": "07:00–08:45 Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–12:30 Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30. 12:30–14:15 Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in. 14:30–16:30 Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked. 16:30–17:30 Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in. 17:30–18:30 Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot. 18:30–19:45 Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight. 19:45–20:15 Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure.",
+     "title": "UChicago → Northwestern → Asador Bastian",
+     "schedule": "07:15–08:45 Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–13:00 Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in. 13:00–14:30 Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting. 14:30–15:45 Drive to River North, park and queue outside Asador Bastian. 16:00–18:00 ★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest. 18:00–19:15 Optional Starstruck VR only if a session fits, including transfer and check-in. Otherwise return to the hotel early. 19:15–20:30 Return to Evanston. Protect ten hours of rest before Notre Dame.",
      "rest": "20:30–06:30",
      "links": [
       {
-       "label": "Evanston → University of Chicago → Northwestern → Smithsonian Starstruck → Evanston",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston&destination=Graduate+Evanston&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7C108+West+Germania+Place+Chicago&travelmode=driving"
+       "label": "Graduate Evanston Illinois → University of Chicago Admissions → Northwestern University Evanston → Asador Bastian 214 West Erie Street Chicago → Graduate Evanston Illinois",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston+Illinois&destination=Graduate+Evanston+Illinois&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7CAsador+Bastian+214+West+Erie+Street+Chicago&travelmode=driving"
       },
       {
        "label": "Starstruck official details / tickets",
@@ -272,43 +280,39 @@
      "tags": [
       "schools"
      ],
-     "transport": "Evanston → UChicago allow 1h45 including parking / check-in; UChicago → Northwestern allow 1h45; Northwestern → Starstruck allow 1h including check-in; Starstruck → Evanston allow 1h15. Driving times are planning allowances. Omit conditional VR if delays would reduce ten-hour rest.",
+     "transport": "Evanston → Hyde Park 90 min · Northwestern 90–105 min · River North 75 min · Evanston 75 min. Planning allowances include parking.",
      "activities": [
       {
-       "time": "07:00–08:45",
-       "text": "Drive from Evanston to UChicago in Hyde Park; carry breakfast and allow traffic, parking and check-in before the 09:00 session."
+       "time": "07:15–08:45",
+       "text": "Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast."
       },
       {
        "time": "09:00–11:00",
        "text": "REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions."
       },
       {
-       "time": "11:00–12:30",
-       "text": "Campus questions, a short Hyde Park / Seminary Co-op browse and warm lunch; leave by 12:30."
+       "time": "11:00–13:00",
+       "text": "Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in."
       },
       {
-       "time": "12:30–14:15",
-       "text": "Drive north to Northwestern in Evanston; allow traffic, parking and campus check-in."
+       "time": "13:00–14:30",
+       "text": "Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting."
       },
       {
-       "time": "14:30–16:30",
-       "text": "Target Northwestern guided visit and admissions introduction, with a requested Medill / alumni conversation if time permits. No official tour was selectable on 2 February when checked on 27 November; this afternoon visit remains conditional and is not booked."
+       "time": "14:30–15:45",
+       "text": "Drive to River North, park and queue outside Asador Bastian."
       },
       {
-       "time": "16:30–17:30",
-       "text": "Drive from Northwestern to Fever Hub Chicago, 108 W Germania Place, 3rd floor; allow traffic, parking and VR check-in."
+       "time": "16:00–18:00",
+       "text": "★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest."
       },
       {
-       "time": "17:30–18:30",
-       "text": "Conditional Smithsonian Starstruck immersive astronomy experience: about 40min VR plus fitting / orientation. Ages 10+, with an adult for ages 10–17. February 2 sessions and operating dates are not confirmed; add only a compatible slot."
+       "time": "18:00–19:15",
+       "text": "Optional Starstruck VR only if a session fits, including transfer and check-in. Otherwise return to the hotel early."
       },
       {
-       "time": "18:30–19:45",
-       "text": "Drive back to the same Evanston hotel; allow evening traffic. No Millennium Park stop tonight."
-      },
-      {
-       "time": "19:45–20:15",
-       "text": "Quick warm dinner near the hotel, then prepare for sleep. Keep the full 20:30–06:30 rest before the early departure."
+       "time": "19:15–20:30",
+       "text": "Return to Evanston. Protect ten hours of rest before Notre Dame."
       }
      ],
      "restWindow": "20:30–06:30",
