@@ -1,7 +1,7 @@
 const journey=[
 ['Hong Kong → Seoul|香港 → 首尔','HKG by 21:55 · KE2012 departs 30 Jan|21:55 前到机场，30 日凌晨起飞','00:55 · 3h 25m|00:55 · 3小时25分','In flight|机上'],
-['Seoul → Los Angeles|首尔 → 洛杉矶','KE017 · Griffith Observatory · Santa Monica · Hermosa Beach|KE017、格里菲斯天文台、Santa Monica 和 Hermosa Beach','14:30 · 11h + car|14:30 · 11小时再驾车','Anaheim'],
-['Anaheim','Disneyland Park|迪士尼乐园','Walk 20–25 min|步行20–25分','Anaheim'],
+['Seoul → Los Angeles|首尔 → 洛杉矶','KE017 · Griffith Observatory · Santa Monica · Hermosa Beach|KE017、格里菲斯天文台、Santa Monica 和 Hermosa Beach','14:30 · 11h + car|14:30 · 11小时再驾车','LAX'],
+['LAX ↔ Anaheim','Disneyland Park|迪士尼乐园','60–75 min each way|单程60–75分钟','LAX'],
 ['Los Angeles → Chicago|洛杉矶 → 芝加哥','Delta DL967 pending · 18:30 ★ Bavette’s|达美 DL967 待订 · 18:30 ★ Bavette’s','07:50 · ~4h|07:50 · 约4小时','Evanston'],
 ['Chicago & Evanston|芝加哥及 Evanston','UChicago ✓ · Northwestern · 16:00 ★ Asador Bastian|芝大已登记 · 西北大学 · 16:00 ★ Asador Bastian','07:15 · Local drives|07:15 · 市内自驾','Evanston'],
 ['Chicago → Ann Arbor|芝加哥 → Ann Arbor','Notre Dame · Move clocks forward 1h|圣母大学，时钟拨快一小时','06:30 · 5½–6½h|06:30 · 5.5–6.5小时','Ann Arbor'],
@@ -47,7 +47,7 @@ function agenda(){
  const month=L(n<3?'Jan':'Feb',n<3?'1月':'2月'),weekday=dt.toLocaleDateString(lang==='zh'?'zh-CN':'en-GB',{weekday:'short',timeZone:'UTC'});
  select.options[n].textContent=date(d)+'  '+place;
  const info=n===10&&tripPrefs.harbor==='heli'?L('Helicopter · Newark, Delaware break','直升机、Newark, Delaware 休息'):what;
- day.innerHTML='<summary><span class="stamp"><small>'+month+'</small><strong>'+dt.getUTCDate()+'</strong><small>'+weekday+'</small></span><span class="brief"><b>'+place+'</b><span>'+info+'</span></span><span class="journey">'+glyph(air?'air':n===2?'walk':'car')+(air?L('Flight ','航班 '):[2,4,8,9,11,14].includes(n)?'':L('Drive ','驾车 '))+ride+'</span><span class="stay">'+glyph('bed')+stay+'</span>'+glyph('down')+'</summary>';
+ day.innerHTML='<summary><span class="stamp"><small>'+month+'</small><strong>'+dt.getUTCDate()+'</strong><small>'+weekday+'</small></span><span class="brief"><b>'+place+'</b><span>'+info+'</span></span><span class="journey">'+glyph(air?'air':'car')+(air?L('Flight ','航班 '):[4,8,9,11,14].includes(n)?'':L('Drive ','驾车 '))+ride+'</span><span class="stay">'+glyph('bed')+stay+'</span>'+glyph('down')+'</summary>';
  const map=el.querySelector('.day-directions');if(map)el.prepend(map);
  const pics=el.querySelector('.day-photos');if(pics)el.append(pics);
  day.append(el);list.append(day);

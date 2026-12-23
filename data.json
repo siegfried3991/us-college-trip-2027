@@ -57,16 +57,16 @@
      "date": "2027-01-30",
      "dateLabel": "Sat 30 Jan",
      "title": "SpaceX → Griffith Observatory → Santa Monica → Hermosa Beach",
-     "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:40 SpaceX rocket photo from the public sidewalk. 11:40–13:15 Drive to Griffith Observatory. Pick up lunch on the way and allow for parking and walking uphill. 13:15–14:40 Griffith Observatory · La La Land. Eat outside, then see the rotunda murals, the Foucault pendulum and the Hollywood Sign from the terraces. Free admission, no planetarium show planned. 14:40–16:00 Return to the car and drive to Santa Monica Pier. Park near the beach. 16:00–17:30 Santa Monica Pier · Route 66 sign, Pacific Park and a beach walk. Watch sunset around 17:20. 17:30–18:40 Drive south to Hermosa Beach and park near Pier Plaza. 18:40–19:05 The Lighthouse Café, 30 Pier Ave. Photograph the jazz club exterior, then walk onto Hermosa Beach Pier where Sebastian sings “City of Stars” in La La Land. 19:05–19:45 Dinner around Pier Plaza. Choose takeaway if running late. 19:45–21:45 Drive to Anaheim and check in. Allow two hours including parking and check-in.",
-     "rest": "22:00–08:00",
+     "schedule": "14:30 KST → 08:30 PST KE017 ICN → LAX, same calendar date. Protect a ten-hour in-flight rest opportunity. 08:30–11:00 US entry, baggage collection and California rental car. 11:00–11:30 Drive to SpaceX in Hawthorne. 11:30–11:40 SpaceX rocket photo from the public sidewalk. 11:40–13:15 Drive to Griffith Observatory. Pick up lunch on the way and allow for parking and walking uphill. 13:15–14:40 Griffith Observatory · La La Land. Eat outside, then see the rotunda murals, the Foucault pendulum and the Hollywood Sign from the terraces. Free admission, no planetarium show planned. 14:40–16:00 Return to the car and drive to Santa Monica Pier. Park near the beach. 16:00–17:30 Santa Monica Pier · Route 66 sign, Pacific Park and a beach walk. Watch sunset around 17:20. 17:30–18:40 Drive south to Hermosa Beach and park near Pier Plaza. 18:40–19:05 The Lighthouse Café, 30 Pier Ave. Photograph the jazz club exterior, then walk onto Hermosa Beach Pier where Sebastian sings “City of Stars” in La La Land. 19:05–19:45 Dinner around Pier Plaza. Choose takeaway if running late. 19:45–21:00 Drive to the LAX hotel, park and check in for two nights. Pack for Disneyland.",
+     "rest": "21:00–07:00",
      "links": [
       {
        "label": "Los Angeles International Airport → SpaceX 1 Rocket Road Hawthorne → Griffith Observatory Los Angeles → Santa Monica Pier",
        "url": "https://www.google.com/maps/dir/?api=1&origin=Los+Angeles+International+Airport&destination=Santa+Monica+Pier&waypoints=SpaceX+1+Rocket+Road+Hawthorne%7CGriffith+Observatory+Los+Angeles&travelmode=driving"
       },
       {
-       "label": "Santa Monica Pier → The Lighthouse Cafe 30 Pier Ave Hermosa Beach → Best Western Plus Stovalls Inn Anaheim CA",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&waypoints=The+Lighthouse+Cafe+30+Pier+Ave+Hermosa+Beach&travelmode=driving"
+       "label": "Santa Monica Pier → The Lighthouse Cafe 30 Pier Ave Hermosa Beach → 8620 Airport Blvd Los Angeles CA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Santa+Monica+Pier&destination=8620+Airport+Blvd+Los+Angeles+CA&travelmode=driving&waypoints=The+Lighthouse+Cafe+30+Pier+Ave+Hermosa+Beach"
       },
       {
        "label": "The Lighthouse Café → Hermosa Beach Pier",
@@ -76,7 +76,7 @@
      "tags": [
       "fun"
      ],
-     "transport": "KE017 · ICN 14:30 → LAX 08:30 booked. Allow 30 min to SpaceX, 95 min for Griffith including lunch pickup and parking, 80 min to Santa Monica, 70 min to Hermosa and 2 h to Anaheim including check-in.",
+     "transport": "KE017 · ICN 14:30 → LAX 08:30 booked. Hermosa Beach → LAX hotel, allow 75 min including check-in.",
      "activities": [
       {
        "time": "14:30 KST → 08:30 PST",
@@ -123,22 +123,22 @@
        "text": "Dinner around Pier Plaza. Choose takeaway if running late."
       },
       {
-       "time": "19:45–21:45",
-       "text": "Drive to Anaheim and check in. Allow two hours including parking and check-in."
+       "time": "19:45–21:00",
+       "text": "Drive to the LAX hotel, park and check in for two nights. Pack for Disneyland."
       }
      ],
-     "restWindow": "22:00–08:00",
+     "restWindow": "21:00–07:00",
      "hotel": {
-      "name": "Best Western Plus Stovall’s Inn",
-      "city": "Anaheim",
-      "url": "https://stovallshotels.com/",
+      "name": "Holiday Inn Express Los Angeles – LAX Airport",
+      "city": "LAX",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/los-angeles/laxat/hoteldetail",
       "status": "Proposed · not booked; compare dated quote"
      },
      "pits": [],
      "practical": [
       {
        "label": "Arrival day",
-       "text": "Skip SpaceX if immigration is slow. Check traffic at 14:15 and leave Griffith early if needed for sunset. If tired or delayed after sunset, go directly to Anaheim."
+       "text": "If immigration is slow, skip SpaceX. If tired after sunset, head straight to the LAX hotel."
       }
      ]
     },
@@ -147,16 +147,16 @@
      "date": "2027-01-31",
      "dateLabel": "Sun 31 Jan",
      "title": "Disneyland Park · full day",
-     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 09:30–16:30 Disneyland Park rides, shows and lunch. Pick up an early dinner before leaving. Check park hours. 16:30–17:45 Walk 20–25 min to Stovall’s Inn, eat and pack for Delta DL967.",
-     "rest": "17:45–03:45",
+     "schedule": "07:00–08:15 Leave the LAX hotel with breakfast to go. Drive to Disneyland parking. 08:15–09:00 Park, clear security and take the tram or walk to the entrance. 09:00–16:15 Disneyland Park rides, shows and lunch. Check actual opening hours. 16:15–16:45 Leave the park and return to the car. 16:45–18:30 Drive back to the LAX hotel. Refuel near the hotel, pick up dinner and finish packing.",
+     "rest": "18:30–04:30",
      "links": [
       {
-       "label": "Best Western Plus Stovalls Inn Anaheim CA → Disneyland Park Anaheim California",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&destination=Disneyland+Park+Anaheim+California&travelmode=walking"
+       "label": "8620 Airport Blvd Los Angeles CA → Mickey and Friends Parking Structure Disneyland Anaheim CA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=8620+Airport+Blvd+Los+Angeles+CA&destination=Mickey+and+Friends+Parking+Structure+Disneyland+Anaheim+CA&travelmode=driving"
       },
       {
-       "label": "Disneyland Park Anaheim California → Best Western Plus Stovalls Inn Anaheim CA",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Disneyland+Park+Anaheim+California&destination=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&travelmode=walking"
+       "label": "Mickey and Friends Parking Structure Disneyland Anaheim CA → 8620 Airport Blvd Los Angeles CA",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Mickey+and+Friends+Parking+Structure+Disneyland+Anaheim+CA&destination=8620+Airport+Blvd+Los+Angeles+CA&travelmode=driving"
       },
       {
        "label": "Disneyland Park Anaheim",
@@ -166,33 +166,41 @@
      "tags": [
       "fun"
      ],
-     "transport": "Walk 20–25 min each way. Leave by 16:30 for ten hours of rest.",
+     "transport": "LAX hotel ↔ Disneyland. Budget 60–75 min each way plus parking and transfers.",
      "activities": [
       {
-       "time": "08:00–09:30",
-       "text": "Breakfast, park reservation / tickets and walk to the entrance."
+       "time": "07:00–08:15",
+       "text": "Leave the LAX hotel with breakfast to go. Drive to Disneyland parking."
       },
       {
-       "time": "09:30–16:30",
-       "text": "Disneyland Park rides, shows and lunch. Pick up an early dinner before leaving. Check park hours."
+       "time": "08:15–09:00",
+       "text": "Park, clear security and take the tram or walk to the entrance."
       },
       {
-       "time": "16:30–17:45",
-       "text": "Walk 20–25 min to Stovall’s Inn, eat and pack for Delta DL967."
+       "time": "09:00–16:15",
+       "text": "Disneyland Park rides, shows and lunch. Check actual opening hours."
+      },
+      {
+       "time": "16:15–16:45",
+       "text": "Leave the park and return to the car."
+      },
+      {
+       "time": "16:45–18:30",
+       "text": "Drive back to the LAX hotel. Refuel near the hotel, pick up dinner and finish packing."
       }
      ],
-     "restWindow": "17:45–03:45",
+     "restWindow": "18:30–04:30",
      "hotel": {
-      "name": "Best Western Plus Stovall’s Inn",
-      "city": "Anaheim",
-      "url": "https://stovallshotels.com/",
+      "name": "Holiday Inn Express Los Angeles – LAX Airport",
+      "city": "LAX",
+      "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/los-angeles/laxat/hoteldetail",
       "status": "Proposed · not booked; compare dated quote"
      },
      "pits": [],
      "practical": [
       {
        "label": "Reserve",
-       "text": "Reserve park entry and check opening hours. Set an alarm for 03:45."
+       "text": "Reserve admission. Check traffic at 15:30 and leave earlier if needed to protect ten hours of rest."
       }
      ]
     },
@@ -201,12 +209,12 @@
      "date": "2027-02-01",
      "dateLabel": "Mon 01 Feb",
      "title": "Los Angeles → Chicago · Bavette’s Bar & Boeuf",
-     "schedule": "03:45–05:45 PST Anaheim → LAX. Refuel, return the car and transfer to the terminal. 05:45–07:50 PST Bag drop, security and breakfast. 07:50 PST → ~14:00 CST Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase. 14:00–18:15 CST Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
+     "schedule": "04:30–05:00 PST Check out of the LAX hotel and drive to Hertz. Follow the return address on the rental agreement. 05:00–05:45 PST Return the car and transfer to the Delta check-in area at LAX. 05:45–07:50 PST Bag drop, security and breakfast. 07:50 PST → ~14:00 CST Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase. 14:00–18:15 CST Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
      "rest": "21:15–07:15",
      "links": [
       {
-       "label": "Best Western Plus Stovalls Inn Anaheim CA → Los Angeles International Airport",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Best+Western+Plus+Stovalls+Inn+Anaheim+CA&destination=Los+Angeles+International+Airport&travelmode=driving"
+       "label": "8620 Airport Blvd Los Angeles CA → Hertz Car Rental Return Los Angeles International Airport",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=8620+Airport+Blvd+Los+Angeles+CA&destination=Hertz+Car+Rental+Return+Los+Angeles+International+Airport&travelmode=driving"
       },
       {
        "label": "Chicago O Hare International Airport → Bavettes Bar and Boeuf 218 W Kinzie St Chicago → Graduate Evanston Illinois",
@@ -219,8 +227,12 @@
      "transport": "Delta DL967 · LAX 07:50 → ORD around 14:00 · booking pending. Hertz → Bavette’s → Evanston.",
      "activities": [
       {
-       "time": "03:45–05:45 PST",
-       "text": "Anaheim → LAX. Refuel, return the car and transfer to the terminal."
+       "time": "04:30–05:00 PST",
+       "text": "Check out of the LAX hotel and drive to Hertz. Follow the return address on the rental agreement."
+      },
+      {
+       "time": "05:00–05:45 PST",
+       "text": "Return the car and transfer to the Delta check-in area at LAX."
       },
       {
        "time": "05:45–07:50 PST",

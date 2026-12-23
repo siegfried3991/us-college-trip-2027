@@ -2,9 +2,9 @@ let focusDay=1;
 function clearTripFilters(){}
 const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
-['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Leave for Anaheim|出发去 Anaheim'],
-['08:00 Breakfast and walk to the park|早餐后步行往乐园','09:30 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','16:30 Walk back and pack for Chicago|步行回酒店，准备翌日飞往芝加哥'],
-['03:45 Drive to LAX and return Hertz car|前往洛杉矶机场还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
+['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Drive to LAX hotel|前往机场酒店'],
+['07:00 Drive from LAX hotel to Disneyland|从机场酒店开车去迪士尼','09:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','16:15 Leave park · refuel near LAX hotel|离园，开车回机场酒店并在附近加油'],
+['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
 ['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Starstruck only if time permits|时间允许才去 Starstruck'],
 ['06:30 Leave Evanston, clocks forward one hour|离开 Evanston，时钟拨快一小时','11:00 Notre Dame campus tour, pending|圣母大学导览，待订','15:00 Kalamazoo break en route to Ann Arbor|在 Kalamazoo 休息，再往 Ann Arbor'],
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
@@ -65,11 +65,11 @@ function layoutTrip(){
    }
    if(n===2)return renderPark(west);
    const back=n===3;
-   const ca=[[84,63,'Santa Monica',1,75,-26],[177,167,'LAX',1,-58,6],[254,212,'SpaceX',1,12,49],[605,296,'Anaheim',2,-21,53],[181,278,'Hermosa Beach',1,0,59],[404,72,L('Griffith Observatory','格里菲斯天文台'),1,123,-21]];
+   const ca=[[84,63,'Santa Monica',1,75,-26],[177,167,'LAX',1,-58,6],[254,212,'SpaceX',1,12,49],[282,145,L('LAX hotel','机场酒店'),1,78,8],[181,278,'Hermosa Beach',1,0,59],[404,72,L('Griffith Observatory','格里菲斯天文台'),1,123,-21]];
    const places=ca;
-   const header=back?L('1 Feb · LAX → Chicago · flight pending','2月1日 · 洛杉矶 → 芝加哥 · 机票待订'):L('30 Jan · Los Angeles → Anaheim','1月30日 · 洛杉矶 → Anaheim');
+   const header=back?L('1 Feb · LAX → Chicago · flight pending','2月1日 · 洛杉矶 → 芝加哥 · 机票待订'):L('30 Jan · Los Angeles → LAX hotel','1月30日 · 洛杉矶 → 机场酒店');
    const bg=`<path fill="#f6f5ec" d="M0 0H688V382H436L378 319 339 313 299 306 280 346 239 347 199 310 182 262 155 223 127 160 117 117 84 63 39 49 0 45Z"/><path fill="#d7e8d5" d="M0 0H405L330 28 238 12 156 37 75 19 0 27ZM688 64L608 100 568 90 688 8Z"/><path d="M72 41L359 54 432 149 490 376M223 0L236 222 260 328M305 0L312 222 365 311M0 34L349 16 467 59 621 44M195 279L435 199 688 182M556 0L557 382M390 21L666 353" fill="none" stroke="#fff" stroke-width="7"/><g class="minor"><text x="345" y="40">${L('Los Angeles','洛杉矶')}</text><text x="368" y="295">Long Beach</text><text x="83" y="221">${L('Pacific Ocean','太平洋')}</text></g>`;
-   const paths=back?['M605 296 Q430 135 177 167']:['M177 167 Q220 166 254 212','M254 212 Q367 176 404 72','M404 72 Q223 138 84 63','M84 63 Q119 203 181 278','M181 278 Q382 232 605 296'];
+   const paths=back?['M282 145 Q224 112 177 167']:['M177 167 Q220 166 254 212','M254 212 Q367 176 404 72','M404 72 Q223 138 84 63','M84 63 Q119 203 181 278','M181 278 Q329 271 282 145'];
    const ink='#176ed1';
    west.innerHTML='<div class="legTitle">'+header+'</div><div class="westPlot"><svg viewBox="0 0 688 382" role="img" aria-label="'+header+'"><defs><marker id="toward" markerUnits="userSpaceOnUse" markerWidth="21" markerHeight="21" refX="10" refY="10" orient="auto"><path d="M0 0L20 10 0 20 5 10Z" fill="'+ink+'"/></marker></defs>'+bg+paths.map(path=>{
     const nums=path.match(/[0-9]+/g).map(Number),[x,y,c,d,u,v]=nums;
@@ -98,7 +98,7 @@ function layoutTrip(){
    [...dates.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
    if(opening)drawWest(n);
    pins.forEach((b,i)=>b.setAttribute('aria-pressed',idx==null?target[i]===n:i===idx));
-   sheet.innerHTML='<div class="sheetdate">'+fmt(n)+'</div><h2>'+(n===2?L('Disneyland · Anaheim','迪士尼乐园 · Anaheim'):label(n))+'</h2><p>'+(n===2?L('10:00–18:00 planned park visit · tickets pending','预计10:00–18:00 游园・门票待订'):dual(journey[n][1]))+'</p><div class="pair">'+pairs[n]+'</div><div class="sheetactions"></div>';
+   sheet.innerHTML='<div class="sheetdate">'+fmt(n)+'</div><h2>'+(n===2?L('Disneyland · Anaheim','迪士尼乐园 · Anaheim'):label(n))+'</h2><p>'+(n===2?L('09:00–16:15 planned park visit · tickets pending','预计09:00–16:15 游园・门票待订'):dual(journey[n][1]))+'</p><div class="pair">'+pairs[n]+'</div><div class="sheetactions"></div>';
    const acts=sheet.lastChild;
    acts.append(btn(L('See post','查看行程'),()=>jump(n)));
    const m=linkFor(n);if(m)acts.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
