@@ -147,8 +147,8 @@
      "date": "2027-01-31",
      "dateLabel": "Sun 31 Jan",
      "title": "Disneyland Park · full day",
-     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 10:00–18:00 Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm. 18:00–19:15 Walk 20–25 min to Stovall’s Inn and pack for the early flight.",
-     "rest": "19:15–05:15",
+     "schedule": "08:00–09:30 Breakfast, park reservation / tickets and walk to the entrance. 09:30–16:30 Disneyland Park rides, shows and lunch. Pick up an early dinner before leaving. Check park hours. 16:30–17:45 Walk 20–25 min to Stovall’s Inn, eat and pack for Delta DL967.",
+     "rest": "17:45–03:45",
      "links": [
       {
        "label": "Best Western Plus Stovalls Inn Anaheim CA → Disneyland Park Anaheim California",
@@ -166,22 +166,22 @@
      "tags": [
       "fun"
      ],
-     "transport": "Walk 20–25 min each way. Leave by 18:00 to protect ten hours of rest.",
+     "transport": "Walk 20–25 min each way. Leave by 16:30 for ten hours of rest.",
      "activities": [
       {
        "time": "08:00–09:30",
        "text": "Breakfast, park reservation / tickets and walk to the entrance."
       },
       {
-       "time": "10:00–18:00",
-       "text": "Full Disneyland Park day: favourite rides, entertainment, lunch and early dinner. Actual park hours and show times to confirm."
+       "time": "09:30–16:30",
+       "text": "Disneyland Park rides, shows and lunch. Pick up an early dinner before leaving. Check park hours."
       },
       {
-       "time": "18:00–19:15",
-       "text": "Walk 20–25 min to Stovall’s Inn and pack for the early flight."
+       "time": "16:30–17:45",
+       "text": "Walk 20–25 min to Stovall’s Inn, eat and pack for Delta DL967."
       }
      ],
-     "restWindow": "19:15–05:15",
+     "restWindow": "17:45–03:45",
      "hotel": {
       "name": "Best Western Plus Stovall’s Inn",
       "city": "Anaheim",
@@ -192,7 +192,7 @@
      "practical": [
       {
        "label": "Reserve",
-       "text": "Check park hours and reserve admission for the same date. Eat dinner before leaving at 18:00."
+       "text": "Reserve park entry and check opening hours. Set an alarm for 03:45."
       }
      ]
     },
@@ -201,7 +201,7 @@
      "date": "2027-02-01",
      "dateLabel": "Mon 01 Feb",
      "title": "Los Angeles → Chicago · Bavette’s Bar & Boeuf",
-     "schedule": "05:15–07:15 PST Anaheim → LAX. Refuel, return the car and transfer to the terminal. 07:15–09:30 PST Bag drop, security and breakfast. 09:30 PST → 15:30 CST Flight planning target only. Choose a nonstop reaching ORD by 15:30. The previous 18:00 arrival misses dinner. 15:30–18:15 CST Collect bags and Hertz car. Drive directly to River North, allowing 60–90 min for traffic and parking. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
+     "schedule": "03:45–05:45 PST Anaheim → LAX. Refuel, return the car and transfer to the terminal. 05:45–07:50 PST Bag drop, security and breakfast. 07:50 PST → ~14:00 CST Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase. 14:00–18:15 CST Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
      "rest": "21:15–07:15",
      "links": [
       {
@@ -216,23 +216,23 @@
      "tags": [
       "travel"
      ],
-     "transport": "Unbooked · target LAX 09:30 → ORD 15:30. Airport → Bavette’s → Evanston. Check actual flight before purchasing.",
+     "transport": "Delta DL967 · LAX 07:50 → ORD around 14:00 · booking pending. Hertz → Bavette’s → Evanston.",
      "activities": [
       {
-       "time": "05:15–07:15 PST",
+       "time": "03:45–05:45 PST",
        "text": "Anaheim → LAX. Refuel, return the car and transfer to the terminal."
       },
       {
-       "time": "07:15–09:30 PST",
+       "time": "05:45–07:50 PST",
        "text": "Bag drop, security and breakfast."
       },
       {
-       "time": "09:30 PST → 15:30 CST",
-       "text": "Flight planning target only. Choose a nonstop reaching ORD by 15:30. The previous 18:00 arrival misses dinner."
+       "time": "07:50 PST → ~14:00 CST",
+       "text": "Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase."
       },
       {
-       "time": "15:30–18:15 CST",
-       "text": "Collect bags and Hertz car. Drive directly to River North, allowing 60–90 min for traffic and parking."
+       "time": "14:00–18:15 CST",
+       "text": "Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner."
       },
       {
        "time": "18:30–20:00 CST",

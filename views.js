@@ -3,8 +3,8 @@ function clearTripFilters(){}
 const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
 ['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Leave for Anaheim|出发去 Anaheim'],
-['08:00 Breakfast and walk to the park|早餐后步行往乐园','10:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','18:00 Walk back and pack for Chicago|步行回酒店，准备翌日飞往芝加哥'],
-['05:15 Drive to LAX and return Hertz car|前往洛杉矶机场还车','09:30 Flight target · arrive ORD by 15:30, unbooked|航班待订，目标 15:30 前抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
+['08:00 Breakfast and walk to the park|早餐后步行往乐园','09:30 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','16:30 Walk back and pack for Chicago|步行回酒店，准备翌日飞往芝加哥'],
+['03:45 Drive to LAX and return Hertz car|前往洛杉矶机场还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
 ['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Starstruck only if time permits|时间允许才去 Starstruck'],
 ['06:30 Leave Evanston, clocks forward one hour|离开 Evanston，时钟拨快一小时','11:00 Notre Dame campus tour, pending|圣母大学导览，待订','15:00 Kalamazoo break en route to Ann Arbor|在 Kalamazoo 休息，再往 Ann Arbor'],
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
