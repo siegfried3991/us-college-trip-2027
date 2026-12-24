@@ -7,10 +7,10 @@ const journey=[
 ['Chicago → Ann Arbor|芝加哥 → Ann Arbor','Notre Dame · Move clocks forward 1h|圣母大学，时钟拨快一小时','06:30 · 5½–6½h|06:30 · 5.5–6.5小时','Ann Arbor'],
 ["Ann Arbor → Pittsburgh|Ann Arbor → 匹兹堡", "Michigan and CMU campus walk|密歇根大学及 CMU 校园散步", "11:30 · ~4h 35m|11:30 · 约4小时35分", "Oakland"],
 ["Pittsburgh → New York|匹兹堡 → 纽约", "Reunion dinner in Manhattan|曼哈顿除夕团年饭", "07:15 · ~6h 25m|07:15 · 约6小时25分", "Midtown West|曼哈顿中城"],
-['New York City|纽约','Chinatown festival · The Met · Broadway|唐人街贺岁、大都会博物馆、百老汇','Taxi & walk|出租车及步行','Midtown West|曼哈顿中城'],
-['New York City|纽约','Harbour · MSG · NBC Studios|海港、MSG、NBC 影城','Taxi & walk|出租车及步行','Midtown West|曼哈顿中城'],
-["New York → Washington, DC|纽约 → 华盛顿", "UN or Columbia · Lincoln Memorial|联合国或哥伦比亚大学、林肯纪念堂", "12:00 · ~4h|12:00 · 约4小时", "Washington, DC|华盛顿"],
-["Washington, DC|华盛顿", "National Mall · Smithsonian · Spy Museum · Optional Virginia|国家广场、史密森、间谍博物馆、可选弗吉尼亚州", "Walk & car|步行及开车", "Washington, DC|华盛顿"],
+["New York City|纽约", "Chinatown · MSG · Broadway|唐人街、MSG、百老汇", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
+["New York City|纽约", "Columbia · The Met · NBC Studios|哥伦比亚大学、大都会艺术博物馆、NBC 影城", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
+["New York → Washington, DC|纽约 → 华盛顿", "Statue of Liberty · UN booked 14:45|自由女神像、联合国 14:45 已订", "16:45 · ~5h45 incl. break|16:45 · 含休息约5小时45分", "Washington, DC|华盛顿"],
+["Washington, DC|华盛顿", "National Mall · Smithsonian · Spy Museum · Lincoln Memorial|国家广场、史密森、间谍博物馆、林肯纪念堂", "Walk & car|步行及开车", "Washington, DC|华盛顿"],
 ["Washington → Ithaca|华盛顿 → Ithaca", "Cornell afternoon visit|下午参观康奈尔大学", "07:00 · ~5h 50m|07:00 · 约5小时50分", "Ithaca"],
 ["Ithaca → Boston|Ithaca → 波士顿", "Dartmouth · Hilton booked|达特茅斯学院、希尔顿已订", "06:15 · ~7h 45m|06:15 · 约7小时45分", "Hilton Logan"],
 ['Boston & Wellesley|波士顿及 Wellesley','BU 13:30 confirmed · Hertz return 18:30|波士顿大学13:30 已登记，18:30 还车','08:00 · Local drives|08:00 · 市内自驾','Hilton Logan'],
@@ -46,7 +46,7 @@ function agenda(){
  const day=document.createElement('details');day.className='entry';day.id='entry-'+n;
  const month=L(n<3?'Jan':'Feb',n<3?'1月':'2月'),weekday=dt.toLocaleDateString(lang==='zh'?'zh-CN':'en-GB',{weekday:'short',timeZone:'UTC'});
  select.options[n].textContent=date(d)+'  '+place;
- const info=n===10&&tripPrefs.harbor==='heli'?L('Helicopter · Newark, Delaware break','直升机、Newark, Delaware 休息'):what;
+ const info=what;
  day.innerHTML='<summary><span class="stamp"><small>'+month+'</small><strong>'+dt.getUTCDate()+'</strong><small>'+weekday+'</small></span><span class="brief"><b>'+place+'</b><span>'+info+'</span></span><span class="journey">'+glyph(air?'air':'car')+(air?L('Flight ','航班 '):[4,8,9,11,14].includes(n)?'':L('Drive ','驾车 '))+ride+'</span><span class="stay">'+glyph('bed')+stay+'</span>'+glyph('down')+'</summary>';
  const map=el.querySelector('.day-directions');if(map)el.prepend(map);
  const pics=el.querySelector('.day-photos');if(pics)el.append(pics);

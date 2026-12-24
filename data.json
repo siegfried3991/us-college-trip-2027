@@ -567,21 +567,21 @@
      "day": 8,
      "date": "2027-02-06",
      "dateLabel": "Sat 06 Feb",
-     "title": "Chinatown New Year festival · The Met · Broadway",
-     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown, then taxi to Fifth Avenue. 14:30–16:45 The Met · Temple of Dendur and European paintings. Short Central Park walk if dry. 16:45–19:00 Return to Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
+     "title": "Chinatown · Madison Square Garden · Broadway",
+     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown. Taxi to Madison Square Garden for check-in. 14:30–16:00 Target 15:00 MSG arena tour, subject to events. If unavailable, explore Herald Square. 16:00–19:00 Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
      "rest": "22:30–08:30",
      "links": [
       {
-       "label": "Fairfield Inn Times Square South Manhattan → Sara D Roosevelt Park Grand Street Manhattan → Metropolitan Museum of Art Fifth Avenue → Times Square → Gershwin Theatre",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=Gershwin+Theatre&travelmode=driving&waypoints=Sara+D+Roosevelt+Park+Grand+Street+Manhattan%7CMetropolitan+Museum+of+Art+Fifth+Avenue%7CTimes+Square"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Sara D Roosevelt Park Grand Street Manhattan → Madison Square Garden → Times Square → Gershwin Theatre",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Gershwin+Theatre&travelmode=driving&waypoints=Sara+D+Roosevelt+Park+Grand+Street+Manhattan%7CMadison+Square+Garden%7CTimes+Square"
       },
       {
        "label": "Better Chinatown USA · 6 Feb",
        "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
       },
       {
-       "label": "The Met admission / hours",
-       "url": "https://www.metmuseum.org/plan-your-visit"
+       "label": "MSG official tour bookings",
+       "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
       },
       {
        "label": "Wicked official calendar / tickets",
@@ -603,15 +603,15 @@
       },
       {
        "time": "13:00–14:30",
-       "text": "Dim sum in Chinatown, then taxi to Fifth Avenue."
+       "text": "Dim sum in Chinatown. Taxi to Madison Square Garden for check-in."
       },
       {
-       "time": "14:30–16:45",
-       "text": "The Met · Temple of Dendur and European paintings. Short Central Park walk if dry."
+       "time": "14:30–16:00",
+       "text": "Target 15:00 MSG arena tour, subject to events. If unavailable, explore Herald Square."
       },
       {
-       "time": "16:45–19:00",
-       "text": "Return to Times Square, early dinner and theatre entry."
+       "time": "16:00–19:00",
+       "text": "Times Square, early dinner and theatre entry."
       },
       {
        "time": "19:00–22:00",
@@ -636,17 +636,25 @@
      "day": 9,
      "date": "2027-02-07",
      "dateLabel": "Sun 07 Feb",
-     "title": "Statue of Liberty · MSG · NBC Studios",
-     "schedule": "08:30–09:15 Taxi to Battery Park. Bring breakfast. 09:15–12:30 Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking. 12:30–13:10 Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits. 13:10–13:30 MSG ticket / security and check-in buffer before the target tour. 13:30–14:30 Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included. 14:30–15:15 Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early. 15:30–17:00 Target The Tour at NBC Studios; reserve when February tickets open. 17:00–18:30 Rockefeller Center, FAO Schwarz and Fifth Avenue. 18:30–20:00 Dinner in Koreatown and return to the hotel.",
-     "rest": "21:00–07:00",
+     "title": "Columbia · The Met · NBC Studios",
+     "schedule": "08:30–09:15 Taxi to Broadway and West 116th Street. 09:15–10:15 Columbia University. Visit the Broadway gates and walk College Walk only with confirmed campus access. Otherwise explore the public streets by Barnard and Morningside Heights. No admissions meeting booked. 10:15–11:00 Taxi across Central Park to The Met Fifth Avenue. 11:00–13:15 The Met. Start at the Temple of Dendur, then see arms and armor and European paintings. 13:15–14:15 Lunch near the museum. 14:15–15:15 Taxi to 30 Rockefeller Plaza. Check in at The Shop at NBC Studios by 15:15. 15:30–17:00 The Tour at NBC Studios, subject to ticket release. If unavailable, explore Rockefeller Center. 17:00–18:30 FAO Schwarz, Fifth Avenue and Grand Central if time allows. 18:30–20:30 Koreatown dinner, return to the hotel and pack.",
+     "rest": "20:45–06:45",
      "links": [
       {
-       "label": "Midtown West New York → Battery Park New York → Madison Square Garden → 30 Rockefeller Plaza",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Midtown+West+New+York&destination=30+Rockefeller+Plaza&waypoints=Battery+Park+New+York%7CMadison+Square+Garden&travelmode=driving"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Broadway and West 116th Street Manhattan → The Metropolitan Museum of Art Fifth Avenue → 30 Rockefeller Plaza New York → Grand Central Terminal Manhattan",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Grand+Central+Terminal+Manhattan&travelmode=driving&waypoints=Broadway+and+West+116th+Street+Manhattan%7CThe+Metropolitan+Museum+of+Art+Fifth+Avenue%7C30+Rockefeller+Plaza+New+York"
       },
       {
-       "label": "MSG official tour bookings",
-       "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
+       "label": "Columbia · access",
+       "url": "https://visit.columbia.edu/content/tours"
+      },
+      {
+       "label": "Columbia official campus tour registration",
+       "url": "https://apply.college.columbia.edu/portal/campus_visit"
+      },
+      {
+       "label": "The Met admission / hours",
+       "url": "https://www.metmuseum.org/plan-your-visit"
       },
       {
        "label": "NBC official tour bookings",
@@ -655,55 +663,52 @@
       {
        "label": "NBC arrival / booking guidance",
        "url": "https://www.thetouratnbcstudios.com/faq"
-      },
-      {
-       "label": "Statue City Cruises official tickets",
-       "url": "https://www.cityexperiences.com/new-york/city-cruises/statue/"
       }
      ],
      "tags": [
+      "schools",
       "travel"
      ],
-     "transport": "Taxi and walking. Drop MSG first if the ferry runs late.",
+     "transport": "Leave the car parked. Taxi from Midtown to Columbia, across to The Met and south to NBC.",
      "activities": [
       {
        "time": "08:30–09:15",
-       "text": "Taxi to Battery Park. Bring breakfast."
+       "text": "Taxi to Broadway and West 116th Street."
       },
       {
-       "time": "09:15–12:30",
-       "text": "Target Statue City Cruises security, Liberty Island ferry, Statue of Liberty Museum / grounds and return. No Ellis Island stop; return time must fit the arena booking."
+       "time": "09:15–10:15",
+       "text": "Columbia University. Visit the Broadway gates and walk College Walk only with confirmed campus access. Otherwise explore the public streets by Barnard and Morningside Heights. No admissions meeting booked."
       },
       {
-       "time": "12:30–13:10",
-       "text": "Taxi to Madison Square Garden; bring a packed lunch or eat a quick warm meal if time permits."
+       "time": "10:15–11:00",
+       "text": "Taxi across Central Park to The Met Fifth Avenue."
       },
       {
-       "time": "13:10–13:30",
-       "text": "MSG ticket / security and check-in buffer before the target tour."
+       "time": "11:00–13:15",
+       "text": "The Met. Start at the Temple of Dendur, then see arms and armor and European paintings."
       },
       {
-       "time": "13:30–14:30",
-       "text": "Target Madison Square Garden Tour Experience, home of the New York Knicks and Rangers: the sports fallback if no LA conference-championship visit is possible. Reserve a released tour slot; arena / locker-room access varies and no player meeting is included."
+       "time": "13:15–14:15",
+       "text": "Lunch near the museum."
       },
       {
-       "time": "14:30–15:15",
-       "text": "Taxi / walk to 30 Rockefeller Plaza and check in for NBC at least 15 minutes early."
+       "time": "14:15–15:15",
+       "text": "Taxi to 30 Rockefeller Plaza. Check in at The Shop at NBC Studios by 15:15."
       },
       {
        "time": "15:30–17:00",
-       "text": "Target The Tour at NBC Studios; reserve when February tickets open."
+       "text": "The Tour at NBC Studios, subject to ticket release. If unavailable, explore Rockefeller Center."
       },
       {
        "time": "17:00–18:30",
-       "text": "Rockefeller Center, FAO Schwarz and Fifth Avenue."
+       "text": "FAO Schwarz, Fifth Avenue and Grand Central if time allows."
       },
       {
-       "time": "18:30–20:00",
-       "text": "Dinner in Koreatown and return to the hotel."
+       "time": "18:30–20:30",
+       "text": "Koreatown dinner, return to the hotel and pack."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "20:45–06:45",
      "hotel": {
       "name": "Fairfield Inn & Suites Manhattan/Times Square South",
       "city": "Midtown West New York",
@@ -717,67 +722,70 @@
      "day": 10,
      "date": "2027-02-08",
      "dateLabel": "Mon 08 Feb",
-     "title": "New York → Washington, DC",
-     "schedule": "07:30–09:00 Check out. Grand Central if time permits. Reach UN check-in one hour early. 09:00–11:00 UN security and 10:00 guided tour if reserved. A morning Columbia tour is an alternative. 11:00–12:00 Early lunch and collect the car. 12:00–17:30 Drive to Washington via Newark, Delaware. Stop for 30 minutes and check in for two nights. 17:30–19:00 Lincoln Memorial and Reflecting Pool toward the WWII Memorial if paths are clear. 19:00–20:30 Dinner near the hotel and rest.",
-     "rest": "21:00–07:00",
+     "title": "Statue of Liberty · UN booked · Washington, DC",
+     "schedule": "07:15–08:30 Check out. Leave bags with the hotel and keep parking until 16:45, both to confirm. Taxi to The Battery. 08:30–12:00 Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view. 12:00–13:30 Taxi directly to 801 First Avenue at East 45th Street. Quick lunch nearby if on time. 13:30–14:45 UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour. 15:45–16:45 Taxi back to the hotel for luggage and car pickup. 16:45–19:30 Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner. 19:30–20:00 Dinner and fuel near Newark, Delaware. 20:00–22:30 Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest.",
+     "rest": "22:30–08:30",
      "links": [
       {
-       "label": "801 First Avenue New York → Newark Delaware → National Mall Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York&destination=National+Mall+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Castle Clinton National Monument New York → 801 First Avenue New York NY → Fairfield Inn and Suites Manhattan Times Square South New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Castle+Clinton+National+Monument+New+York%7C801+First+Avenue+New+York+NY"
       },
       {
-       "label": "Fairfield Inn Times Square South Manhattan → Grand Central Terminal → 801 First Avenue New York",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=801+First+Avenue+New+York&travelmode=driving&waypoints=Grand+Central+Terminal"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Newark Delaware → L Enfant Plaza Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
       },
       {
-       "label": "National Mall Washington DC → Lincoln Memorial Washington DC → World War II Memorial Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=National+Mall+Washington+DC&destination=World+War+II+Memorial+Washington+DC&travelmode=driving&waypoints=Lincoln+Memorial+Washington+DC"
+       "label": "Statue City Cruises official tickets",
+       "url": "https://www.cityexperiences.com/new-york/city-cruises/statue/"
       },
       {
-       "label": "UN guided tour booking",
-       "url": "https://www.un.org/en/visit/tour"
-      },
-      {
-       "label": "UN registration / arrival instructions",
-       "url": "https://www.un.org/en/visit/faq"
-      },
-      {
-       "label": "Columbia official campus tour registration",
-       "url": "https://apply.college.columbia.edu/portal/campus_visit"
+       "label": "UN · security registration and arrival",
+       "url": "https://www.un.org/en/visitor-centre-new-york/page/arrival"
       }
      ],
      "tags": [
-      "schools",
       "travel"
      ],
-     "transport": "Allow 4h driving plus the Delaware stop and I-95 congestion. Skip the memorials if delayed.",
+     "transport": "Taxi in New York. Allow up to 5h45 including dinner and DC check-in. Winter delays possible.",
      "activities": [
       {
-       "time": "07:30–09:00",
-       "text": "Check out. Grand Central if time permits. Reach UN check-in one hour early."
+       "time": "07:15–08:30",
+       "text": "Check out. Leave bags with the hotel and keep parking until 16:45, both to confirm. Taxi to The Battery."
       },
       {
-       "time": "09:00–11:00",
-       "text": "UN security and 10:00 guided tour if reserved. A morning Columbia tour is an alternative."
+       "time": "08:30–12:00",
+       "text": "Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view."
       },
       {
-       "time": "11:00–12:00",
-       "text": "Early lunch and collect the car."
+       "time": "12:00–13:30",
+       "text": "Taxi directly to 801 First Avenue at East 45th Street. Quick lunch nearby if on time."
       },
       {
-       "time": "12:00–17:30",
-       "text": "Drive to Washington via Newark, Delaware. Stop for 30 minutes and check in for two nights."
+       "time": "13:30–14:45",
+       "text": "UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security."
       },
       {
-       "time": "17:30–19:00",
-       "text": "Lincoln Memorial and Reflecting Pool toward the WWII Memorial if paths are clear."
+       "time": "14:45–15:45",
+       "text": "CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour."
       },
       {
-       "time": "19:00–20:30",
-       "text": "Dinner near the hotel and rest."
+       "time": "15:45–16:45",
+       "text": "Taxi back to the hotel for luggage and car pickup."
+      },
+      {
+       "time": "16:45–19:30",
+       "text": "Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner."
+      },
+      {
+       "time": "19:30–20:00",
+       "text": "Dinner and fuel near Newark, Delaware."
+      },
+      {
+       "time": "20:00–22:30",
+       "text": "Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "22:30–08:30",
      "hotel": {
       "city": "Washington, DC",
       "name": "National Mall / L’Enfant Plaza · family room with parking",
@@ -787,7 +795,7 @@
      "pits": [
       {
        "area": "Newark Delaware",
-       "time": "14:30–15:00"
+       "time": "19:30–20:00"
       }
      ],
      "practical": []
@@ -797,12 +805,16 @@
      "date": "2027-02-09",
      "dateLabel": "Tue 09 Feb",
      "title": "Washington landmarks & museums · optional Virginia",
-     "schedule": "08:00–10:00 White House exterior, then transfer to the US Capitol for photos. Walk west along the National Mall. 10:00–12:00 Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration. 12:00–13:15 Lunch and transfer to L’Enfant Plaza. 13:15–15:45 International Spy Museum interactive mission. Timed tickets needed. 15:45–17:30 Optional Virginia side trip. Drive to Old Town Alexandria for King Street and the Potomac waterfront before dark. In bad weather stay in DC for the Wharf. 17:30–19:45 Early dinner, then return to the same DC hotel. Pack for Cornell.",
+     "schedule": "08:30–10:00 White House and Capitol exterior photos by car or taxi. Skip a stop if traffic delays Smithsonian entry. 10:00–12:00 Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration. 12:00–13:15 Lunch and transfer to L’Enfant Plaza. 13:15–15:45 International Spy Museum interactive mission. Timed tickets needed. 15:45–17:30 Taxi to Lincoln Memorial. Walk by the Reflecting Pool toward the WWII Memorial if paths are clear. Alexandria is an alternative only. 17:30–19:45 Early dinner, then return to the same DC hotel. Pack for Cornell.",
      "rest": "20:45–06:45",
      "links": [
       {
        "label": "White House Washington DC → US Capitol Washington DC → National Mall Washington DC → National Air and Space Museum Washington DC → International Spy Museum Washington DC",
        "url": "https://www.google.com/maps/dir/?api=1&origin=White+House+Washington+DC&destination=International+Spy+Museum+Washington+DC&travelmode=driving&waypoints=US+Capitol+Washington+DC%7CNational+Mall+Washington+DC%7CNational+Air+and+Space+Museum+Washington+DC"
+      },
+      {
+       "label": "International Spy Museum → Lincoln Memorial Washington DC → World War II Memorial Washington DC → L Enfant Plaza Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=International+Spy+Museum&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Lincoln+Memorial+Washington+DC%7CWorld+War+II+Memorial+Washington+DC"
       },
       {
        "label": "International Spy Museum Washington DC → Waterfront Park Old Town Alexandria VA → National Mall Washington DC",
@@ -827,8 +839,8 @@
      "transport": "Park once near the Mall. Walk or take short taxis. Optional Alexandria loop adds about 32 min of driving before traffic and parking.",
      "activities": [
       {
-       "time": "08:00–10:00",
-       "text": "White House exterior, then transfer to the US Capitol for photos. Walk west along the National Mall."
+       "time": "08:30–10:00",
+       "text": "White House and Capitol exterior photos by car or taxi. Skip a stop if traffic delays Smithsonian entry."
       },
       {
        "time": "10:00–12:00",
@@ -844,7 +856,7 @@
       },
       {
        "time": "15:45–17:30",
-       "text": "Optional Virginia side trip. Drive to Old Town Alexandria for King Street and the Potomac waterfront before dark. In bad weather stay in DC for the Wharf."
+       "text": "Taxi to Lincoln Memorial. Walk by the Reflecting Pool toward the WWII Memorial if paths are clear. Alexandria is an alternative only."
       },
       {
        "time": "17:30–19:45",

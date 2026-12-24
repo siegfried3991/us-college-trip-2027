@@ -209,8 +209,8 @@
     "US$26 × 3 = US$78・现行公布票价"
    ],
    "time": [
-    "Sun 7 Feb · 09:15–12:30",
-    "2月7日周日・09:15–12:30"
+    "Mon 8 Feb · 08:30–12:00",
+    "2月8日周一・08:30–12:00"
    ],
    "text": [
     "The only option here that lands on Liberty Island. Includes island grounds and museum; no Ellis Island stop in this schedule, no crown climb. Best for learning the history.",
@@ -218,10 +218,10 @@
    ],
    "source": "https://www.nps.gov/stli/planyourvisit/fees.htm",
    "stops": [
-    "Midtown West New York",
-    "Battery Park New York",
-    "Madison Square Garden",
-    "30 Rockefeller Plaza"
+    "Fairfield Inn and Suites Manhattan Times Square South New York",
+    "Castle Clinton National Monument New York",
+    "801 First Avenue New York NY",
+    "Fairfield Inn and Suites Manhattan Times Square South New York"
    ]
   },
   {
@@ -236,20 +236,19 @@
     "免费・不登 Liberty Island"
    ],
    "time": [
-    "Sun 7 Feb · 09:00–10:30 return excursion",
-    "2月7日周日・09:00–10:30 来回"
+    "Mon 8 Feb · 09:00–10:30 return excursion",
+    "2月8日周一・09:00–10:30 来回"
    ],
    "text": [
-    "About 25min each crossing plus terminal waiting and reboarding. View the Statue from a distance; then use 10:30–12:15 for Wall Street / Federal Hall exterior and the 9/11 Memorial plaza. Museum not included.",
-    "每程约25分钟，另计候船及重新登船。从远处观看 Statue；10:30–12:15 可选 Wall Street／Federal Hall 外观及 9/11 Memorial 广场，不包括博物馆。"
+    "Harbour views only. Optional Wall Street walk until 11:30.",
+    "仅远眺，可在 11:30 前逛华尔街。"
    ],
    "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
    "stops": [
-    "Midtown West New York",
+    "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Staten Island Ferry Whitehall Terminal",
-    "Wall Street New York",
-    "National September 11 Memorial",
-    "Madison Square Garden"
+    "801 First Avenue New York NY",
+    "Fairfield Inn and Suites Manhattan Times Square South New York"
    ]
   },
   {
@@ -264,8 +263,8 @@
     "估算每人 US$35–45・全家 US$105–135"
    ],
    "time": [
-    "Sun 7 Feb · target 10:00–11:00 sailing",
-    "2月7日周日・目标10:00–11:00航程"
+    "Mon 8 Feb · target 10:00–11:00 sailing",
+    "2月8日周一・目标10:00–11:00航程"
    ],
    "text": [
     "A narrated skyline / Statue photo cruise from Pier 83, with indoor seating. No island landing. Reserve only if a winter departure returns by 11:15; otherwise choose the island or free ferry. Allow 30–45min boarding buffer.",
@@ -273,10 +272,10 @@
    ],
    "source": "https://www.circleline.com/sightseeing-cruises/statue-of-liberty/liberty-cruise",
    "stops": [
-    "Midtown West New York",
+    "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Circle Line Sightseeing Cruises Pier 83",
-    "Madison Square Garden",
-    "30 Rockefeller Plaza"
+    "801 First Avenue New York NY",
+    "Fairfield Inn and Suites Manhattan Times Square South New York"
    ]
   },
   {
@@ -295,15 +294,15 @@
     "只安排2月8日周一・暂定10:00起飞"
    ],
    "text": [
-    "Monday only. Replaces the UN or Columbia visit. Confirm weather and flight before paying.",
-    "只限周一，取代联合国或哥伦比亚大学行程。付款前确认天气及航班。"
+    "Morning only. Confirm a finish by noon to protect UN check-in.",
+    "仅限上午，须确认中午前结束，确保联合国准时报到。"
    ],
    "source": "https://heliny.com/helicopter-tours/the-new-yorker-tour/",
    "stops": [
-    "Fairfield Inn Times Square South Manhattan",
+    "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Downtown Manhattan Heliport",
-    "Newark Delaware",
-    "National Mall Washington DC"
+    "801 First Avenue New York NY",
+    "Fairfield Inn and Suites Manhattan Times Square South New York"
    ]
   }
  ],

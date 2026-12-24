@@ -187,7 +187,7 @@
     },
     {
      "id": "columbia",
-     "day": 10,
+     "day": 9,
      "kind": "conditional"
     },
     {
@@ -392,7 +392,7 @@
      "name": "The Met Fifth Avenue · Metropolitan Museum of Art",
      "city": "New York City",
      "nature": "Art museum · Egyptian art, armor and American art highlights",
-     "day": 8
+     "day": 9
     },
     {
      "id": "newyear",
@@ -417,7 +417,7 @@
     },
     {
      "id": "msg",
-     "day": 9,
+     "day": 8,
      "name": "Madison Square Garden · Knicks / Rangers arena tour",
      "city": "New York City",
      "nature": "NY sports fallback · 60min guided arena tour · not a live game or player meeting"
@@ -427,18 +427,18 @@
      "name": "Statue of Liberty / Liberty Island",
      "city": "New York City",
      "nature": "Island ferry / monument / museum",
-     "day": 9
+     "day": 10
     },
     {
      "id": "un",
      "day": 10,
      "name": "United Nations Headquarters",
      "city": "New York City",
-     "nature": "Weekday guided tour · request Chinese · security registration / tickets required"
+     "nature": "Confirmed · Chinese tour 14:45 · check in by 13:45"
     },
     {
      "id": "grandcentral",
-     "day": 10,
+     "day": 9,
      "name": "Grand Central Terminal · East 42nd Street",
      "city": "New York City",
      "nature": "Historic railway architecture / famous street"
@@ -468,8 +468,8 @@
      "id": "lincoln",
      "name": "Lincoln Memorial",
      "city": "Washington DC",
-     "day": 10,
-     "nature": "Evening walk by the Reflecting Pool"
+     "day": 11,
+     "nature": "Afternoon walk by the Reflecting Pool"
     },
     {
      "id": "alexandria",
