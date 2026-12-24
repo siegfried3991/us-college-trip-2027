@@ -269,16 +269,12 @@
      "date": "2027-02-02",
      "dateLabel": "Tue 02 Feb",
      "title": "UChicago → Northwestern → Asador Bastian",
-     "schedule": "07:15–08:45 Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–13:00 Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in. 13:00–14:30 Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting. 14:30–15:45 Drive to River North, park and queue outside Asador Bastian. 16:00–18:00 ★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest. 18:00–19:15 Optional Starstruck VR only if a session fits, including transfer and check-in. Otherwise return to the hotel early. 19:15–20:30 Return to Evanston. Protect ten hours of rest before Notre Dame.",
-     "rest": "20:30–06:30",
+     "schedule": "07:15–08:45 Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–13:00 Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in. 13:00–14:30 Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting. 14:30–15:45 Drive to River North, park and queue outside Asador Bastian. 16:00–18:00 ★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest. 18:00–19:15 Drive back to Evanston. Keep the evening free to pack and rest before Notre Dame.",
+     "rest": "19:15–06:30",
      "links": [
       {
        "label": "Graduate Evanston Illinois → University of Chicago Admissions → Northwestern University Evanston → Asador Bastian 214 West Erie Street Chicago → Graduate Evanston Illinois",
        "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston+Illinois&destination=Graduate+Evanston+Illinois&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7CAsador+Bastian+214+West+Erie+Street+Chicago&travelmode=driving"
-      },
-      {
-       "label": "Starstruck official details / tickets",
-       "url": "https://smithsonianstarstruck.com/chicago/"
       },
       {
        "label": "UChicago official tour registration",
@@ -320,14 +316,10 @@
       },
       {
        "time": "18:00–19:15",
-       "text": "Optional Starstruck VR only if a session fits, including transfer and check-in. Otherwise return to the hotel early."
-      },
-      {
-       "time": "19:15–20:30",
-       "text": "Return to Evanston. Protect ten hours of rest before Notre Dame."
+       "text": "Drive back to Evanston. Keep the evening free to pack and rest before Notre Dame."
       }
      ],
-     "restWindow": "20:30–06:30",
+     "restWindow": "19:15–06:30",
      "hotel": {
       "name": "Graduate Evanston",
       "city": "Evanston",
@@ -355,10 +347,6 @@
       {
        "label": "Ask on campus",
        "text": "Ask about economics mathematics requirements, biology / chemistry research, the Core curriculum and flexibility to explore subjects. For Columbia, distinguish undergraduate student journalism from its separate graduate journalism school."
-      },
-      {
-       "label": "Starstruck booking",
-       "text": "This is the Smithsonian Astrophysical Observatory / Fever VR experience, not Adler Planetarium. February 2027 dates, language options and ticket total need confirmation. Allow US$120 for three as a planning allowance, not a February quote; avoid booking a later session that cuts hotel rest."
       }
      ]
     },
@@ -568,7 +556,7 @@
      "date": "2027-02-06",
      "dateLabel": "Sat 06 Feb",
      "title": "Chinatown · Madison Square Garden · Broadway",
-     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown. Taxi to Madison Square Garden for check-in. 14:30–16:00 Target 15:00 MSG arena tour, subject to events. If unavailable, explore Herald Square. 16:00–19:00 Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
+     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown. Leave by 13:45 for a taxi to MSG or the American Museum of Natural History. 14:30–16:00 Choose one for 15:00 · MSG arena tour or Encounters in the Milky Way at Hayden Planetarium (24 min). Check February times and reserve ahead. Return to Midtown for Broadway. 16:00–19:00 Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
      "rest": "22:30–08:30",
      "links": [
       {
@@ -582,6 +570,10 @@
       {
        "label": "MSG official tour bookings",
        "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
+      },
+      {
+       "label": "Hayden Planetarium · space show",
+       "url": "https://www.amnh.org/exhibitions/space-show"
       },
       {
        "label": "Wicked official calendar / tickets",
@@ -603,11 +595,11 @@
       },
       {
        "time": "13:00–14:30",
-       "text": "Dim sum in Chinatown. Taxi to Madison Square Garden for check-in."
+       "text": "Dim sum in Chinatown. Leave by 13:45 for a taxi to MSG or the American Museum of Natural History."
       },
       {
        "time": "14:30–16:00",
-       "text": "Target 15:00 MSG arena tour, subject to events. If unavailable, explore Herald Square."
+       "text": "Choose one for 15:00 · MSG arena tour or Encounters in the Milky Way at Hayden Planetarium (24 min). Check February times and reserve ahead. Return to Midtown for Broadway."
       },
       {
        "time": "16:00–19:00",
@@ -723,16 +715,16 @@
      "date": "2027-02-08",
      "dateLabel": "Mon 08 Feb",
      "title": "Statue of Liberty · UN booked · Washington, DC",
-     "schedule": "07:15–08:30 Check out. Leave bags with the hotel and keep parking until 16:45, both to confirm. Taxi to The Battery. 08:30–12:00 Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view. 12:00–13:30 Taxi directly to 801 First Avenue at East 45th Street. Quick lunch nearby if on time. 13:30–14:45 UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour. 15:45–16:45 Taxi back to the hotel for luggage and car pickup. 16:45–19:30 Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner. 19:30–20:00 Dinner and fuel near Newark, Delaware. 20:00–22:30 Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest.",
-     "rest": "22:30–08:30",
+     "schedule": "07:15–08:30 Check out with bags secured out of sight in the trunk. Keep passports with you. Drive to a public garage near The Battery. 08:30–12:00 Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view. 12:00–13:30 Drive to a public garage near 801 First Avenue. Walk to UN check-in. Grab lunch if time allows. 13:30–14:45 UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour. 15:45–16:00 Walk directly back to the garage near the UN. Luggage is already in the car. 16:00–18:45 Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner. 18:45–19:15 Dinner and fuel near Newark, Delaware. 19:15–21:45 Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest.",
+     "rest": "21:45–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Castle Clinton National Monument New York → 801 First Avenue New York NY → Fairfield Inn and Suites Manhattan Times Square South New York",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Castle+Clinton+National+Monument+New+York%7C801+First+Avenue+New+York+NY"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Castle Clinton National Monument New York → 801 First Avenue New York NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=801+First+Avenue+New+York+NY&waypoints=Castle+Clinton+National+Monument+New+York&travelmode=driving"
       },
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Newark Delaware → L Enfant Plaza Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
+       "label": "801 First Avenue New York NY → Newark Delaware → L Enfant Plaza Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York+NY&destination=L+Enfant+Plaza+Washington+DC&waypoints=Newark+Delaware&travelmode=driving"
       },
       {
        "label": "Statue City Cruises official tickets",
@@ -746,11 +738,11 @@
      "tags": [
       "travel"
      ],
-     "transport": "Taxi in New York. Allow up to 5h45 including dinner and DC check-in. Winter delays possible.",
+     "transport": "Drive from the UN straight toward Washington. Allow 5h45 with a dinner stop in Newark, Delaware. Traffic and winter weather may add time.",
      "activities": [
       {
        "time": "07:15–08:30",
-       "text": "Check out. Leave bags with the hotel and keep parking until 16:45, both to confirm. Taxi to The Battery."
+       "text": "Check out with bags secured out of sight in the trunk. Keep passports with you. Drive to a public garage near The Battery."
       },
       {
        "time": "08:30–12:00",
@@ -758,7 +750,7 @@
       },
       {
        "time": "12:00–13:30",
-       "text": "Taxi directly to 801 First Avenue at East 45th Street. Quick lunch nearby if on time."
+       "text": "Drive to a public garage near 801 First Avenue. Walk to UN check-in. Grab lunch if time allows."
       },
       {
        "time": "13:30–14:45",
@@ -769,23 +761,23 @@
        "text": "CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour."
       },
       {
-       "time": "15:45–16:45",
-       "text": "Taxi back to the hotel for luggage and car pickup."
+       "time": "15:45–16:00",
+       "text": "Walk directly back to the garage near the UN. Luggage is already in the car."
       },
       {
-       "time": "16:45–19:30",
+       "time": "16:00–18:45",
        "text": "Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner."
       },
       {
-       "time": "19:30–20:00",
+       "time": "18:45–19:15",
        "text": "Dinner and fuel near Newark, Delaware."
       },
       {
-       "time": "20:00–22:30",
+       "time": "19:15–21:45",
        "text": "Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest."
       }
      ],
-     "restWindow": "22:30–08:30",
+     "restWindow": "21:45–08:30",
      "hotel": {
       "city": "Washington, DC",
       "name": "National Mall / L’Enfant Plaza · family room with parking",
@@ -795,7 +787,7 @@
      "pits": [
       {
        "area": "Newark Delaware",
-       "time": "19:30–20:00"
+       "time": "18:45–19:15"
       }
      ],
      "practical": []
@@ -805,7 +797,7 @@
      "date": "2027-02-09",
      "dateLabel": "Tue 09 Feb",
      "title": "Washington · National Geographic if available · Lincoln Memorial at night",
-     "schedule": "08:30–09:00 Taxi from the hotel to 1600 M Street NW only if tickets are available. Otherwise go straight to the White House. 09:00–10:45 National Geographic Museum of Exploration · conditional. Feb 9 currently unavailable. If tickets open, focus on exploration and photography. Otherwise spend the morning at the White House, National Mall and Capitol with an early lunch. 10:45–12:00 After National Geographic, taxi to the White House and Capitol for exterior photos. Continue to the National Mall. If already here, head to Air and Space. 12:00–13:15 Smithsonian National Air and Space Museum. Reserve free noon entry, check planetarium tickets immediately and have a quick lunch if needed. 13:15–14:00 Target 13:30 Faster Than Light at the planetarium. February screening unconfirmed. If unavailable, continue exploring the space galleries. 14:00–14:45 Space exploration highlights, then walk or taxi to L’Enfant Plaza. 14:45–17:15 International Spy Museum · reserve timed entry. Try the undercover mission. 17:15–18:30 Walk to The Wharf for an early waterfront dinner. 18:30–19:00 Taxi to the Lincoln Memorial. 19:00–19:45 Lincoln Memorial after dark. See the illuminated statue and the Washington Monument across the Reflecting Pool. Stay on clear paths. 19:45–20:45 Taxi back to the hotel and pack for Cornell. Rest until 06:45.",
+     "schedule": "08:30–09:00 Taxi from the hotel to 1600 M Street NW only if tickets are available. Otherwise go straight to the White House. 09:00–10:45 National Geographic Museum of Exploration · conditional. Feb 9 currently unavailable. If tickets open, focus on exploration and photography. Otherwise spend the morning at the White House, National Mall and Capitol with an early lunch. 10:45–12:00 After National Geographic, taxi to the White House and Capitol for exterior photos. Continue to the National Mall. If already here, head to Air and Space. 12:00–13:15 Smithsonian National Air and Space Museum. Reserve free noon entry, check planetarium tickets immediately and have a quick lunch if needed. 13:15–14:00 Aim for Faster Than Light at 13:30 (25 min). Check the schedule and buy tickets on site at noon. If unavailable, stay in the space galleries. 14:00–14:45 Space exploration highlights, then walk or taxi to L’Enfant Plaza. 14:45–17:15 International Spy Museum · reserve timed entry. Try the undercover mission. 17:15–18:30 Walk to The Wharf for an early waterfront dinner. 18:30–19:00 Taxi to the Lincoln Memorial. 19:00–19:45 Lincoln Memorial after dark. See the illuminated statue and the Washington Monument across the Reflecting Pool. Stay on clear paths. 19:45–20:45 Taxi back to the hotel and pack for Cornell. Rest until 06:45.",
      "rest": "20:45–06:45",
      "links": [
       {
@@ -864,7 +856,7 @@
       },
       {
        "time": "13:15–14:00",
-       "text": "Target 13:30 Faster Than Light at the planetarium. February screening unconfirmed. If unavailable, continue exploring the space galleries."
+       "text": "Aim for Faster Than Light at 13:30 (25 min). Check the schedule and buy tickets on site at noon. If unavailable, stay in the space galleries."
       },
       {
        "time": "14:00–14:45",

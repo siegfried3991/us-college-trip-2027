@@ -30,7 +30,7 @@ function dayWithChoices(d){const n=d.day;if(d._optionApplied)return d;let x={...
  const ev=(time,en,cn)=>({time,text:lang==='zh'?cn:en});
  if(n===10&&h!=='island'){
   const selected=tripPlanning.harbor.find(a=>a.id===h);
-  const head=ev('07:15–08:30','Check out and leave bags and car at hotel until 16:45, subject to confirmation. Taxi to '+selected.stops[1]+'.','退房，确认行李及车可留至 16:45。乘出租车往 '+selected.stops[1]+'。');
+  const head=ev('07:15–08:30','Check out with bags locked in the trunk and passports with you. Drive to a public garage near '+selected.stops[1]+'.','退房，行李锁在后备箱内，护照随身携带。开车到以下地点附近的公共停车场：'+selected.stops[1]+'。');
   x.activities=[head,ev('08:30–12:00',selected.time[0]+' · '+selected.text[0]+' Leave by noon.',selected.time[1]+' · '+selected.text[1]+' 最迟中午离开。'),...x.activities.slice(2)];
   x.links=[{label:pair(selected.name),url:directions(selected.stops,'driving')},x.links[1],{label:pair(selected.name),url:selected.source},x.links[3]];
  }

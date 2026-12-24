@@ -220,8 +220,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Castle Clinton National Monument New York",
-    "801 First Avenue New York NY",
-    "Fairfield Inn and Suites Manhattan Times Square South New York"
+    "801 First Avenue New York NY"
    ]
   },
   {
@@ -247,8 +246,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Staten Island Ferry Whitehall Terminal",
-    "801 First Avenue New York NY",
-    "Fairfield Inn and Suites Manhattan Times Square South New York"
+    "801 First Avenue New York NY"
    ]
   },
   {
@@ -274,8 +272,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Circle Line Sightseeing Cruises Pier 83",
-    "801 First Avenue New York NY",
-    "Fairfield Inn and Suites Manhattan Times Square South New York"
+    "801 First Avenue New York NY"
    ]
   },
   {
@@ -301,8 +298,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Downtown Manhattan Heliport",
-    "801 First Avenue New York NY",
-    "Fairfield Inn and Suites Manhattan Times Square South New York"
+    "801 First Avenue New York NY"
    ]
   }
  ],
@@ -350,10 +346,6 @@
   [
    "International Spy Museum official visit / hours",
    "https://www.spymuseum.org/visit/"
-  ],
-  [
-   "Smithsonian Starstruck Chicago official details",
-   "https://smithsonianstarstruck.com/chicago/"
   ]
  ],
  "confirmedHotels": [
