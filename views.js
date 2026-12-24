@@ -12,7 +12,7 @@ const highlights=[
 ["10:30 Chinatown festival|唐人街贺岁", "13:00 Dim sum|饮茶", "15:00 Madison Square Garden tour · pending|麦迪逊广场花园导览 · 待订", "19:00 Broadway · SHOW, tickets pending|百老汇 SHOW，门票待订"],
 ["09:15 Columbia University · exterior unless cleared|哥伦比亚大学 · 未获准入校则看外观", "11:00 The Met Fifth Avenue|大都会艺术博物馆", "15:15 NBC check-in · 15:30 tour pending|NBC 报到 · 15:30 导览待订", "17:00 Rockefeller Center and Fifth Avenue|洛克菲勒中心及第五大道"],
 ["08:30 Liberty Island · first slot pending|自由岛 · 首班待订", "12:00 Taxi to 801 First Avenue|乘出租车到第一大道 801 号", "13:45 UN check-in deadline · register online first|联合国报到截止 · 须提前网上登记", "14:45 Chinese UN tour · confirmed|联合国中文导览 · 已订", "16:45 Drive to DC · Newark dinner stop|开车去华盛顿 · Newark 晚餐", "22:30 DC hotel|华盛顿酒店"],
-["08:30 White House and Capitol|白宫和国会大厦", "10:00 Smithsonian Air and Space|史密森航空航天博物馆", "13:15 International Spy Museum|国际间谍博物馆", "15:45 Lincoln Memorial or Alexandria|林肯纪念堂或 Alexandria"],
+["09:00 National Geographic · currently unavailable|国家地理探索博物馆 · 目前无法预约", "10:45 White House and Capitol · start earlier without tickets|白宫及国会大厦 · 无票则提前", "12:00 Smithsonian Air and Space|史密森航空航天博物馆", "13:30 Planetarium · tentative|天文馆 · 待确认", "14:45 International Spy Museum|国际间谍博物馆", "17:15 The Wharf dinner|The Wharf 晚餐", "19:00 Lincoln Memorial at night|夜游林肯纪念堂"],
 ["09:30 Harrisburg coffee stop|Harrisburg 途中休息", "11:45 Williamsport lunch|Williamsport 午餐", "15:00 Cornell visit · guided slot pending|康奈尔大学，导览待确认", "17:00 Ithaca Commons dinner|Ithaca Commons 晚餐"],
 ["08:15 Oneonta breakfast|Oneonta 早餐", "11:00 Bennington lunch and fuel|Bennington 午餐及加油", "14:00 Dartmouth tour if available|达特茅斯学院导览待订", "20:00 Target arrival at Hilton Logan|预计抵达机场希尔顿酒店"],
 ['09:30 Wellesley campus visit if available|Wellesley 校园参观，待确认','13:00 Boston University check-in · 13:30 tour confirmed|波士顿大学报到，13:30 导览已登记','18:30 Hertz return deadline at Logan|最迟在 Logan 机场 Hertz 还车'],
@@ -310,6 +310,9 @@ function layoutTrip(){
  if(n===10){
   const security=document.createElement('a');security.className='venueProfile';security.target='_blank';security.rel='noopener';security.href='https://www.un.org/en/visitor-centre-new-york/page/arrival';
   security.textContent=L('UN · Register all visitors before arrival ↗','联合国 · 全员提前安全登记 ↗');post.append(security);
+ }
+ if(n===11){
+ const ticket=document.createElement('a');ticket.className='venueProfile';ticket.target='_blank';ticket.rel='noopener';ticket.href='https://moe.nationalgeographic.org/en/tickets';ticket.textContent=L('National Geographic · check Feb 9 ↗','国家地理探索博物馆 · 查询 2 月 9 日门票 ↗');post.append(ticket);
  }
  if(n===3||n===4){
   const dining=document.createElement('a');dining.className='venueProfile';dining.target='_blank';dining.rel='noopener';

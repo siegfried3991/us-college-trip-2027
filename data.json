@@ -804,21 +804,25 @@
      "day": 11,
      "date": "2027-02-09",
      "dateLabel": "Tue 09 Feb",
-     "title": "Washington landmarks & museums · optional Virginia",
-     "schedule": "08:30–10:00 White House and Capitol exterior photos by car or taxi. Skip a stop if traffic delays Smithsonian entry. 10:00–12:00 Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration. 12:00–13:15 Lunch and transfer to L’Enfant Plaza. 13:15–15:45 International Spy Museum interactive mission. Timed tickets needed. 15:45–17:30 Taxi to Lincoln Memorial. Walk by the Reflecting Pool toward the WWII Memorial if paths are clear. Alexandria is an alternative only. 17:30–19:45 Early dinner, then return to the same DC hotel. Pack for Cornell.",
+     "title": "Washington · National Geographic if available · Lincoln Memorial at night",
+     "schedule": "08:30–09:00 Taxi from the hotel to 1600 M Street NW only if tickets are available. Otherwise go straight to the White House. 09:00–10:45 National Geographic Museum of Exploration · conditional. Feb 9 currently unavailable. If tickets open, focus on exploration and photography. Otherwise spend the morning at the White House, National Mall and Capitol with an early lunch. 10:45–12:00 After National Geographic, taxi to the White House and Capitol for exterior photos. Continue to the National Mall. If already here, head to Air and Space. 12:00–13:15 Smithsonian National Air and Space Museum. Reserve free noon entry, check planetarium tickets immediately and have a quick lunch if needed. 13:15–14:00 Target 13:30 Faster Than Light at the planetarium. February screening unconfirmed. If unavailable, continue exploring the space galleries. 14:00–14:45 Space exploration highlights, then walk or taxi to L’Enfant Plaza. 14:45–17:15 International Spy Museum · reserve timed entry. Try the undercover mission. 17:15–18:30 Walk to The Wharf for an early waterfront dinner. 18:30–19:00 Taxi to the Lincoln Memorial. 19:00–19:45 Lincoln Memorial after dark. See the illuminated statue and the Washington Monument across the Reflecting Pool. Stay on clear paths. 19:45–20:45 Taxi back to the hotel and pack for Cornell. Rest until 06:45.",
      "rest": "20:45–06:45",
      "links": [
       {
-       "label": "White House Washington DC → US Capitol Washington DC → National Mall Washington DC → National Air and Space Museum Washington DC → International Spy Museum Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=White+House+Washington+DC&destination=International+Spy+Museum+Washington+DC&travelmode=driving&waypoints=US+Capitol+Washington+DC%7CNational+Mall+Washington+DC%7CNational+Air+and+Space+Museum+Washington+DC"
+       "label": "L Enfant Plaza Washington DC → National Geographic Museum of Exploration 1600 M St NW Washington DC → White House Washington DC → US Capitol Washington DC → National Air and Space Museum Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=L+Enfant+Plaza+Washington+DC&destination=National+Air+and+Space+Museum+Washington+DC&waypoints=National+Geographic+Museum+of+Exploration+1600+M+St+NW+Washington+DC%7CWhite+House+Washington+DC%7CUS+Capitol+Washington+DC&travelmode=driving"
       },
       {
-       "label": "International Spy Museum → Lincoln Memorial Washington DC → World War II Memorial Washington DC → L Enfant Plaza Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=International+Spy+Museum&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Lincoln+Memorial+Washington+DC%7CWorld+War+II+Memorial+Washington+DC"
+       "label": "L Enfant Plaza Washington DC → White House Washington DC → US Capitol Washington DC → National Air and Space Museum Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=L+Enfant+Plaza+Washington+DC&destination=National+Air+and+Space+Museum+Washington+DC&waypoints=White+House+Washington+DC%7CUS+Capitol+Washington+DC&travelmode=driving"
       },
       {
-       "label": "International Spy Museum Washington DC → Waterfront Park Old Town Alexandria VA → National Mall Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=International+Spy+Museum+Washington+DC&destination=National+Mall+Washington+DC&travelmode=driving&waypoints=Waterfront+Park+Old+Town+Alexandria+VA"
+       "label": "National Air and Space Museum Washington DC → International Spy Museum Washington DC → The Wharf Washington DC → Lincoln Memorial Washington DC → L Enfant Plaza Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=National+Air+and+Space+Museum+Washington+DC&destination=L+Enfant+Plaza+Washington+DC&waypoints=International+Spy+Museum+Washington+DC%7CThe+Wharf+Washington+DC%7CLincoln+Memorial+Washington+DC&travelmode=driving"
+      },
+      {
+       "label": "National Geographic · tickets",
+       "url": "https://moe.nationalgeographic.org/en/tickets"
       },
       {
        "label": "Spy Museum tickets",
@@ -829,38 +833,62 @@
        "url": "https://airandspace.si.edu/visit/museum-dc"
       },
       {
-       "label": "Old Town Alexandria",
-       "url": "https://visitalexandria.com/old-town/"
+       "label": "Faster Than Light",
+       "url": "https://www.si.edu/theaters/movie/faster-light"
+      },
+      {
+       "label": "Lincoln Memorial",
+       "url": "https://www.nps.gov/linc/planyourvisit/basicinfo.htm"
       }
      ],
      "tags": [
       "travel"
      ],
-     "transport": "Park once near the Mall. Walk or take short taxis. Optional Alexandria loop adds about 32 min of driving before traffic and parking.",
+     "transport": "Leave the car parked. The first map includes National Geographic. Without tickets, use the second morning map. Both continue from Air and Space on the last map.",
      "activities": [
       {
-       "time": "08:30–10:00",
-       "text": "White House and Capitol exterior photos by car or taxi. Skip a stop if traffic delays Smithsonian entry."
+       "time": "08:30–09:00",
+       "text": "Taxi from the hotel to 1600 M Street NW only if tickets are available. Otherwise go straight to the White House."
       },
       {
-       "time": "10:00–12:00",
-       "text": "Smithsonian National Air and Space Museum. Reserve free timed passes. Focus on early flight and space exploration."
+       "time": "09:00–10:45",
+       "text": "National Geographic Museum of Exploration · conditional. Feb 9 currently unavailable. If tickets open, focus on exploration and photography. Otherwise spend the morning at the White House, National Mall and Capitol with an early lunch."
+      },
+      {
+       "time": "10:45–12:00",
+       "text": "After National Geographic, taxi to the White House and Capitol for exterior photos. Continue to the National Mall. If already here, head to Air and Space."
       },
       {
        "time": "12:00–13:15",
-       "text": "Lunch and transfer to L’Enfant Plaza."
+       "text": "Smithsonian National Air and Space Museum. Reserve free noon entry, check planetarium tickets immediately and have a quick lunch if needed."
       },
       {
-       "time": "13:15–15:45",
-       "text": "International Spy Museum interactive mission. Timed tickets needed."
+       "time": "13:15–14:00",
+       "text": "Target 13:30 Faster Than Light at the planetarium. February screening unconfirmed. If unavailable, continue exploring the space galleries."
       },
       {
-       "time": "15:45–17:30",
-       "text": "Taxi to Lincoln Memorial. Walk by the Reflecting Pool toward the WWII Memorial if paths are clear. Alexandria is an alternative only."
+       "time": "14:00–14:45",
+       "text": "Space exploration highlights, then walk or taxi to L’Enfant Plaza."
       },
       {
-       "time": "17:30–19:45",
-       "text": "Early dinner, then return to the same DC hotel. Pack for Cornell."
+       "time": "14:45–17:15",
+       "text": "International Spy Museum · reserve timed entry. Try the undercover mission."
+      },
+      {
+       "time": "17:15–18:30",
+       "text": "Walk to The Wharf for an early waterfront dinner."
+      },
+      {
+       "time": "18:30–19:00",
+       "text": "Taxi to the Lincoln Memorial."
+      },
+      {
+       "time": "19:00–19:45",
+       "text": "Lincoln Memorial after dark. See the illuminated statue and the Washington Monument across the Reflecting Pool. Stay on clear paths."
+      },
+      {
+       "time": "19:45–20:45",
+       "text": "Taxi back to the hotel and pack for Cornell. Rest until 06:45."
       }
      ],
      "restWindow": "20:45–06:45",

@@ -10,7 +10,7 @@ const journey=[
 ["New York City|纽约", "Chinatown · MSG · Broadway|唐人街、MSG、百老汇", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
 ["New York City|纽约", "Columbia · The Met · NBC Studios|哥伦比亚大学、大都会艺术博物馆、NBC 影城", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
 ["New York → Washington, DC|纽约 → 华盛顿", "Statue of Liberty · UN booked 14:45|自由女神像、联合国 14:45 已订", "16:45 · ~5h45 incl. break|16:45 · 含休息约5小时45分", "Washington, DC|华盛顿"],
-["Washington, DC|华盛顿", "National Mall · Smithsonian · Spy Museum · Lincoln Memorial|国家广场、史密森、间谍博物馆、林肯纪念堂", "Walk & car|步行及开车", "Washington, DC|华盛顿"],
+["Washington, DC|华盛顿", "Nat Geo if available · Smithsonian · Spy Museum · Lincoln at night|国家地理待确认、史密森、间谍博物馆、夜游林肯纪念堂", "Walk & car|步行及开车", "Washington, DC|华盛顿"],
 ["Washington → Ithaca|华盛顿 → Ithaca", "Cornell afternoon visit|下午参观康奈尔大学", "07:00 · ~5h 50m|07:00 · 约5小时50分", "Ithaca"],
 ["Ithaca → Boston|Ithaca → 波士顿", "Dartmouth · Hilton booked|达特茅斯学院、希尔顿已订", "06:15 · ~7h 45m|06:15 · 约7小时45分", "Hilton Logan"],
 ['Boston & Wellesley|波士顿及 Wellesley','BU 13:30 confirmed · Hertz return 18:30|波士顿大学13:30 已登记，18:30 还车','08:00 · Local drives|08:00 · 市内自驾','Hilton Logan'],

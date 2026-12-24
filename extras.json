@@ -469,14 +469,14 @@
      "name": "Lincoln Memorial",
      "city": "Washington DC",
      "day": 11,
-     "nature": "Afternoon walk by the Reflecting Pool"
+     "nature": "Night visit · 19:00"
     },
     {
-     "id": "alexandria",
-     "name": "Old Town Alexandria",
-     "city": "Alexandria, VA",
+     "id": "natgeo",
+     "name": "National Geographic Museum of Exploration",
+     "city": "Washington DC",
      "day": 11,
-     "nature": "Optional King Street walk and waterfront dinner"
+     "nature": "Conditional · tickets unavailable for Feb 9"
     }
    ],
    "patches": {},
