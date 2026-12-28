@@ -307,6 +307,18 @@ function layoutTrip(){
  sub.append(s.querySelector('.journey'));
  if(m)sub.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
  post.append(sub);
+ if([3,8,10].includes(n)){
+  const wx=document.createElement('aside');
+  wx.className='liberty-weather';
+  const heading=n===3?L('Feb 1 · First forecast','2 月 1 日 · 初看预报'):n===8?L('Feb 6 · Choose your ferry plan','2 月 6 日 · 确定渡轮方案'):L('Feb 8 · Before leaving the hotel','2 月 8 日 · 离开酒店前');
+  const note=n===3?L('Check the Feb 8 morning outlook for New York Harbor. Look for fog, snow and high winds. Recheck Feb 6.','查看 2 月 8 日上午纽约港的能见度、降雪和风力预报。2 月 6 日再确认。'):n===8?L('Check visibility, wind and ferry alerts for Feb 8. If views look poor, plan an indoor morning instead.','查看 2 月 8 日的能见度、风力和渡轮公告。若视野不佳，上午改为室内活动。'):L('Check service and visibility. Only board if you can return to Manhattan by noon. UN check-in by 13:45.','确认渡轮运行和能见度。确保中午前能返回曼哈顿再登船。最迟 13:45 到联合国报到。');
+  wx.innerHTML='<strong>'+heading+'</strong><p>'+note+'</p><div></div>';
+  for(const [title,url] of [['AccuWeather','https://www.accuweather.com/en/us/statue-of-liberty-national-monument/10004/weather-forecast/21695_poi'],[L('Park & ferry alerts','公园及渡轮公告'),'https://www.nps.gov/stli/planyourvisit/conditions.htm']]){
+   const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent=title+' ↗';wx.lastElementChild.append(link);
+  }
+  wx.firstElementChild.prepend(L('Statue of Liberty · ','自由女神像 · '));
+  post.append(wx);
+ }
  if(n===10){
   const security=document.createElement('a');security.className='venueProfile';security.target='_blank';security.rel='noopener';security.href='https://www.un.org/en/visitor-centre-new-york/page/arrival';
   security.textContent=L('UN · Register all visitors before arrival ↗','联合国 · 全员提前安全登记 ↗');post.append(security);
