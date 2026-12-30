@@ -10,8 +10,8 @@ const highlights=[
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
 ["09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
 ["09:40 9/11 Memorial & Oculus|9/11 纪念广场和 Oculus", "10:45 Chinatown festival · timing pending|唐人街贺岁 · 时间待定", "12:30 Dim sum · Little Italy|饮茶及小意大利", "15:00 DUMBO · Brooklyn Bridge Park|DUMBO 和布鲁克林大桥公园", "16:00 Early dinner|晚餐", "17:15 Barclays Center entry|进入 Barclays Center", "18:00 Nets vs Wizards · tickets pending|篮网对奇才 · 待购票"],
-["09:15 Columbia · campus access pending|哥伦比亚大学 · 入校待确认", "11:15 The Met Fifth Avenue|大都会艺术博物馆", "14:45 Rockefeller Center · FAO Schwarz|洛克菲勒中心及 FAO Schwarz", "15:30 NBC tour · pending|NBC 导览 · 待订", "17:30 Early dinner|晚餐", "19:00 SHOW · tickets pending|百老汇 SHOW · 待购票"],
-["08:30 Check out with luggage|退房带行李", "09:45 Staten Island Ferry · Statue views|免费渡轮远眺自由女神像", "11:30 Wall Street if on time|时间允许可逛华尔街", "13:15 Park by 13:15 · 333 E 45th St|最迟此时停好车 · 东 45 街 333 号", "13:45 UN check-in deadline · 801 First Ave|联合国报到截止 · 第一大道 801 号", "14:45 UN Chinese tour · confirmed|联合国中文导览 · 已订", "16:10 Drive to Washington · Newark dinner|开车去华盛顿 · Newark 晚餐", "21:55 DC hotel|华盛顿酒店"],
+["08:30 Taxi to Whitehall|打车去 Whitehall 码头", "09:15 Staten Island Ferry · Statue views|免费渡轮远眺自由女神像", "11:30 The Met Fifth Avenue|大都会艺术博物馆", "14:45 Rockefeller Center · FAO Schwarz|洛克菲勒中心及 FAO Schwarz", "15:30 NBC tour · pending|NBC 导览 · 待订", "17:30 Early dinner|晚餐", "19:00 SHOW · tickets pending|百老汇 SHOW · 待购票"],
+["08:30 Check out with luggage|退房带行李", "09:00 Park near UN · 333 E 45th St|联合国附近停车 · 东45街333号", "10:00 Taxi to Columbia · early lunch|打车去哥大，提前吃午餐", "11:40 Broadway north gate · Uris Hall, Hepburn Lounge|Broadway 校门北侧入口 · Uris Hall 报到", "12:00 Columbia campus tour · confirmed for 3|哥伦比亚大学校园导览 · 三人已确认", "12:35 Leave tour early for Broadway gates|提前离队，步行到 Broadway 校门", "12:45 Taxi to UN · pickup to arrange|打车直达联合国 · 待约车", "13:45 UN check-in deadline · 801 First Ave|联合国报到截止 · 第一大道 801 号", "14:45 UN Chinese tour · confirmed|联合国中文导览 · 已订", "16:10 Drive to Washington · Newark dinner|开车去华盛顿 · Newark 晚餐", "21:55 DC hotel|华盛顿酒店"],
 ["09:00 National Geographic · currently unavailable|国家地理探索博物馆 · 目前无法预约", "10:45 White House and Capitol · start earlier without tickets|白宫及国会大厦 · 无票则提前", "12:00 Smithsonian Air and Space|史密森航空航天博物馆", "13:30 Faster Than Light · tentative|天文馆 Faster Than Light · 待确认", "14:45 International Spy Museum|国际间谍博物馆", "17:15 The Wharf dinner|The Wharf 晚餐", "19:00 Lincoln Memorial at night|夜游林肯纪念堂"],
 ["09:30 Harrisburg coffee stop|Harrisburg 途中休息", "11:45 Williamsport lunch|Williamsport 午餐", "15:00 Cornell visit · guided slot pending|康奈尔大学，导览待确认", "17:00 Ithaca Commons dinner|Ithaca Commons 晚餐"],
 ["08:15 Oneonta breakfast|Oneonta 早餐", "11:00 Bennington lunch and fuel|Bennington 午餐及加油", "14:00 Dartmouth tour if available|达特茅斯学院导览待订", "20:00 Target arrival at Hilton Logan|预计抵达机场希尔顿酒店"],
@@ -43,7 +43,7 @@ function layoutTrip(){
   const note=el.querySelector('.hotel-status');
   if(note)note.closest('.detail').querySelector('.label').insertAdjacentHTML('afterend',badge);
  });
- const status=n=>[0,1,15,16].includes(n)?L('Ticketed','已出票'):n===3?L('Flight pending','机票待订'):n===4?L('UChicago confirmed','芝大已登记'):n===10?L('UN confirmed','联合国已订'):n===14?L('BU confirmed','波士顿大学已登记'):n===13?L('Hilton booked','酒店已订'):L('Planned','计划中');
+ const status=n=>[0,1,15,16].includes(n)?L('Ticketed','已出票'):n===3?L('Flight pending','机票待订'):n===4?L('UChicago confirmed','芝大已登记'):n===10?L('Columbia + UN confirmed','哥大及联合国已订'):n===14?L('BU confirmed','波士顿大学已登记'):n===13?L('Hilton booked','酒店已订'):L('Planned','计划中');
  {
   const stops=meta().overview.slice(1),target=[4,5,6,7,8,11,12,13,14];
   const labels=['Chicago','Notre Dame','Ann Arbor','Pittsburgh','New York','Washington, DC','Ithaca','Hanover','Boston'];
@@ -307,11 +307,11 @@ function layoutTrip(){
  sub.append(s.querySelector('.journey'));
  if(m)sub.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
  post.append(sub);
- if([3,8,10].includes(n)){
+ if([3,8,9].includes(n)){
   const wx=document.createElement('aside');
   wx.className='liberty-weather';
-  const heading=n===3?L('Feb 1 · First forecast','2 月 1 日 · 初看预报'):n===8?L('Feb 6 · Choose your ferry plan','2 月 6 日 · 确定渡轮方案'):L('Feb 8 · Before leaving the hotel','2 月 8 日 · 离开酒店前');
-  const note=n===3?L('Check the Feb 8 morning outlook for New York Harbor. Look for fog, snow and high winds. Recheck Feb 6.','查看 2 月 8 日上午纽约港的能见度、降雪和风力预报。2 月 6 日再确认。'):n===8?L('Check visibility, wind and ferry alerts for Feb 8. If views look poor, plan an indoor morning instead.','查看 2 月 8 日的能见度、风力和渡轮公告。若视野不佳，上午改为室内活动。'):L('Check service and visibility. Only board if you can return to Manhattan by noon. UN check-in by 13:45.','确认渡轮运行和能见度。确保中午前能返回曼哈顿再登船。最迟 13:45 到联合国报到。');
+  const heading=n===3?L('Feb 1 · First forecast','2 月 1 日 · 初看预报'):n===8?L('Feb 6 · Choose your ferry plan','2 月 6 日 · 确定渡轮方案'):L('Feb 7 · Before leaving the hotel','2 月 7 日 · 离开酒店前');
+  const note=n===3?L('Check the Feb 7 morning outlook for New York Harbor. Look for fog, snow and high winds. Recheck Feb 6.','查看 2 月 7 日上午纽约港的能见度、降雪和风力预报。2 月 6 日再确认。'):n===8?L('Check visibility, wind and ferry alerts for Feb 7. If views look poor, plan an indoor morning instead.','查看 2 月 7 日的能见度、风力和渡轮公告。若视野不佳，上午改为室内活动。'):L('Check ferry service and visibility. Return by 10:45 for The Met.','确认渡轮班次和能见度，10:45 前返回曼哈顿，随后去大都会艺术博物馆。');
   wx.innerHTML='<strong>'+heading+'</strong><p>'+note+'</p><div></div>';
   for(const [title,url] of [['AccuWeather','https://www.accuweather.com/en/us/statue-of-liberty-national-monument/10004/weather-forecast/21695_poi'],[L('Park & ferry alerts','公园及渡轮公告'),'https://www.nps.gov/stli/planyourvisit/conditions.htm']]){
    const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent=title+' ↗';wx.lastElementChild.append(link);
@@ -320,6 +320,7 @@ function layoutTrip(){
   post.append(wx);
  }
  if(n===10){
+  const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Columbia · Bring one registration email and photo IDs. Each visitor aged 15+ needs their own QR code sent on Feb 7. The tour runs until about 13:00. Tell the guide you need to leave at 12:35, earlier in heavy traffic.','哥大 · 带一份确认邮件和带照片的证件，年满15岁的访客各自出示2月7日收到的二维码。导览约13:00结束，请告知向导计划12:35提前离队，堵车时再提前。');post.append(note);
   const security=document.createElement('a');security.className='venueProfile';security.target='_blank';security.rel='noopener';security.href='https://www.un.org/en/visitor-centre-new-york/page/arrival';
   security.textContent=L('UN · Register all visitors before arrival ↗','联合国 · 全员提前安全登记 ↗');post.append(security);
  }
@@ -330,7 +331,7 @@ function layoutTrip(){
   const links=dayWithChoices(d).links;
   const offers=n===8?[[L('Nets · Ticketmaster','篮网 · 官方购票'),links.at(-2).url],[L('SeatGeek · 3 seats','SeatGeek · 三人票'),links.at(-1).url]]:
    n===9?(tripPrefs.show==='hamilton'?[['Hamilton · Broadway Direct',links.at(-2).url],['Broadway.com',links.at(-1).url]]:[[links.at(-1).label,links.at(-1).url]]):
-   n===10?[[L('Garage · unbooked · check vehicle size','停车场 · 待订 · 请核对车型'),links[5].url],[L('Walk to UN check-in','步行至联合国报到处'),links[4].url],[L('Backup garage','备用停车场'),links[6].url]]:
+   n===10?[[L('Taxi to Columbia','打车去哥大'),links[7].url],[L('Garage · unbooked · check vehicle size','停车场 · 待订 · 请核对车型'),links[5].url],[L('Columbia → UN by taxi','哥大打车去联合国'),links[4].url],[L('Backup garage','备用停车场'),links[6].url]]:
    [['Faster Than Light','https://www.si.edu/theaters/movie/faster-light']];
   for(const [text,url] of offers){const l=document.createElement('a');l.className='venueProfile';l.href=url;l.target='_blank';l.rel='noopener';l.textContent=text+' ↗';post.append(l);}
   if(n===8||n===9&&tripPrefs.show==='hamilton'){
@@ -345,7 +346,7 @@ function layoutTrip(){
  }
  const times=document.createElement('ol');times.className='mini-times';
  const lines=[...highlights[n]];
- if(n===10&&tripPrefs.harbor!=='free')lines.splice(1,2,'09:00 '+tripPlanning.harbor.find(h=>h.id===tripPrefs.harbor).name.join('|'));
+ if(n===9&&tripPrefs.harbor!=='free')lines.splice(0,2,'08:30 Taxi to Pier 83|打车去 Pier 83','09:15 '+tripPlanning.harbor.find(h=>h.id===tripPrefs.harbor).name.join('|'));
 
  for(const item of lines){
  const line=(item.slice(0,6)+dual(item.slice(6))).replace('SHOW',({wicked:'Wicked',hamilton:'Hamilton',potter:'Harry Potter'})[tripPrefs.show]);

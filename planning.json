@@ -209,8 +209,8 @@
     "US$26 × 3 = US$78・现行公布票价"
    ],
    "time": [
-    "Mon 8 Feb · 08:30–12:00",
-    "2月8日周一・08:30–12:00"
+    "Feb 7 · 09:15–10:45",
+    "2月7日 · 09:15–10:45"
    ],
    "text": [
     "Only if an earlier start still allows ten hours of rest and a return by noon.",
@@ -220,7 +220,8 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Castle Clinton National Monument New York",
-    "333 E 45th St New York NY"
+    "The Metropolitan Museum of Art New York",
+    "30 Rockefeller Plaza NYC"
    ]
   },
   {
@@ -235,70 +236,19 @@
     "免费・不登 Liberty Island"
    ],
    "time": [
-    "Feb 8 · 09:45–11:30",
-    "2 月 8 日 · 09:45–11:30"
+    "Sun 7 Feb · only if back by 10:45",
+    "2月7日周日 · 须于10:45前返回"
    ],
    "text": [
-    "Free round trip. No island landing. Allow time to disembark and reboard.",
-    "免费往返，不登自由岛。预留下船、重新排队上船的时间。"
+    "Pier 83 sightseeing cruise. Check winter sailings and allow 45 minutes for boarding. Otherwise use the free ferry.",
+    "Pier 83 观光船。核实冬季班次，预留45分钟登船，否则选免费渡轮。"
    ],
    "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Staten Island Ferry Whitehall Terminal",
-    "333 E 45th St New York NY"
-   ]
-  },
-  {
-   "id": "cruise",
-   "name": [
-    "Circle Line · Liberty Midtown Cruise",
-    "Circle Line・Liberty Midtown Cruise"
-   ],
-   "cost": 120,
-   "price": [
-    "Estimate US$35–45/person · US$105–135 family",
-    "估算每人 US$35–45・全家 US$105–135"
-   ],
-   "time": [
-    "Mon 8 Feb · target 10:00–11:00 sailing",
-    "2月8日周一・目标10:00–11:00航程"
-   ],
-   "text": [
-    "A narrated skyline / Statue photo cruise from Pier 83, with indoor seating. No island landing. Reserve only if a winter departure returns by 11:15; otherwise choose the island or free ferry. Allow 30–45min boarding buffer.",
-    "由 Pier 83 出发，沿途讲解城市天际线及拍摄 Statue，设室内座位，不登岛。只选择可在11:15前返回的冬季班次，另预留30–45分钟登船；否则选上岛或免费渡轮。"
-   ],
-   "source": "https://www.circleline.com/sightseeing-cruises/statue-of-liberty/liberty-cruise",
-   "stops": [
-    "Fairfield Inn and Suites Manhattan Times Square South New York",
-    "Circle Line Sightseeing Cruises Pier 83",
-    "333 E 45th St New York NY"
-   ]
-  },
-  {
-   "id": "heli",
-   "name": [
-    "HeliNY · New Yorker helicopter",
-    "HeliNY・New Yorker 直升机"
-   ],
-   "cost": 912,
-   "price": [
-    "US$304/person · US$912 family before any further tax / extras",
-    "每人 US$304・全家 US$912，其他适用税项及附加消费另计"
-   ],
-   "time": [
-    "Monday 8 Feb only · conditional 10:00 flight",
-    "只安排2月8日周一・暂定10:00起飞"
-   ],
-   "text": [
-    "Morning only. Confirm a finish by noon to protect UN check-in.",
-    "仅限上午，须确认中午前结束，确保联合国准时报到。"
-   ],
-   "source": "https://heliny.com/helicopter-tours/the-new-yorker-tour/",
-   "stops": [
-    "Fairfield Inn and Suites Manhattan Times Square South New York",
-    "Downtown Manhattan Heliport",
-    "333 E 45th St New York NY"
+    "The Metropolitan Museum of Art New York",
+    "30 Rockefeller Plaza NYC"
    ]
   }
  ],

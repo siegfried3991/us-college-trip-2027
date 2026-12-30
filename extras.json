@@ -187,8 +187,8 @@
     },
     {
      "id": "columbia",
-     "day": 9,
-     "kind": "conditional"
+     "day": 10,
+     "kind": "registered"
     },
     {
      "id": "cornell",
@@ -434,7 +434,7 @@
      "name": "Statue of Liberty / Liberty Island",
      "city": "New York City",
      "nature": "Island ferry / monument / museum",
-     "day": 10
+     "day": 9
     },
     {
      "id": "un",
@@ -659,11 +659,11 @@
   "updated": "2026-10-25"
  },
  "campusRegistrations": {
-  "reportedOn": "2026-12-05",
-  "source": "Confirmation emails verified in Gmail and school Outlook on 5 December 2026",
+  "source": "Campus registration emails",
   "registered": [
    "uchicago",
-   "bu"
+   "bu",
+   "columbia"
   ]
  },
  "campusConfirmations": [
@@ -681,6 +681,20 @@
    ],
    "directions": "https://collegeadmissions.uchicago.edu/visit/directions-accommodations/location-and-directions",
    "pdfUrl": "resources/uchicago-confirmation-public.pdf"
+  },
+  {
+   "school": "Columbia University",
+   "day": 10,
+   "when": [
+    "Mon 8 Feb · 12:00–13:00",
+    "2月8日周一 · 12:00–13:00"
+   ],
+   "place": "Hepburn Lounge · Uris Hall",
+   "arrival": [
+    "11:40 · Broadway gates, north entrance. Bring IDs, registration email and individual QR codes for ages 15+. Plan to leave at 12:35.",
+    "11:40 到 Broadway 校门北侧入口，带证件、确认邮件及每位年满15岁访客的二维码。计划12:35提前离队。"
+   ],
+   "directions": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=Broadway+and+West+116th+St+Manhattan&travelmode=driving"
   },
   {
    "school": "Boston University",

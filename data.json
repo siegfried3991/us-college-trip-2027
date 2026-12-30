@@ -672,25 +672,21 @@
      "day": 9,
      "date": "2027-02-07",
      "dateLabel": "Sun 07 Feb",
-     "title": "Columbia · The Met · NBC · Broadway",
-     "schedule": "08:30–09:15 Taxi to Broadway at West 116th Street. 09:15–10:15 Columbia and Barnard. Visit College Walk only if campus access is approved. No admissions appointment. 10:15–10:50 Taxi across Central Park. 10:50–11:15 Short walk along Central Park and Fifth Avenue. 11:15–13:15 The Met Fifth Avenue · Temple of Dendur, arms and armor, European paintings and American Wing. 13:15–14:00 Lunch near The Met. 14:00–14:45 Taxi to Rockefeller Center. 14:45–15:15 Rockefeller Plaza and FAO Schwarz. Check in at The Shop at NBC Studios by 15:15. 15:30–17:00 The Tour at NBC Studios · pending. If unavailable, explore Rockefeller Center. 17:00–17:30 Fifth Avenue and St. Patrick’s Cathedral exterior. 17:30–18:15 Early dinner near the theatre. 18:15–19:00 Walk to the theatre and enter by 18:30. 19:00–21:45 Hamilton · Richard Rodgers Theatre, 226 W 46th St. Three adjacent seats pending. Rear Mezzanine reference US$152.32 each including fees. 21:45–22:15 Return to hotel. Allow ten hours of rest before checkout.",
+     "title": "Statue of Liberty · The Met · NBC · Broadway",
+     "schedule": "08:30–09:15 Taxi to Whitehall Terminal. Check visibility and ferry alerts before leaving. 09:15–10:45 Aim for the 09:30 free Staten Island Ferry. View the Statue of Liberty from the boat. Disembark at St. George and reboard for Manhattan. No island landing. Skip in fog or delays. 10:45–11:30 Taxi to The Met. If the ferry is cancelled, see the Charging Bull and Wall Street first. 11:30–13:15 The Met Fifth Avenue · Temple of Dendur, arms and armor, American Wing. 13:15–14:00 Lunch near The Met. 14:00–14:45 Taxi to Rockefeller Center. 14:45–15:15 Rockefeller Plaza and FAO Schwarz. Check in at The Shop at NBC Studios by 15:15. 15:30–17:00 The Tour at NBC Studios · pending. If unavailable, explore Rockefeller Center. 17:00–17:30 Fifth Avenue and St. Patrick’s Cathedral exterior. 17:30–18:15 Early dinner near the theatre. 18:15–19:00 Walk to the theatre and enter by 18:30. 19:00–21:45 Hamilton · Richard Rodgers Theatre, 226 W 46th St. Three adjacent seats pending. Rear Mezzanine reference US$152.32 each including fees. 21:45–22:15 Return to hotel. Allow ten hours of rest before checkout.",
      "rest": "22:15–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Broadway and West 116th St Manhattan → The Met Fifth Avenue NYC → 30 Rockefeller Plaza NYC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=30+Rockefeller+Plaza+NYC&travelmode=driving&waypoints=Broadway+and+West+116th+St+Manhattan%7CThe+Met+Fifth+Avenue+NYC"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Castle Clinton National Monument New York → The Metropolitan Museum of Art New York → 30 Rockefeller Plaza NYC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=30+Rockefeller+Plaza+NYC&travelmode=driving&waypoints=Castle+Clinton+National+Monument+New+York%7CThe+Metropolitan+Museum+of+Art+New+York"
       },
       {
        "label": "30 Rockefeller Plaza NYC → FAO Schwarz NYC → St Patricks Cathedral NYC → Richard Rodgers Theatre New York → Fairfield Inn and Suites Manhattan Times Square South New York",
        "url": "https://www.google.com/maps/dir/?api=1&origin=30+Rockefeller+Plaza+NYC&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=walking&waypoints=FAO+Schwarz+NYC%7CSt+Patricks+Cathedral+NYC%7CRichard+Rodgers+Theatre+New+York"
       },
       {
-       "label": "Columbia · access",
-       "url": "https://visit.columbia.edu/content/tours"
-      },
-      {
-       "label": "Columbia official campus tour registration",
-       "url": "https://apply.college.columbia.edu/portal/campus_visit"
+       "label": "Staten Island Ferry",
+       "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
       },
       {
        "label": "The Met admission / hours",
@@ -714,30 +710,25 @@
       }
      ],
      "tags": [
-      "schools",
       "travel"
      ],
-     "transport": "Taxi to Columbia, The Met and Rockefeller Center. Walk to Broadway.",
+     "transport": "Taxi to Whitehall, free ferry round trip, taxi to The Met and Rockefeller Center. Walk to Broadway.",
      "activities": [
       {
        "time": "08:30–09:15",
-       "text": "Taxi to Broadway at West 116th Street."
+       "text": "Taxi to Whitehall Terminal. Check visibility and ferry alerts before leaving."
       },
       {
-       "time": "09:15–10:15",
-       "text": "Columbia and Barnard. Visit College Walk only if campus access is approved. No admissions appointment."
+       "time": "09:15–10:45",
+       "text": "Aim for the 09:30 free Staten Island Ferry. View the Statue of Liberty from the boat. Disembark at St. George and reboard for Manhattan. No island landing. Skip in fog or delays."
       },
       {
-       "time": "10:15–10:50",
-       "text": "Taxi across Central Park."
+       "time": "10:45–11:30",
+       "text": "Taxi to The Met. If the ferry is cancelled, see the Charging Bull and Wall Street first."
       },
       {
-       "time": "10:50–11:15",
-       "text": "Short walk along Central Park and Fifth Avenue."
-      },
-      {
-       "time": "11:15–13:15",
-       "text": "The Met Fifth Avenue · Temple of Dendur, arms and armor, European paintings and American Wing."
+       "time": "11:30–13:15",
+       "text": "The Met Fifth Avenue · Temple of Dendur, arms and armor, American Wing."
       },
       {
        "time": "13:15–14:00",
@@ -790,71 +781,80 @@
      "day": 10,
      "date": "2027-02-08",
      "dateLabel": "Mon 08 Feb",
-     "title": "Statue of Liberty views · UN tour → Washington",
-     "schedule": "08:30–09:00 Breakfast and checkout. Lock bags out of sight in the trunk. Carry passports and valuables. 09:00–09:45 Drive to a public garage near The Battery and walk to Whitehall Terminal. 09:45–11:30 Free Staten Island Ferry round trip for Statue of Liberty views. Get off and reboard at St. George. If fog or delays threaten the noon return, stay ashore. 11:30–12:00 Charging Bull and Wall Street exterior photos if on time. Return to the car. 12:00–12:30 Quick lunch. Leave earlier if traffic is heavy. 12:30–13:15 Drive to 333 E 45th St · valet parking pending. Check Hertz vehicle eligibility. No midsize or large SUVs, minivans or Teslas. Backup at 310 E 48th St. 13:15–13:45 Walk to 801 First Avenue at E 45th St. Check in by 13:45. Register all visitors online beforehand. Bring tickets and original adult passports. 13:45–14:45 Collect passes and go to First Avenue at 46th Street for security and tour check-in. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. 15:45–16:10 Walk back and collect the car from the valet. No hotel stop. 16:10–18:45 Drive directly toward Washington via I-95. 18:45–19:15 Dinner and fuel in Newark, Delaware. 19:15–21:55 Continue to Washington and check in. Delay tomorrow’s start if needed for ten hours of rest.",
+     "title": "Columbia University · UN tour → Washington",
+     "schedule": "08:30–09:00 Breakfast and checkout. Lock bags out of sight in the trunk. Carry passports and valuables. 09:00–10:00 Park near the UN at 333 E 45th St. Valet unbooked. Check vehicle size and luggage policy. No midsize or large SUVs, minivans or Teslas. Backup 310 E 48th St. 10:00–11:00 Taxi to Broadway at W 116th St. Check return traffic and arrange a 12:45 pickup outside the gate. 11:00–11:40 Early lunch near campus. Head to the north side of the Broadway gates by the subway. 11:40–12:00 Show one registration email and bring photo IDs. Each visitor aged 15+ needs their own Public Safety QR code emailed Feb 7. Walk behind Low Library to Hepburn Lounge, Uris Hall via the southeast ramp opposite Schermerhorn Hall. 12:00–12:35 CONFIRMED · Columbia University campus tour for three. Full tour ends around 13:00. Tell the guide at check-in you plan to leave early for the UN. 12:35–12:45 Walk out to Broadway for pickup. Leave earlier if traffic is heavy. 12:45–13:45 Taxi directly to UN visitor check-in at 801 First Avenue at E 45th St by 13:45. No garage stop. Register everyone online in advance and bring tickets and original adult passports. 13:45–14:45 Collect passes and go to First Avenue at 46th Street for security and tour check-in. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. 15:45–16:10 Walk back and collect the car from the valet. No hotel stop. 16:10–18:45 Drive directly toward Washington via I-95. 18:45–19:15 Dinner and fuel in Newark, Delaware. 19:15–21:55 Continue to Washington and check in. Delay tomorrow’s start if needed for ten hours of rest.",
      "rest": "21:55–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Staten Island Ferry Whitehall Terminal → 333 E 45th St New York NY",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=333+E+45th+St+New+York+NY&travelmode=driving&waypoints=Staten+Island+Ferry+Whitehall+Terminal"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → 333 E 45th St New York NY → Broadway and West 116th St Manhattan → 801 First Avenue New York NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=801+First+Avenue+New+York+NY&travelmode=driving&waypoints=333+E+45th+St+New+York+NY%7CBroadway+and+West+116th+St+Manhattan"
       },
       {
        "label": "333 E 45th St New York NY → Newark Delaware → L Enfant Plaza Washington DC",
        "url": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
       },
       {
-       "label": "Staten Island Ferry",
-       "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
+       "label": "Columbia · campus visit",
+       "url": "https://undergrad.admissions.columbia.edu/visit/campus"
       },
       {
        "label": "UN · security registration and arrival",
        "url": "https://www.un.org/en/visitor-centre-new-york/page/arrival"
       },
       {
-       "label": "333 E 45th St New York NY → 801 First Avenue New York NY",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=801+First+Avenue+New+York+NY&travelmode=walking"
+       "label": "Broadway and West 116th St Manhattan → 801 First Avenue New York NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Broadway+and+West+116th+St+Manhattan&destination=801+First+Avenue+New+York+NY&travelmode=driving"
       },
       {
        "label": "SpotHero · 333 E 45th",
-       "url": "https://spothero.com/purchase/hourly?facility=3626&starts=2027-02-08T12%3A30%3A00&ends=2027-02-08T17%3A00%3A00&rid=118435"
+       "url": "https://spothero.com/purchase/hourly?facility=3626&starts=2027-02-08T09%3A00%3A00&ends=2027-02-08T17%3A00%3A00&rid=118435"
       },
       {
        "label": "310 E 48th · Chatham Garage",
        "url": "https://www.wizardparking.com/facility/310-east-48th-street"
+      },
+      {
+       "label": "333 E 45th St New York NY → Broadway and West 116th St Manhattan",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=Broadway+and+West+116th+St+Manhattan&travelmode=driving"
       }
      ],
      "tags": [
+      "schools",
       "travel"
      ],
-     "transport": "Drive to The Battery, then Midtown East. Allow 5h45 from the garage to DC including dinner.",
+     "transport": "Park near the UN before Columbia. Take taxis both ways. Drive to DC after the UN tour, allowing 5h45 with dinner.",
      "activities": [
       {
        "time": "08:30–09:00",
        "text": "Breakfast and checkout. Lock bags out of sight in the trunk. Carry passports and valuables."
       },
       {
-       "time": "09:00–09:45",
-       "text": "Drive to a public garage near The Battery and walk to Whitehall Terminal."
+       "time": "09:00–10:00",
+       "text": "Park near the UN at 333 E 45th St. Valet unbooked. Check vehicle size and luggage policy. No midsize or large SUVs, minivans or Teslas. Backup 310 E 48th St."
       },
       {
-       "time": "09:45–11:30",
-       "text": "Free Staten Island Ferry round trip for Statue of Liberty views. Get off and reboard at St. George. If fog or delays threaten the noon return, stay ashore."
+       "time": "10:00–11:00",
+       "text": "Taxi to Broadway at W 116th St. Check return traffic and arrange a 12:45 pickup outside the gate."
       },
       {
-       "time": "11:30–12:00",
-       "text": "Charging Bull and Wall Street exterior photos if on time. Return to the car."
+       "time": "11:00–11:40",
+       "text": "Early lunch near campus. Head to the north side of the Broadway gates by the subway."
       },
       {
-       "time": "12:00–12:30",
-       "text": "Quick lunch. Leave earlier if traffic is heavy."
+       "time": "11:40–12:00",
+       "text": "Show one registration email and bring photo IDs. Each visitor aged 15+ needs their own Public Safety QR code emailed Feb 7. Walk behind Low Library to Hepburn Lounge, Uris Hall via the southeast ramp opposite Schermerhorn Hall."
       },
       {
-       "time": "12:30–13:15",
-       "text": "Drive to 333 E 45th St · valet parking pending. Check Hertz vehicle eligibility. No midsize or large SUVs, minivans or Teslas. Backup at 310 E 48th St."
+       "time": "12:00–12:35",
+       "text": "CONFIRMED · Columbia University campus tour for three. Full tour ends around 13:00. Tell the guide at check-in you plan to leave early for the UN."
       },
       {
-       "time": "13:15–13:45",
-       "text": "Walk to 801 First Avenue at E 45th St. Check in by 13:45. Register all visitors online beforehand. Bring tickets and original adult passports."
+       "time": "12:35–12:45",
+       "text": "Walk out to Broadway for pickup. Leave earlier if traffic is heavy."
+      },
+      {
+       "time": "12:45–13:45",
+       "text": "Taxi directly to UN visitor check-in at 801 First Avenue at E 45th St by 13:45. No garage stop. Register everyone online in advance and bring tickets and original adult passports."
       },
       {
        "time": "13:45–14:45",
