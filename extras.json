@@ -173,7 +173,7 @@
     {
      "id": "notredame",
      "day": 5,
-     "kind": "target"
+     "kind": "requested"
     },
     {
      "id": "michigan",
@@ -233,6 +233,17 @@
      ],
      "days": "D3–4",
      "mode": "flight"
+    },
+    {
+     "key": "Fair Oaks",
+     "label": "Fair Oaks Farms",
+     "zhLabel": "Fair Oaks Farms",
+     "coords": [
+      -87.27,
+      41.01
+     ],
+     "days": "D4–5",
+     "mode": "drive"
     },
     {
      "key": "Notre Dame",
@@ -358,6 +369,13 @@
      "city": "Anaheim",
      "nature": "Theme park",
      "day": 2
+    },
+    {
+     "id": "fairoaks",
+     "name": "Fair Oaks Farms",
+     "city": "Fair Oaks, IN",
+     "nature": "Birthing Barn and Dairy Farm Tour",
+     "day": 5
     },
     {
      "id": "notredame",

@@ -5,30 +5,7 @@
  "travellers": 3,
  "nights": 14,
  "hotelOccupancy": "2 adults + one 14-year-old; one shared room",
- "hotels": [
-  {
-   "name": "Graduate by Hilton Evanston",
-   "city": "Evanston / Chicago",
-   "dates": "1–3 Feb",
-   "room": "Two double beds",
-   "base": 411,
-   "tax": 0.1493,
-   "fixed": 0,
-   "nights": 2,
-   "total": 472.36,
-   "policy": [
-    "Cancel before 27 Jan; pay at property",
-    "1月27日前可取消；到店付款"
-   ],
-   "breakfast": false,
-   "parking": [
-    "US$35/night valet; public garage alternative",
-    "代客停车每晚 US$35；亦可比较公共停车场"
-   ],
-   "url": "https://www.booking.com/hotel/us/graduate-evanston.html?checkin=2027-02-01&checkout=2027-02-03&group_adults=2&group_children=1&age=14&no_rooms=1&selected_currency=USD",
-   "routes": "B"
-  }
- ],
+ "hotels": [],
  "categories": [
   {
    "key": "hotels",

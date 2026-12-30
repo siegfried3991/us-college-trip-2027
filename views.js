@@ -4,9 +4,9 @@ const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
 ['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Drive to LAX hotel|前往机场酒店'],
 ['07:00 Drive from LAX hotel to Disneyland|从机场酒店开车去迪士尼','09:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','16:15 Leave park · refuel near LAX hotel|离园，开车回机场酒店并在附近加油'],
-['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
-['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Return to Evanston|返回 Evanston 休息'],
-['06:30 Leave Evanston, clocks forward one hour|离开 Evanston，时钟拨快一小时','11:00 Notre Dame campus tour, pending|圣母大学导览，待订','15:00 Kalamazoo break en route to Ann Arbor|在 Kalamazoo 休息，再往 Ann Arbor'],
+['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','16:30 Fair Oaks ticket reminder · once parked|停车后购买农场门票','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
+['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Drive to Fair Oaks · arrive 20:00 CT|开车去 Fair Oaks，20:00 抵达'],
+['09:00 CT · Birthing Barn and nursery|中部时间 · 产犊牛舍和幼犊护理区','09:40 CT · Dairy Farm Tour pending|中部时间 · 奶牛场导览待订','11:30 CT · Drive to Notre Dame, clocks +1h|中部时间 · 开车去圣母大学，拨快一小时','14:30 ET · Eck Visitors Center|东部时间 · Eck 游客中心','15:00 ET · Private tour requested, pending|东部时间 · 私人导览已申请，待确认','18:15 ET · Kalamazoo dinner|东部时间 · Kalamazoo 晚餐','20:30 ET · Ann Arbor|东部时间 · 抵达 Ann Arbor'],
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
 ["09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
 ["09:40 9/11 Memorial & Oculus|9/11 纪念广场和 Oculus", "10:45 Chinatown festival · timing pending|唐人街贺岁 · 时间待定", "12:30 Dim sum · Little Italy|饮茶及小意大利", "15:00 DUMBO · Brooklyn Bridge Park|DUMBO 和布鲁克林大桥公园", "16:00 Early dinner|晚餐", "17:15 Barclays Center entry|进入 Barclays Center", "18:00 Nets vs Wizards · tickets pending|篮网对奇才 · 待购票"],
@@ -45,11 +45,11 @@ function layoutTrip(){
  });
  const status=n=>[0,1,15,16].includes(n)?L('Ticketed','已出票'):n===3?L('Flight pending','机票待订'):n===4?L('UChicago confirmed','芝大已登记'):n===10?L('Columbia + UN confirmed','哥大及联合国已订'):n===14?L('BU confirmed','波士顿大学已登记'):n===13?L('Hilton booked','酒店已订'):L('Planned','计划中');
  {
-  const stops=meta().overview.slice(1),target=[4,5,6,7,8,11,12,13,14];
-  const labels=['Chicago','Notre Dame','Ann Arbor','Pittsburgh','New York','Washington, DC','Ithaca','Hanover','Boston'];
-  const zhLabels=['芝加哥','Notre Dame','Ann Arbor','匹兹堡','纽约','华盛顿','Ithaca','Hanover','波士顿'];
+  const stops=meta().overview.slice(1),target=[4,5,5,6,7,8,11,12,13,14];
+  const labels=['Chicago','Fair Oaks','Notre Dame','Ann Arbor','Pittsburgh','New York','Washington, DC','Ithaca','Hanover','Boston'];
+  const zhLabels=['芝加哥','Fair Oaks','Notre Dame','Ann Arbor','匹兹堡','纽约','华盛顿','Ithaca','Hanover','波士顿'];
   const coords=stops.map(({coords:[x,y]})=>[(x+90)*32,(47-y)*51]);
-  const offsets=[[0,-27],[15,44],[0,-28],[-6,45],[44,31],[0,39],[-42,-24],[12,-31],[37,31]];
+  const offsets=[[0,-27],[-8,45],[60,24],[0,-28],[-6,45],[44,31],[0,39],[-42,-24],[12,-31],[37,31]];
   const shape=states.features.map(f=>(f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).map(c=>'<path d="'+c[0].map(([x,y],i)=>(i?'L':'M')+((x+90)*32).toFixed(1)+','+((47-y)*51).toFixed(1)).join('')+'Z"/>').join('')).join('');
   const path=coords.map(p=>p.join(',')).join(' ');
   feature.innerHTML='<div class="atlas"><svg viewBox="0 0 688 465" aria-label="'+L('Eastern driving route, schematic','东部自驾路线示意图')+'"><path fill="#e5f2d9" d="M0 0H688V70L630 135 533 105 495 130 450 165 402 172 334 238 215 259 202 166 184 94 0 31Z"/><path fill="#c1e6f8" d="M193 48Q220 60 213 107L251 150 245 211 203 248 183 187 182 110Z M214 239L294 213 352 200 336 227 278 254 225 263Z M345 185Q370 160 448 143L447 175 390 196 344 195Z"/><g fill="#f7f8f1" stroke="#cedacb" stroke-width="1.6">'+shape+'</g><polyline points="'+path+'" fill="none" stroke="white" stroke-width="12" stroke-linejoin="round"/><polyline points="'+path+'" fill="none" stroke="#1678ef" stroke-width="7" stroke-linejoin="round"/>'+coords.map(([x,y],i)=>'<text x="'+(x+offsets[i][0])+'" y="'+(y+offsets[i][1])+'">'+L(labels[i],zhLabels[i])+'</text>').join('')+'</svg><small>'+L('Route sketch','东部自驾示意图')+'</small></div><div class="sheet"></div>';
@@ -307,6 +307,11 @@ function layoutTrip(){
  sub.append(s.querySelector('.journey'));
  if(m)sub.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
  post.append(sub);
+ if(n===3||n===5){
+  const a=document.createElement('a');a.className='venueProfile';a.href=base[n].links.find(l=>l.url.includes('roller.app')).url;a.target='_blank';a.rel='noopener';
+  a.textContent=(n===3?L('1 Feb · Buy Fair Oaks tickets for 3 Feb','2月1日 · 购买2月3日农场门票'):L('Fair Oaks Farms · tickets pending','Fair Oaks Farms · 门票待订'))+' ↗';post.append(a);
+  const detail=document.createElement('p');detail.className='ny-ticket-note';detail.textContent=L('Three admissions ≈ US$75. Select three included 09:40 CT Dairy Farm Tour seats. Birthing Barn included.','三人约75美元。另选中部时间09:40奶牛场导览三个免费名额，产犊牛舍已含。');post.append(detail);
+ }
  if([3,8,9].includes(n)){
   const wx=document.createElement('aside');
   wx.className='liberty-weather';
