@@ -367,25 +367,11 @@
      "day": 5
     },
     {
-     "id": "wicked",
-     "name": "Wicked · Gershwin Theatre",
-     "city": "New York City",
-     "nature": "Broadway musical; tickets pending",
-     "day": 8
-    },
-    {
      "id": "timessquare",
      "name": "Times Square / Broadway",
      "city": "New York City",
      "nature": "Neon lights / famous city streets",
-     "day": 8
-    },
-    {
-     "id": "met",
-     "name": "The Met Fifth Avenue · Metropolitan Museum of Art",
-     "city": "New York City",
-     "nature": "Art museum · Egyptian art, armor and American art highlights",
-     "day": 9
+     "day": 7
     },
     {
      "id": "newyear",
@@ -393,6 +379,41 @@
      "city": "New York",
      "nature": "Firecracker ceremony and cultural festival",
      "day": 8
+    },
+    {
+     "id": "nets",
+     "day": 8,
+     "name": "Brooklyn Nets vs Washington Wizards · Barclays Center",
+     "city": "New York City",
+     "nature": "NBA · 18:00 · tickets pending"
+    },
+    {
+     "id": "memorial911",
+     "day": 8,
+     "name": "9/11 Memorial · Oculus",
+     "nature": "Outdoor memorial",
+     "city": "New York City"
+    },
+    {
+     "id": "brooklynbridge",
+     "day": 8,
+     "name": "DUMBO · Brooklyn Bridge Park",
+     "nature": "Waterfront walk",
+     "city": "New York City"
+    },
+    {
+     "id": "wicked",
+     "name": "Wicked · Gershwin Theatre",
+     "city": "New York City",
+     "nature": "Broadway musical; tickets pending",
+     "day": 9
+    },
+    {
+     "id": "met",
+     "name": "The Met Fifth Avenue · Metropolitan Museum of Art",
+     "city": "New York City",
+     "nature": "Art museum · Egyptian art, armor and American art highlights",
+     "day": 9
     },
     {
      "id": "rockefeller",
@@ -409,13 +430,6 @@
      "day": 9
     },
     {
-     "id": "msg",
-     "day": 8,
-     "name": "Madison Square Garden · Knicks / Rangers arena tour",
-     "city": "New York City",
-     "nature": "NY sports fallback · 60min guided arena tour · not a live game or player meeting"
-    },
-    {
      "id": "liberty",
      "name": "Statue of Liberty / Liberty Island",
      "city": "New York City",
@@ -428,13 +442,6 @@
      "name": "United Nations Headquarters",
      "city": "New York City",
      "nature": "Confirmed · Chinese tour 14:45 · check in by 13:45"
-    },
-    {
-     "id": "grandcentral",
-     "day": 9,
-     "name": "Grand Central Terminal · East 42nd Street",
-     "city": "New York City",
-     "nature": "Historic railway architecture / famous street"
     },
     {
      "id": "smithsonian",
@@ -527,6 +534,11 @@
    "query": "Bennington VT",
    "purpose": "Meal, fuel and restroom break",
    "source": "https://www.google.com/maps/search/?api=1&query=Bennington%20VT"
+  },
+  "Allentown PA": {
+   "name": "Allentown PA",
+   "query": "Allentown PA I-78 rest stop",
+   "purpose": "Short break before Manhattan."
   }
  },
  "rankingEdition": 2027,

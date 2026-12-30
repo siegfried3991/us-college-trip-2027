@@ -8,10 +8,10 @@ const highlights=[
 ['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Return to Evanston|返回 Evanston 休息'],
 ['06:30 Leave Evanston, clocks forward one hour|离开 Evanston，时钟拨快一小时','11:00 Notre Dame campus tour, pending|圣母大学导览，待订','15:00 Kalamazoo break en route to Ann Arbor|在 Kalamazoo 休息，再往 Ann Arbor'],
 ["09:00 Michigan tour, pending|密歇根大学导览待订", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
-["09:15 Bedford fuel stop|Bedford 加油", "11:45 Harrisburg lunch|Harrisburg 午餐", "16:30 Midtown hotel and Herald Square|曼哈顿中城入住及 Herald Square", "18:30 Reunion dinner in New York · reserve ahead|纽约除夕团年饭，需订座"],
-["10:30 Chinatown festival|唐人街贺岁", "13:00 Dim sum|饮茶", "15:00 MSG tour or Hayden Planetarium · pending|MSG 导览或海登天文馆 · 待订", "19:00 Broadway · SHOW, tickets pending|百老汇 SHOW，门票待订"],
-["09:15 Columbia University · exterior unless cleared|哥伦比亚大学 · 未获准入校则看外观", "11:00 The Met Fifth Avenue|大都会艺术博物馆", "15:15 NBC check-in · 15:30 tour pending|NBC 报到 · 15:30 导览待订", "17:00 Rockefeller Center and Fifth Avenue|洛克菲勒中心及第五大道"],
-["08:30 Liberty Island · first slot pending|自由岛 · 首班待订", "12:00 Park near 801 First Avenue|第一大道 801 号附近停车", "13:45 UN check-in deadline · register online first|联合国报到截止 · 须提前网上登记", "14:45 Chinese UN tour · confirmed|联合国中文导览 · 已订", "16:00 Drive to DC · Newark dinner stop|开车去华盛顿 · Newark 晚餐", "21:45 DC hotel|华盛顿酒店"],
+["09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
+["09:40 9/11 Memorial & Oculus|9/11 纪念广场和 Oculus", "10:45 Chinatown festival · timing pending|唐人街贺岁 · 时间待定", "12:30 Dim sum · Little Italy|饮茶及小意大利", "15:00 DUMBO · Brooklyn Bridge Park|DUMBO 和布鲁克林大桥公园", "16:00 Early dinner|晚餐", "17:15 Barclays Center entry|进入 Barclays Center", "18:00 Nets vs Wizards · tickets pending|篮网对奇才 · 待购票"],
+["09:15 Columbia · campus access pending|哥伦比亚大学 · 入校待确认", "11:15 The Met Fifth Avenue|大都会艺术博物馆", "14:45 Rockefeller Center · FAO Schwarz|洛克菲勒中心及 FAO Schwarz", "15:30 NBC tour · pending|NBC 导览 · 待订", "17:30 Early dinner|晚餐", "19:00 SHOW · tickets pending|百老汇 SHOW · 待购票"],
+["08:30 Check out with luggage|退房带行李", "09:45 Staten Island Ferry · Statue views|免费渡轮远眺自由女神像", "11:30 Wall Street if on time|时间允许可逛华尔街", "13:15 Park by 13:15 · 333 E 45th St|最迟此时停好车 · 东 45 街 333 号", "13:45 UN check-in deadline · 801 First Ave|联合国报到截止 · 第一大道 801 号", "14:45 UN Chinese tour · confirmed|联合国中文导览 · 已订", "16:10 Drive to Washington · Newark dinner|开车去华盛顿 · Newark 晚餐", "21:55 DC hotel|华盛顿酒店"],
 ["09:00 National Geographic · currently unavailable|国家地理探索博物馆 · 目前无法预约", "10:45 White House and Capitol · start earlier without tickets|白宫及国会大厦 · 无票则提前", "12:00 Smithsonian Air and Space|史密森航空航天博物馆", "13:30 Faster Than Light · tentative|天文馆 Faster Than Light · 待确认", "14:45 International Spy Museum|国际间谍博物馆", "17:15 The Wharf dinner|The Wharf 晚餐", "19:00 Lincoln Memorial at night|夜游林肯纪念堂"],
 ["09:30 Harrisburg coffee stop|Harrisburg 途中休息", "11:45 Williamsport lunch|Williamsport 午餐", "15:00 Cornell visit · guided slot pending|康奈尔大学，导览待确认", "17:00 Ithaca Commons dinner|Ithaca Commons 晚餐"],
 ["08:15 Oneonta breakfast|Oneonta 早餐", "11:00 Bennington lunch and fuel|Bennington 午餐及加油", "14:00 Dartmouth tour if available|达特茅斯学院导览待订", "20:00 Target arrival at Hilton Logan|预计抵达机场希尔顿酒店"],
@@ -326,7 +326,18 @@ function layoutTrip(){
  if(n===11){
  const ticket=document.createElement('a');ticket.className='venueProfile';ticket.target='_blank';ticket.rel='noopener';ticket.href='https://moe.nationalgeographic.org/en/tickets';ticket.textContent=L('National Geographic · check Feb 9 ↗','国家地理探索博物馆 · 查询 2 月 9 日门票 ↗');post.append(ticket);
  }
- if(n===8||n===11){const sky=document.createElement('a');sky.className='venueProfile';sky.target='_blank';sky.rel='noopener';sky.href=n===8?'https://www.amnh.org/exhibitions/space-show':'https://www.si.edu/theaters/movie/faster-light';sky.textContent=n===8?L('Alternative · Encounters in the Milky Way ↗','备选 · 海登天文馆 Encounters in the Milky Way ↗'):L('Faster Than Light · show details ↗','Faster Than Light · 场次详情 ↗');post.append(sky);}
+ if([8,9,10,11].includes(n)){
+  const links=dayWithChoices(d).links;
+  const offers=n===8?[[L('Nets · Ticketmaster','篮网 · 官方购票'),links.at(-2).url],[L('SeatGeek · 3 seats','SeatGeek · 三人票'),links.at(-1).url]]:
+   n===9?(tripPrefs.show==='hamilton'?[['Hamilton · Broadway Direct',links.at(-2).url],['Broadway.com',links.at(-1).url]]:[[links.at(-1).label,links.at(-1).url]]):
+   n===10?[[L('Garage · unbooked · check vehicle size','停车场 · 待订 · 请核对车型'),links[5].url],[L('Walk to UN check-in','步行至联合国报到处'),links[4].url],[L('Backup garage','备用停车场'),links[6].url]]:
+   [['Faster Than Light','https://www.si.edu/theaters/movie/faster-light']];
+  for(const [text,url] of offers){const l=document.createElement('a');l.className='venueProfile';l.href=url;l.target='_blank';l.rel='noopener';l.textContent=text+' ↗';post.append(l);}
+  if(n===8||n===9&&tripPrefs.show==='hamilton'){
+   const tag=document.createElement('p');tag.className='ny-ticket-note';
+   tag.textContent=n===8?L('3 together · limit US$155 each including fees and tax. Check Section 26, then Section 19.','三人连座 · 含税费每人上限 155 美元。先看 26 区，再看 19 区。'):L('Richard Rodgers Theatre · arrive 18:30. Rear Mezzanine reference US$456.96 for three. Check live prices.','Richard Rodgers Theatre · 18:30 到场。后楼座三人参考价 456.96 美元，以实时价格为准。');post.append(tag);
+  }
+ }
  if(n===3||n===4){
   const dining=document.createElement('a');dining.className='venueProfile';dining.target='_blank';dining.rel='noopener';
   dining.href=n===3?'https://resy.com/cities/chicago-il/venues/bavettes-bar-and-boeuf?date=2027-02-01&seats=3':'https://www.asadorbastian.com/location/asador-bastian/';
@@ -334,7 +345,7 @@ function layoutTrip(){
  }
  const times=document.createElement('ol');times.className='mini-times';
  const lines=[...highlights[n]];
- if(n===10&&tripPrefs.harbor!=='island')lines[0]='08:30 '+pair(tripPlanning.harbor.find(h=>h.id===tripPrefs.harbor).name);
+ if(n===10&&tripPrefs.harbor!=='free')lines.splice(1,2,'09:00 '+tripPlanning.harbor.find(h=>h.id===tripPrefs.harbor).name.join('|'));
 
  for(const item of lines){
  const line=(item.slice(0,6)+dual(item.slice(6))).replace('SHOW',({wicked:'Wicked',hamilton:'Hamilton',potter:'Harry Potter'})[tripPrefs.show]);

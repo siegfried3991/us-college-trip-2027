@@ -111,8 +111,8 @@
    ],
    "cap": 1450,
    "note": [
-    "Disneyland, one Broadway show, NBC, MSG, Met, UN, island ferry and a planetarium allowance. No helicopter or live-game tickets.",
-    "包含 Disneyland、一场 Broadway、NBC、MSG、Met、UN、上岛渡轮及天文馆预留；不包括直升机或现场球赛。"
+    "Includes a Broadway allowance. Track NBA tickets separately, up to US$465 for three.",
+    "含百老汇预留。NBA 门票另计，三人合计上限 465 美元。"
    ]
   },
   {
@@ -213,14 +213,14 @@
     "2月8日周一・08:30–12:00"
    ],
    "text": [
-    "The only option here that lands on Liberty Island. Includes island grounds and museum; no Ellis Island stop in this schedule, no crown climb. Best for learning the history.",
-    "本比较中唯一登上 Liberty Island 的选项。包含岛上景点及博物馆；本行程不前往 Ellis Island，亦不攀登皇冠，最适合深入了解历史。"
+    "Only if an earlier start still allows ten hours of rest and a return by noon.",
+    "仅在能提前出发、保证十小时休息且中午前返回时考虑登岛。"
    ],
    "source": "https://www.nps.gov/stli/planyourvisit/fees.htm",
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Castle Clinton National Monument New York",
-    "801 First Avenue New York NY"
+    "333 E 45th St New York NY"
    ]
   },
   {
@@ -235,18 +235,18 @@
     "免费・不登 Liberty Island"
    ],
    "time": [
-    "Mon 8 Feb · 09:00–10:30 return excursion",
-    "2月8日周一・09:00–10:30 来回"
+    "Feb 8 · 09:45–11:30",
+    "2 月 8 日 · 09:45–11:30"
    ],
    "text": [
-    "Harbour views only. Optional Wall Street walk until 11:30.",
-    "仅远眺，可在 11:30 前逛华尔街。"
+    "Free round trip. No island landing. Allow time to disembark and reboard.",
+    "免费往返，不登自由岛。预留下船、重新排队上船的时间。"
    ],
    "source": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml",
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Staten Island Ferry Whitehall Terminal",
-    "801 First Avenue New York NY"
+    "333 E 45th St New York NY"
    ]
   },
   {
@@ -272,7 +272,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Circle Line Sightseeing Cruises Pier 83",
-    "801 First Avenue New York NY"
+    "333 E 45th St New York NY"
    ]
   },
   {
@@ -298,7 +298,7 @@
    "stops": [
     "Fairfield Inn and Suites Manhattan Times Square South New York",
     "Downtown Manhattan Heliport",
-    "801 First Avenue New York NY"
+    "333 E 45th St New York NY"
    ]
   }
  ],
@@ -324,10 +324,6 @@
    "https://www.thetouratnbcstudios.com/faq"
   ],
   [
-   "MSG prices / tour access",
-   "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
-  ],
-  [
    "Wicked official tickets",
    "https://wickedthemusical.com/tickets/"
   ],
@@ -346,6 +342,14 @@
   [
    "International Spy Museum official visit / hours",
    "https://www.spymuseum.org/visit/"
+  ],
+  [
+   "Brooklyn Nets",
+   "https://www.ticketmaster.com/event/300064FBC5404B50"
+  ],
+  [
+   "Hamilton · Broadway Direct",
+   "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-2095697"
   ]
  ],
  "confirmedHotels": [

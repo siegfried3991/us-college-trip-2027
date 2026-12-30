@@ -493,46 +493,58 @@
      "day": 7,
      "date": "2027-02-05",
      "dateLabel": "Fri 05 Feb",
-     "title": "Pittsburgh → New York · Reunion dinner",
-     "schedule": "07:15–09:40 Depart Pittsburgh after breakfast. Stop for coffee and fuel in Bedford. 09:40–12:30 Continue east and have lunch in Harrisburg. 12:30–16:30 Drive to Manhattan. Allow for the Hudson crossing, parking and a short break if needed. 16:30–18:30 Check in for three nights. Browse Herald Square if on time. 18:30–20:30 Chinese New Year’s Eve reunion dinner in Midtown near Koreatown. Reserve a Chinese restaurant ahead. Walk back to the hotel.",
-     "rest": "21:30–07:30",
+     "title": "Pittsburgh → Manhattan · Reunion dinner & Times Square",
+     "schedule": "07:15–09:40 Drive to Bedford for coffee and fuel. 09:40–10:00 Rest stop in Bedford. 10:00–12:30 Drive to Harrisburg. 12:30–13:15 Lunch in Harrisburg. 13:15–17:00 Drive to Manhattan via New Jersey. Take a short break near Allentown. Allow for tunnel traffic. 17:00–18:00 Park and check in for three nights. 18:00–20:00 Head to Koreatown for a Chinese New Year’s Eve dinner at 18:30. Reserve ahead. 20:00–21:15 Times Square lights and M&M’s World if time permits. Taxi back by 21:15.",
+     "rest": "21:15–08:00",
      "links": [
       {
-       "label": "Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA → Bedford PA → Harrisburg PA → Fairfield Inn Times Square South Manhattan",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Carnegie+Mellon+University+5000+Forbes+Ave+Pittsburgh+PA&destination=Fairfield+Inn+Times+Square+South+Manhattan&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA"
+       "label": "Carnegie Mellon University Pittsburgh PA → Bedford PA → Harrisburg PA → Allentown PA → Fairfield Inn and Suites Manhattan Times Square South New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Carnegie+Mellon+University+Pittsburgh+PA&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA%7CAllentown+PA"
       },
       {
-       "label": "Fairfield Inn Times Square South Manhattan → Koreatown Manhattan NY",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+Times+Square+South+Manhattan&destination=Koreatown+Manhattan+NY&travelmode=driving"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Koreatown Manhattan → Times Square NYC → M&M’s World New York → Fairfield Inn and Suites Manhattan Times Square South New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=walking&waypoints=Koreatown+Manhattan%7CTimes+Square+NYC%7CM%26M%E2%80%99s+World+New+York"
       }
      ],
      "tags": [
       "travel"
      ],
-     "transport": "Drive about 6h25 plus two stops, winter traffic and parking. Keep a flexible dinner reservation.",
+     "transport": "Drive via Bedford and Harrisburg. Park until Monday. Walk or take a taxi tonight.",
      "activities": [
       {
        "time": "07:15–09:40",
-       "text": "Depart Pittsburgh after breakfast. Stop for coffee and fuel in Bedford."
+       "text": "Drive to Bedford for coffee and fuel."
       },
       {
-       "time": "09:40–12:30",
-       "text": "Continue east and have lunch in Harrisburg."
+       "time": "09:40–10:00",
+       "text": "Rest stop in Bedford."
       },
       {
-       "time": "12:30–16:30",
-       "text": "Drive to Manhattan. Allow for the Hudson crossing, parking and a short break if needed."
+       "time": "10:00–12:30",
+       "text": "Drive to Harrisburg."
       },
       {
-       "time": "16:30–18:30",
-       "text": "Check in for three nights. Browse Herald Square if on time."
+       "time": "12:30–13:15",
+       "text": "Lunch in Harrisburg."
       },
       {
-       "time": "18:30–20:30",
-       "text": "Chinese New Year’s Eve reunion dinner in Midtown near Koreatown. Reserve a Chinese restaurant ahead. Walk back to the hotel."
+       "time": "13:15–17:00",
+       "text": "Drive to Manhattan via New Jersey. Take a short break near Allentown. Allow for tunnel traffic."
+      },
+      {
+       "time": "17:00–18:00",
+       "text": "Park and check in for three nights."
+      },
+      {
+       "time": "18:00–20:00",
+       "text": "Head to Koreatown for a Chinese New Year’s Eve dinner at 18:30. Reserve ahead."
+      },
+      {
+       "time": "20:00–21:15",
+       "text": "Times Square lights and M&M’s World if time permits. Taxi back by 21:15."
       }
      ],
-     "restWindow": "21:30–07:30",
+     "restWindow": "21:15–08:00",
      "hotel": {
       "name": "Fairfield Inn & Suites Manhattan/Times Square South",
       "city": "Midtown West New York",
@@ -541,12 +553,16 @@
      },
      "pits": [
       {
-       "area": "Bedford PA",
-       "time": "09:15–09:40"
+       "time": "09:40–10:00",
+       "area": "Bedford PA"
       },
       {
-       "area": "Harrisburg PA",
-       "time": "11:45–12:30"
+       "time": "12:30–13:15",
+       "area": "Harrisburg PA"
+      },
+      {
+       "time": "14:45–15:00",
+       "area": "Allentown PA"
       }
      ],
      "practical": []
@@ -555,66 +571,94 @@
      "day": 8,
      "date": "2027-02-06",
      "dateLabel": "Sat 06 Feb",
-     "title": "Chinatown · Madison Square Garden · Broadway",
-     "schedule": "09:30–10:30 Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park. 10:30–13:00 Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving. 13:00–14:30 Dim sum in Chinatown. Leave by 13:45 for a taxi to MSG or the American Museum of Natural History. 14:30–16:00 Choose one for 15:00 · MSG arena tour or Encounters in the Milky Way at Hayden Planetarium (24 min). Check February times and reserve ahead. Return to Midtown for Broadway. 16:00–19:00 Times Square, early dinner and theatre entry. 19:00–22:00 Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked. 22:00–22:30 Return to the hotel.",
-     "rest": "22:30–08:30",
+     "title": "Chinatown · DUMBO · Brooklyn Nets",
+     "schedule": "08:00–09:00 Breakfast at the hotel. 09:00–09:40 Taxi to Lower Manhattan. 09:40–10:15 Outdoor 9/11 Memorial and Oculus. Skip the indoor museum. 10:15–10:45 Taxi to Grand Street in Chinatown. 10:45–12:30 Lunar New Year celebrations at Sara D. Roosevelt Park. Confirm the firecracker time with the organizer. 12:30–13:30 Dim sum in Chinatown. 13:30–14:15 Explore Little Italy and Canal Street. 14:15–15:00 Taxi to DUMBO in Brooklyn. 15:00–16:00 Washington Street photos and Brooklyn Bridge Park waterfront. Shorten the walk in poor weather. 16:00–16:45 Early pizza dinner in DUMBO. 16:45–17:15 Taxi to Barclays Center. Leave earlier if traffic builds. 17:15–18:00 Security, seats and warm-ups. 18:00–20:30 Brooklyn Nets vs Washington Wizards · tickets pending. Three adjacent seats, max US$155 each including fees and taxes (US$465 total). 20:30–21:30 Taxi to Midtown West after the game. If overtime delays arrival, start Sunday later.",
+     "rest": "21:30–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Sara D Roosevelt Park Grand Street Manhattan → Madison Square Garden → Times Square → Gershwin Theatre",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Gershwin+Theatre&travelmode=driving&waypoints=Sara+D+Roosevelt+Park+Grand+Street+Manhattan%7CMadison+Square+Garden%7CTimes+Square"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → 9/11 Memorial Manhattan → Oculus New York → Sara D Roosevelt Park Grand Street Manhattan → Canal Street and Mulberry Street Manhattan",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Canal+Street+and+Mulberry+Street+Manhattan&travelmode=driving&waypoints=9%2F11+Memorial+Manhattan%7COculus+New+York%7CSara+D+Roosevelt+Park+Grand+Street+Manhattan"
+      },
+      {
+       "label": "Canal Street and Mulberry Street Manhattan → Washington Street and Water Street Brooklyn NY → Brooklyn Bridge Park Pier 1 → Barclays Center Brooklyn NY → Fairfield Inn and Suites Manhattan Times Square South New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Canal+Street+and+Mulberry+Street+Manhattan&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Washington+Street+and+Water+Street+Brooklyn+NY%7CBrooklyn+Bridge+Park+Pier+1%7CBarclays+Center+Brooklyn+NY"
       },
       {
        "label": "Better Chinatown USA · 6 Feb",
        "url": "https://betterchinatown.com/new-york-city-2027-lunar-new-year-parade-dates-announced/"
       },
       {
-       "label": "MSG official tour bookings",
-       "url": "https://www.msg.com/guided-tours/new-york-city-tours/madison-square-garden-tour"
+       "label": "Ticketmaster · Nets",
+       "url": "https://www.ticketmaster.com/event/300064FBC5404B50"
       },
       {
-       "label": "Hayden Planetarium · space show",
-       "url": "https://www.amnh.org/exhibitions/space-show"
-      },
-      {
-       "label": "Wicked official calendar / tickets",
-       "url": "https://wickedthemusical.com/tickets/"
+       "label": "SeatGeek · 3",
+       "url": "https://seatgeek.com/brooklyn-nets-tickets/2-6-2027-brooklyn-new-york-barclays-center/nba/18494742?quantity=3"
       }
      ],
      "tags": [
       "travel"
      ],
-     "transport": "Leave the car parked. Taxi between neighbourhoods and walk locally.",
+     "transport": "Taxi and walking. Allow 45–60 min back from Brooklyn after the game.",
      "activities": [
       {
-       "time": "09:30–10:30",
-       "text": "Taxi to Grand Street and find a viewing spot at Sara D. Roosevelt Park."
+       "time": "08:00–09:00",
+       "text": "Breakfast at the hotel."
       },
       {
-       "time": "10:30–13:00",
-       "text": "Chinatown Firecracker Ceremony & Cultural Festival. Programme runs 11:00–15:30. Check the ignition time before leaving."
+       "time": "09:00–09:40",
+       "text": "Taxi to Lower Manhattan."
       },
       {
-       "time": "13:00–14:30",
-       "text": "Dim sum in Chinatown. Leave by 13:45 for a taxi to MSG or the American Museum of Natural History."
+       "time": "09:40–10:15",
+       "text": "Outdoor 9/11 Memorial and Oculus. Skip the indoor museum."
       },
       {
-       "time": "14:30–16:00",
-       "text": "Choose one for 15:00 · MSG arena tour or Encounters in the Milky Way at Hayden Planetarium (24 min). Check February times and reserve ahead. Return to Midtown for Broadway."
+       "time": "10:15–10:45",
+       "text": "Taxi to Grand Street in Chinatown."
       },
       {
-       "time": "16:00–19:00",
-       "text": "Times Square, early dinner and theatre entry."
+       "time": "10:45–12:30",
+       "text": "Lunar New Year celebrations at Sara D. Roosevelt Park. Confirm the firecracker time with the organizer."
       },
       {
-       "time": "19:00–22:00",
-       "text": "Target Wicked at Gershwin Theatre. Choose a performance ending by 22:00. Tickets unbooked."
+       "time": "12:30–13:30",
+       "text": "Dim sum in Chinatown."
       },
       {
-       "time": "22:00–22:30",
-       "text": "Return to the hotel."
+       "time": "13:30–14:15",
+       "text": "Explore Little Italy and Canal Street."
+      },
+      {
+       "time": "14:15–15:00",
+       "text": "Taxi to DUMBO in Brooklyn."
+      },
+      {
+       "time": "15:00–16:00",
+       "text": "Washington Street photos and Brooklyn Bridge Park waterfront. Shorten the walk in poor weather."
+      },
+      {
+       "time": "16:00–16:45",
+       "text": "Early pizza dinner in DUMBO."
+      },
+      {
+       "time": "16:45–17:15",
+       "text": "Taxi to Barclays Center. Leave earlier if traffic builds."
+      },
+      {
+       "time": "17:15–18:00",
+       "text": "Security, seats and warm-ups."
+      },
+      {
+       "time": "18:00–20:30",
+       "text": "Brooklyn Nets vs Washington Wizards · tickets pending. Three adjacent seats, max US$155 each including fees and taxes (US$465 total)."
+      },
+      {
+       "time": "20:30–21:30",
+       "text": "Taxi to Midtown West after the game. If overtime delays arrival, start Sunday later."
       }
      ],
-     "restWindow": "22:30–08:30",
+     "restWindow": "21:30–08:30",
      "hotel": {
       "name": "Fairfield Inn & Suites Manhattan/Times Square South",
       "city": "Midtown West New York",
@@ -628,13 +672,17 @@
      "day": 9,
      "date": "2027-02-07",
      "dateLabel": "Sun 07 Feb",
-     "title": "Columbia · The Met · NBC Studios",
-     "schedule": "08:30–09:15 Taxi to Broadway and West 116th Street. 09:15–10:15 Columbia University. Visit the Broadway gates and walk College Walk only with confirmed campus access. Otherwise explore the public streets by Barnard and Morningside Heights. No admissions meeting booked. 10:15–11:00 Taxi across Central Park to The Met Fifth Avenue. 11:00–13:15 The Met. Start at the Temple of Dendur, then see arms and armor and European paintings. 13:15–14:15 Lunch near the museum. 14:15–15:15 Taxi to 30 Rockefeller Plaza. Check in at The Shop at NBC Studios by 15:15. 15:30–17:00 The Tour at NBC Studios, subject to ticket release. If unavailable, explore Rockefeller Center. 17:00–18:30 FAO Schwarz, Fifth Avenue and Grand Central if time allows. 18:30–20:30 Koreatown dinner, return to the hotel and pack.",
-     "rest": "20:45–06:45",
+     "title": "Columbia · The Met · NBC · Broadway",
+     "schedule": "08:30–09:15 Taxi to Broadway at West 116th Street. 09:15–10:15 Columbia and Barnard. Visit College Walk only if campus access is approved. No admissions appointment. 10:15–10:50 Taxi across Central Park. 10:50–11:15 Short walk along Central Park and Fifth Avenue. 11:15–13:15 The Met Fifth Avenue · Temple of Dendur, arms and armor, European paintings and American Wing. 13:15–14:00 Lunch near The Met. 14:00–14:45 Taxi to Rockefeller Center. 14:45–15:15 Rockefeller Plaza and FAO Schwarz. Check in at The Shop at NBC Studios by 15:15. 15:30–17:00 The Tour at NBC Studios · pending. If unavailable, explore Rockefeller Center. 17:00–17:30 Fifth Avenue and St. Patrick’s Cathedral exterior. 17:30–18:15 Early dinner near the theatre. 18:15–19:00 Walk to the theatre and enter by 18:30. 19:00–21:45 Hamilton · Richard Rodgers Theatre, 226 W 46th St. Three adjacent seats pending. Rear Mezzanine reference US$152.32 each including fees. 21:45–22:15 Return to hotel. Allow ten hours of rest before checkout.",
+     "rest": "22:15–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Broadway and West 116th Street Manhattan → The Metropolitan Museum of Art Fifth Avenue → 30 Rockefeller Plaza New York → Grand Central Terminal Manhattan",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=Grand+Central+Terminal+Manhattan&travelmode=driving&waypoints=Broadway+and+West+116th+Street+Manhattan%7CThe+Metropolitan+Museum+of+Art+Fifth+Avenue%7C30+Rockefeller+Plaza+New+York"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Broadway and West 116th St Manhattan → The Met Fifth Avenue NYC → 30 Rockefeller Plaza NYC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=30+Rockefeller+Plaza+NYC&travelmode=driving&waypoints=Broadway+and+West+116th+St+Manhattan%7CThe+Met+Fifth+Avenue+NYC"
+      },
+      {
+       "label": "30 Rockefeller Plaza NYC → FAO Schwarz NYC → St Patricks Cathedral NYC → Richard Rodgers Theatre New York → Fairfield Inn and Suites Manhattan Times Square South New York",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=30+Rockefeller+Plaza+NYC&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=walking&waypoints=FAO+Schwarz+NYC%7CSt+Patricks+Cathedral+NYC%7CRichard+Rodgers+Theatre+New+York"
       },
       {
        "label": "Columbia · access",
@@ -655,52 +703,80 @@
       {
        "label": "NBC arrival / booking guidance",
        "url": "https://www.thetouratnbcstudios.com/faq"
+      },
+      {
+       "label": "Broadway Direct · Hamilton",
+       "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-2095697"
+      },
+      {
+       "label": "Broadway.com · Hamilton",
+       "url": "https://checkout.broadway.com/hamilton-broadway/12333/1098506/sections/"
       }
      ],
      "tags": [
       "schools",
       "travel"
      ],
-     "transport": "Leave the car parked. Taxi from Midtown to Columbia, across to The Met and south to NBC.",
+     "transport": "Taxi to Columbia, The Met and Rockefeller Center. Walk to Broadway.",
      "activities": [
       {
        "time": "08:30–09:15",
-       "text": "Taxi to Broadway and West 116th Street."
+       "text": "Taxi to Broadway at West 116th Street."
       },
       {
        "time": "09:15–10:15",
-       "text": "Columbia University. Visit the Broadway gates and walk College Walk only with confirmed campus access. Otherwise explore the public streets by Barnard and Morningside Heights. No admissions meeting booked."
+       "text": "Columbia and Barnard. Visit College Walk only if campus access is approved. No admissions appointment."
       },
       {
-       "time": "10:15–11:00",
-       "text": "Taxi across Central Park to The Met Fifth Avenue."
+       "time": "10:15–10:50",
+       "text": "Taxi across Central Park."
       },
       {
-       "time": "11:00–13:15",
-       "text": "The Met. Start at the Temple of Dendur, then see arms and armor and European paintings."
+       "time": "10:50–11:15",
+       "text": "Short walk along Central Park and Fifth Avenue."
       },
       {
-       "time": "13:15–14:15",
-       "text": "Lunch near the museum."
+       "time": "11:15–13:15",
+       "text": "The Met Fifth Avenue · Temple of Dendur, arms and armor, European paintings and American Wing."
       },
       {
-       "time": "14:15–15:15",
-       "text": "Taxi to 30 Rockefeller Plaza. Check in at The Shop at NBC Studios by 15:15."
+       "time": "13:15–14:00",
+       "text": "Lunch near The Met."
+      },
+      {
+       "time": "14:00–14:45",
+       "text": "Taxi to Rockefeller Center."
+      },
+      {
+       "time": "14:45–15:15",
+       "text": "Rockefeller Plaza and FAO Schwarz. Check in at The Shop at NBC Studios by 15:15."
       },
       {
        "time": "15:30–17:00",
-       "text": "The Tour at NBC Studios, subject to ticket release. If unavailable, explore Rockefeller Center."
+       "text": "The Tour at NBC Studios · pending. If unavailable, explore Rockefeller Center."
       },
       {
-       "time": "17:00–18:30",
-       "text": "FAO Schwarz, Fifth Avenue and Grand Central if time allows."
+       "time": "17:00–17:30",
+       "text": "Fifth Avenue and St. Patrick’s Cathedral exterior."
       },
       {
-       "time": "18:30–20:30",
-       "text": "Koreatown dinner, return to the hotel and pack."
+       "time": "17:30–18:15",
+       "text": "Early dinner near the theatre."
+      },
+      {
+       "time": "18:15–19:00",
+       "text": "Walk to the theatre and enter by 18:30."
+      },
+      {
+       "time": "19:00–21:45",
+       "text": "Hamilton · Richard Rodgers Theatre, 226 W 46th St. Three adjacent seats pending. Rear Mezzanine reference US$152.32 each including fees."
+      },
+      {
+       "time": "21:45–22:15",
+       "text": "Return to hotel. Allow ten hours of rest before checkout."
       }
      ],
-     "restWindow": "20:45–06:45",
+     "restWindow": "22:15–08:30",
      "hotel": {
       "name": "Fairfield Inn & Suites Manhattan/Times Square South",
       "city": "Midtown West New York",
@@ -714,70 +790,98 @@
      "day": 10,
      "date": "2027-02-08",
      "dateLabel": "Mon 08 Feb",
-     "title": "Statue of Liberty · UN booked · Washington, DC",
-     "schedule": "07:15–08:30 Check out with bags secured out of sight in the trunk. Keep passports with you. Drive to a public garage near The Battery. 08:30–12:00 Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view. 12:00–13:30 Drive to a public garage near 801 First Avenue. Walk to UN check-in. Grab lunch if time allows. 13:30–14:45 UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour. 15:45–16:00 Walk directly back to the garage near the UN. Luggage is already in the car. 16:00–18:45 Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner. 18:45–19:15 Dinner and fuel near Newark, Delaware. 19:15–21:45 Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest.",
-     "rest": "21:45–08:30",
+     "title": "Statue of Liberty views · UN tour → Washington",
+     "schedule": "08:30–09:00 Breakfast and checkout. Lock bags out of sight in the trunk. Carry passports and valuables. 09:00–09:45 Drive to a public garage near The Battery and walk to Whitehall Terminal. 09:45–11:30 Free Staten Island Ferry round trip for Statue of Liberty views. Get off and reboard at St. George. If fog or delays threaten the noon return, stay ashore. 11:30–12:00 Charging Bull and Wall Street exterior photos if on time. Return to the car. 12:00–12:30 Quick lunch. Leave earlier if traffic is heavy. 12:30–13:15 Drive to 333 E 45th St · valet parking pending. Check Hertz vehicle eligibility. No midsize or large SUVs, minivans or Teslas. Backup at 310 E 48th St. 13:15–13:45 Walk to 801 First Avenue at E 45th St. Check in by 13:45. Register all visitors online beforehand. Bring tickets and original adult passports. 13:45–14:45 Collect passes and go to First Avenue at 46th Street for security and tour check-in. 14:45–15:45 CONFIRMED · UN Headquarters guided tour in Chinese. 15:45–16:10 Walk back and collect the car from the valet. No hotel stop. 16:10–18:45 Drive directly toward Washington via I-95. 18:45–19:15 Dinner and fuel in Newark, Delaware. 19:15–21:55 Continue to Washington and check in. Delay tomorrow’s start if needed for ten hours of rest.",
+     "rest": "21:55–08:30",
      "links": [
       {
-       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Castle Clinton National Monument New York → 801 First Avenue New York NY",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=801+First+Avenue+New+York+NY&waypoints=Castle+Clinton+National+Monument+New+York&travelmode=driving"
+       "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Staten Island Ferry Whitehall Terminal → 333 E 45th St New York NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&destination=333+E+45th+St+New+York+NY&travelmode=driving&waypoints=Staten+Island+Ferry+Whitehall+Terminal"
       },
       {
-       "label": "801 First Avenue New York NY → Newark Delaware → L Enfant Plaza Washington DC",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=801+First+Avenue+New+York+NY&destination=L+Enfant+Plaza+Washington+DC&waypoints=Newark+Delaware&travelmode=driving"
+       "label": "333 E 45th St New York NY → Newark Delaware → L Enfant Plaza Washington DC",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=L+Enfant+Plaza+Washington+DC&travelmode=driving&waypoints=Newark+Delaware"
       },
       {
-       "label": "Statue City Cruises official tickets",
-       "url": "https://www.cityexperiences.com/new-york/city-cruises/statue/"
+       "label": "Staten Island Ferry",
+       "url": "https://www.nyc.gov/html/dot/html/ferrybus/sif-traveler-info.shtml"
       },
       {
        "label": "UN · security registration and arrival",
        "url": "https://www.un.org/en/visitor-centre-new-york/page/arrival"
+      },
+      {
+       "label": "333 E 45th St New York NY → 801 First Avenue New York NY",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=333+E+45th+St+New+York+NY&destination=801+First+Avenue+New+York+NY&travelmode=walking"
+      },
+      {
+       "label": "SpotHero · 333 E 45th",
+       "url": "https://spothero.com/purchase/hourly?facility=3626&starts=2027-02-08T12%3A30%3A00&ends=2027-02-08T17%3A00%3A00&rid=118435"
+      },
+      {
+       "label": "310 E 48th · Chatham Garage",
+       "url": "https://www.wizardparking.com/facility/310-east-48th-street"
       }
      ],
      "tags": [
       "travel"
      ],
-     "transport": "Drive from the UN straight toward Washington. Allow 5h45 with a dinner stop in Newark, Delaware. Traffic and winter weather may add time.",
+     "transport": "Drive to The Battery, then Midtown East. Allow 5h45 from the garage to DC including dinner.",
      "activities": [
       {
-       "time": "07:15–08:30",
-       "text": "Check out with bags secured out of sight in the trunk. Keep passports with you. Drive to a public garage near The Battery."
+       "time": "08:30–09:00",
+       "text": "Breakfast and checkout. Lock bags out of sight in the trunk. Carry passports and valuables."
       },
       {
-       "time": "08:30–12:00",
-       "text": "Target the first Statue City Cruises security slot. Liberty Island grounds and a short museum visit only. Skip Ellis Island. Verify a ferry back to Manhattan by noon before boarding. If timing fails, stay at The Battery for a shore view."
+       "time": "09:00–09:45",
+       "text": "Drive to a public garage near The Battery and walk to Whitehall Terminal."
       },
       {
-       "time": "12:00–13:30",
-       "text": "Drive to a public garage near 801 First Avenue. Walk to UN check-in. Grab lunch if time allows."
+       "time": "09:45–11:30",
+       "text": "Free Staten Island Ferry round trip for Statue of Liberty views. Get off and reboard at St. George. If fog or delays threaten the noon return, stay ashore."
       },
       {
-       "time": "13:30–14:45",
-       "text": "UN Visitor Check-in Office by 13:45. Register everyone online in advance, including minors. Bring tickets and original adult passports. Cross to First Avenue at 46th Street for security."
+       "time": "11:30–12:00",
+       "text": "Charging Bull and Wall Street exterior photos if on time. Return to the car."
+      },
+      {
+       "time": "12:00–12:30",
+       "text": "Quick lunch. Leave earlier if traffic is heavy."
+      },
+      {
+       "time": "12:30–13:15",
+       "text": "Drive to 333 E 45th St · valet parking pending. Check Hertz vehicle eligibility. No midsize or large SUVs, minivans or Teslas. Backup at 310 E 48th St."
+      },
+      {
+       "time": "13:15–13:45",
+       "text": "Walk to 801 First Avenue at E 45th St. Check in by 13:45. Register all visitors online beforehand. Bring tickets and original adult passports."
+      },
+      {
+       "time": "13:45–14:45",
+       "text": "Collect passes and go to First Avenue at 46th Street for security and tour check-in."
       },
       {
        "time": "14:45–15:45",
-       "text": "CONFIRMED · UN Headquarters guided tour in Chinese. Allow about one hour."
+       "text": "CONFIRMED · UN Headquarters guided tour in Chinese."
       },
       {
-       "time": "15:45–16:00",
-       "text": "Walk directly back to the garage near the UN. Luggage is already in the car."
+       "time": "15:45–16:10",
+       "text": "Walk back and collect the car from the valet. No hotel stop."
       },
       {
-       "time": "16:00–18:45",
-       "text": "Drive south on I-95. Allow extra time to leave Manhattan. Stop earlier in New Jersey if congestion delays dinner."
+       "time": "16:10–18:45",
+       "text": "Drive directly toward Washington via I-95."
       },
       {
        "time": "18:45–19:15",
-       "text": "Dinner and fuel near Newark, Delaware."
+       "text": "Dinner and fuel in Newark, Delaware."
       },
       {
-       "time": "19:15–21:45",
-       "text": "Continue to Washington and check in. Confirm late arrival. If delayed, push back tomorrow’s start for ten hours of rest."
+       "time": "19:15–21:55",
+       "text": "Continue to Washington and check in. Delay tomorrow’s start if needed for ten hours of rest."
       }
      ],
-     "restWindow": "21:45–08:30",
+     "restWindow": "21:55–08:30",
      "hotel": {
       "city": "Washington, DC",
       "name": "National Mall / L’Enfant Plaza · family room with parking",

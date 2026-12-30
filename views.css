@@ -249,3 +249,5 @@ body[data-view=maps] .feature:has(.insidePark){position:static}
 .liberty-weather p{margin:5px 0;color:#294c67}
 .liberty-weather div{display:flex;flex-wrap:wrap;gap:0 18px}
 .liberty-weather a{display:inline-flex;align-items:center;min-height:44px;color:#005b9c;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+
+.ny-ticket-note{margin:6px 18px 12px;color:#36516d;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
