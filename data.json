@@ -5,7 +5,7 @@
    "code": "B",
    "title": "Balanced · New York & Washington, DC",
    "why": "Lunar New Year in New York, museums in Washington and campuses in the Northeast",
-   "route": "Los Angeles → Chicago / Evanston → Fair Oaks Farms → Notre Dame → Ann Arbor → Pittsburgh → New York City → Washington, DC → Ithaca · Cornell → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
+   "route": "Los Angeles → Chicago / Evanston → Fair Oaks Farms → Notre Dame → Ypsilanti → Ann Arbor → Pittsburgh → New York City → Washington, DC → Ithaca · Cornell → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
    "trade": "Early departures for Cornell and Dartmouth",
    "days": [
     {
@@ -376,13 +376,13 @@
      "day": 5,
      "date": "2027-02-03",
      "dateLabel": "Wed 03 Feb",
-     "title": "Fair Oaks Farms → Notre Dame → Ann Arbor",
-     "schedule": "07:30–08:50 CT Breakfast, check out and walk to Adventures admission. 09:00–09:25 CT Birthing Barn · observe a calf birth if in progress, otherwise visit the nursery. Included in admission. 09:25–09:40 CT Check in for the Dairy Farm Tour bus. 09:40–11:10 CT Dairy Farm Tour · target time, three seats pending. Rotary and robotic milking. 11:10–11:30 CT Pick up lunch. Revisit the nursery only if time allows. 11:30 CT → 14:30 ET Drive to Notre Dame. Move clocks ahead one hour. 14:30–15:00 ET Park and walk to the Eck Visitors Center. 15:00–16:30 ET Notre Dame private historical tour requested, time pending. If unavailable, walk to the Golden Dome, Basilica and Grotto. 16:30–20:30 ET Drive to Ann Arbor via Kalamazoo for dinner from 18:15 to 18:45.",
-     "rest": "21:00–07:00",
+     "title": "Fair Oaks Farms → Notre Dame → Ypsilanti",
+     "schedule": "07:30–08:50 CT Breakfast, check out and walk to Adventures admission. 09:00–09:25 CT Birthing Barn · observe a calf birth if in progress, otherwise visit the nursery. Included in admission. 09:25–09:40 CT Check in for the Dairy Farm Tour bus. 09:40–11:10 CT Dairy Farm Tour · target time, three seats pending. Rotary and robotic milking. 11:10–11:30 CT Pick up lunch. Revisit the nursery only if time allows. 11:30 CT → 14:30 ET Drive to Notre Dame. Move clocks ahead one hour. 14:30–15:00 ET Park and walk to the Eck Visitors Center. 15:00–16:30 ET Notre Dame private historical tour requested, time pending. If unavailable, walk to the Golden Dome, Basilica and Grotto. 16:30–20:45 ET Drive to Depot Town, Ypsilanti. Dinner in Kalamazoo 18:15–18:45. Use the Airbnb app for the final address. 20:45–21:15 ET Check in at the two-bedroom loft. Free parking. Check-in from 16:00. Confirm evening entry instructions before leaving the farm.",
+     "rest": "21:15–07:30",
      "links": [
       {
-       "label": "Fair Oaks Farms Indiana → Eck Visitors Center Notre Dame Indiana → Kalamazoo Mall Michigan → Ann Arbor Michigan",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fair+Oaks+Farms+Indiana&destination=Ann+Arbor+Michigan&travelmode=driving&waypoints=Eck+Visitors+Center+Notre+Dame+Indiana%7CKalamazoo+Mall+Michigan"
+       "label": "Fair Oaks Farms Indiana → Eck Visitors Center Notre Dame Indiana → Kalamazoo Mall Michigan → Depot Town Ypsilanti MI",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Fair+Oaks+Farms+Indiana&destination=Depot+Town+Ypsilanti+MI&travelmode=driving&waypoints=Eck+Visitors+Center+Notre+Dame+Indiana%7CKalamazoo+Mall+Michigan"
       },
       {
        "label": "Fair Oaks · 3 Feb tickets",
@@ -401,7 +401,7 @@
       "schools",
       "travel"
      ],
-     "transport": "Fair Oaks uses Central Time. Add one hour for Notre Dame and Michigan. Allow 2h to campus, then 4h to Ann Arbor including dinner.",
+     "transport": "Allow 2h from Fair Oaks to Notre Dame and move clocks forward one hour. Allow 4h15 to Ypsilanti including dinner.",
      "activities": [
       {
        "time": "07:30–08:50 CT",
@@ -436,16 +436,20 @@
        "text": "Notre Dame private historical tour requested, time pending. If unavailable, walk to the Golden Dome, Basilica and Grotto."
       },
       {
-       "time": "16:30–20:30 ET",
-       "text": "Drive to Ann Arbor via Kalamazoo for dinner from 18:15 to 18:45."
+       "time": "16:30–20:45 ET",
+       "text": "Drive to Depot Town, Ypsilanti. Dinner in Kalamazoo 18:15–18:45. Use the Airbnb app for the final address."
+      },
+      {
+       "time": "20:45–21:15 ET",
+       "text": "Check in at the two-bedroom loft. Free parking. Check-in from 16:00. Confirm evening entry instructions before leaving the farm."
       }
      ],
-     "restWindow": "21:00–07:00",
+     "restWindow": "21:15–07:30",
      "hotel": {
-      "name": "Ann Arbor · family room near campus",
-      "city": "Ann Arbor",
-      "url": "https://www.destinationannarbor.org/places-to-stay/",
-      "status": "Suggested · unbooked; new dates and three-person room need a fresh quote"
+      "name": "Airbnb · Depot Town loft, Ypsilanti",
+      "city": "Ypsilanti",
+      "status": "BOOKED · 3–4 Feb · 2 bedrooms · free parking",
+      "url": "https://www.airbnb.com/trips"
      },
      "pits": [
       {
@@ -464,10 +468,14 @@
      "day": 6,
      "date": "2027-02-04",
      "dateLabel": "Thu 04 Feb",
-     "title": "Michigan → Pittsburgh · Carnegie Mellon",
-     "schedule": "09:00–11:00 University of Michigan tour if confirmed. 11:00–11:30 Early lunch and collect car. 11:30–15:00 Drive to Boardman with a 30-minute refreshment stop there. 15:00–17:15 Continue to Pittsburgh and park near CMU. 17:15–18:00 Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy. 18:00–20:00 Check in near campus and have dinner on Forbes Avenue.",
+     "title": "Ypsilanti → Ann Arbor → Pittsburgh",
+     "schedule": "07:30–08:00 Check out before campus. Airbnb checkout deadline 11:00. Take luggage. 08:00–09:00 Depot Town to Michigan Union via Packard St. Google Maps estimates 18–40 min plus parking and walking. 09:00–11:00 Self-guided University of Michigan walk from Michigan Union to the Law Quad and Diag. No guided tour booked. 11:00–11:30 Early lunch and collect car. 11:30–15:00 Drive to Boardman with a 30-minute refreshment stop there. 15:00–17:15 Continue to Pittsburgh and park near CMU. 17:15–18:00 Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy. 18:00–20:00 Check in near campus and have dinner on Forbes Avenue.",
      "rest": "20:45–06:45",
      "links": [
+      {
+       "label": "Depot Town Ypsilanti MI → Michigan Union Ann Arbor MI",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Depot+Town+Ypsilanti+MI&destination=Michigan+Union+Ann+Arbor+MI&travelmode=driving"
+      },
       {
        "label": "University of Michigan Ann Arbor → Boardman OH → Carnegie Mellon University 5000 Forbes Ave Pittsburgh PA",
        "url": "https://www.google.com/maps/dir/?api=1&origin=University+of+Michigan+Ann+Arbor&destination=Carnegie+Mellon+University+5000+Forbes+Ave+Pittsburgh+PA&travelmode=driving&waypoints=Boardman+OH"
@@ -485,11 +493,19 @@
       "schools",
       "travel"
      ],
-     "transport": "About 4h35 behind the wheel. Shorten the campus walk if delayed.",
+     "transport": "Allow an hour to drive and park at Michigan. Leave Ann Arbor by 11:30 for Pittsburgh.",
      "activities": [
       {
+       "time": "07:30–08:00",
+       "text": "Check out before campus. Airbnb checkout deadline 11:00. Take luggage."
+      },
+      {
+       "time": "08:00–09:00",
+       "text": "Depot Town to Michigan Union via Packard St. Google Maps estimates 18–40 min plus parking and walking."
+      },
+      {
        "time": "09:00–11:00",
-       "text": "University of Michigan tour if confirmed."
+       "text": "Self-guided University of Michigan walk from Michigan Union to the Law Quad and Diag. No guided tour booked."
       },
       {
        "time": "11:00–11:30",

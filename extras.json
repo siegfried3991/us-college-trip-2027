@@ -178,7 +178,7 @@
     {
      "id": "michigan",
      "day": 6,
-     "kind": "target"
+     "kind": "self"
     },
     {
      "id": "cmu",
@@ -258,8 +258,8 @@
     },
     {
      "key": "Ann Arbor",
-     "label": "Ann Arbor",
-     "zhLabel": "Ann Arbor",
+     "label": "Ypsilanti / Ann Arbor",
+     "zhLabel": "伊普西兰蒂 / 安娜堡",
      "coords": [
       -83.74,
       42.28
