@@ -218,8 +218,8 @@
     },
     {
      "key": "Chicago",
-     "label": "Chicago / Evanston",
-     "zhLabel": "芝加哥／Evanston",
+     "label": "Chicago / Oak Park / Evanston",
+     "zhLabel": "芝加哥／Oak Park／Evanston",
      "coords": [
       -87.67,
       42.05
@@ -235,7 +235,7 @@
       -87.27,
       41.01
      ],
-     "days": "D4–5",
+     "days": "D5",
      "mode": "drive"
     },
     {

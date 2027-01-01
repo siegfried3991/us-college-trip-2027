@@ -4,9 +4,9 @@ const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
 ['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Hyatt LAX · 5959 W Century Blvd|前往凯悦酒店 · 5959 W Century Blvd'],
 ['07:00 Hyatt → Mickey & Friends · 30–45 min|凯悦酒店 → 迪士尼停车楼 · 30–45分钟','07:45 Parking, security and tram|停车、安检、乘接驳车','08:45 Target park entry · check hours|预计入园 · 核实开园时间','16:15 Walk or take tram to car|离园返回停车楼','16:45 Drive to Hyatt · 35–60 min|开车返回凯悦酒店 · 35–60分钟'],
-['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','16:30 Fair Oaks ticket reminder · once parked|停车后购买农场门票','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
-['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Drive to Fair Oaks · arrive 20:00 CT|开车去 Fair Oaks，20:00 抵达'],
-['09:00 CT · Birthing Barn and nursery|中部时间 · 产犊牛舍和幼犊护理区','09:40 CT · Dairy Farm Tour pending|中部时间 · 奶牛场导览待订','11:30 CT · Drive to Notre Dame, clocks +1h|中部时间 · 开车去圣母大学，拨快一小时','14:30 ET · Eck Visitors Center|东部时间 · Eck 游客中心','15:00 ET · Private tour requested, pending|东部时间 · 私人导览已申请，待确认','18:15 ET · Kalamazoo dinner|东部时间 · Kalamazoo 晚餐','20:45 ET · Depot Town loft, Ypsilanti · free parking|东部时间 · 伊普西兰蒂 Depot Town 阁楼，免费停车'],
+['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','16:30 Oak Park check-in · buy Fair Oaks tickets|入住 Oak Park 民宿，停车后购买农场门票','19:00 ★ Must visit · Bavette’s Bar & Boeuf · 5 guests · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · 五人桌待订'],
+['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Return to Oak Park · second night|返回 Oak Park 民宿，连住第二晚'],
+['06:00 CT · Check out of Oak Park and drive to Fair Oaks|中部时间 · 从 Oak Park 退房，开车去农场','09:00 CT · Birthing Barn and nursery|中部时间 · 产犊牛舍和幼犊护理区','09:40 CT · Dairy Farm Tour pending|中部时间 · 奶牛场导览待订','11:30 CT · Drive to Notre Dame, clocks +1h|中部时间 · 开车去圣母大学，拨快一小时','14:30 ET · Eck Visitors Center|东部时间 · Eck 游客中心','15:00 ET · Private tour requested, pending|东部时间 · 私人导览已申请，待确认','18:15 ET · Kalamazoo dinner|东部时间 · Kalamazoo 晚餐','20:45 ET · Depot Town loft, Ypsilanti · free parking|东部时间 · 伊普西兰蒂 Depot Town 阁楼，免费停车'],
 ["08:00 Check out and drive to Michigan Union · 18–40 min|退房去 Michigan Union · 18–40分钟","09:00 Michigan self-guided walk|密歇根大学自行参观","11:30 Leave for Pittsburgh|开车去匹兹堡", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
 ["09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
 ["09:40 9/11 Memorial & Oculus|9/11 纪念广场和 Oculus", "10:45 Chinatown festival · timing pending|唐人街贺岁 · 时间待定", "12:30 Dim sum · Little Italy|饮茶及小意大利", "15:00 DUMBO · Brooklyn Bridge Park|DUMBO 和布鲁克林大桥公园", "16:00 Early dinner|晚餐", "17:15 Barclays Center entry|进入 Barclays Center", "18:00 Nets vs Wizards · tickets pending|篮网对奇才 · 待购票"],
@@ -35,7 +35,7 @@ function layoutTrip(){
   const state=hotelState(d);
   if(!state)return '';
   const ok=state==='reserved';
-  return '<span class="roomBadge '+state+'"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="'+(ok?'M6 10l3 3 5-6':'M10 5.5V10l3 2')+'"/></svg>'+ (ok?d.day===5?L('Airbnb booked','Airbnb 已预订'):L('Hotel booked','酒店已预订'):L('Hotel unbooked','酒店待预订'))+'</span>';
+  return '<span class="roomBadge '+state+'"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="'+(ok?'M6 10l3 3 5-6':'M10 5.5V10l3 2')+'"/></svg>'+ (ok?[3,4,5].includes(d.day)?L('Airbnb booked','Airbnb 已预订'):L('Hotel booked','酒店已预订'):L('Hotel unbooked','酒店待预订'))+'</span>';
  };
  all.forEach((el,n)=>{
   const d=base[n],badge=hotelBadge(d);
@@ -318,6 +318,9 @@ function layoutTrip(){
  for(const [i,title] of [[1,L('Dartmouth → St. Paul’s → Hilton','达特茅斯 → 圣保罗中学 → 希尔顿')],[3,L('St. Paul’s · Lot A','圣保罗中学 · A 区停车')],[4,L('Admissions · no appointment booked','招生办 · 未预约')]]){
  const link=document.createElement('a');link.className='venueProfile';link.href=d.links[i].url;link.target='_blank';link.rel='noopener';link.textContent=title+' ↗';post.append(link);}
  }
+ if(n===3||n===4){
+ const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Oak Park Airbnb booked · 1–3 Feb · two-car garage. Check in from 16:00. Leave at 06:00 on 3 Feb, checkout by 11:00. Maps use the town only. Open Airbnb for the exact address.','Oak Park 民宿已订 · 2月1–3日 · 双车位车库。16:00 起入住，3日计划06:00离开，最迟11:00退房。地图只标城镇，请在 Airbnb 查看具体地址。');post.append(note);
+ }
  if(n===5){
  const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Airbnb booked · 3–4 Feb · 2 bedrooms and free parking. Check in from 16:00, out by 11:00. Use Airbnb for the exact address and evening entry instructions.','Airbnb 已订 · 2月3–4日 · 两卧室，免费停车。16:00 起入住，次日 11:00 前退房。详细地址及晚间入住指引请查看 Airbnb。');post.append(note);
  }
@@ -360,8 +363,8 @@ function layoutTrip(){
  }
  if(n===3||n===4){
   const dining=document.createElement('a');dining.className='venueProfile';dining.target='_blank';dining.rel='noopener';
-  dining.href=n===3?'https://resy.com/cities/chicago-il/venues/bavettes-bar-and-boeuf?date=2027-02-01&seats=3':'https://www.asadorbastian.com/location/asador-bastian/';
-  dining.textContent=n===3?L('Bavette’s · Resy for 3 ↗','Bavette’s · Resy 三人桌 ↗'):L('Asador Bastian · Walk-in details ↗','Asador Bastian · 营业时间及地址 ↗');post.append(dining);
+  dining.href=n===3?'https://resy.com/cities/chicago-il/venues/bavettes-bar-and-boeuf?date=2027-02-01&seats=5':'https://www.asadorbastian.com/location/asador-bastian/';
+  dining.textContent=n===3?L('Bavette’s · Resy for 5 ↗','Bavette’s · Resy 五人桌 ↗'):L('Asador Bastian · Walk-in details ↗','Asador Bastian · 营业时间及地址 ↗');post.append(dining);
  }
  const times=document.createElement('ol');times.className='mini-times';
  const lines=[...highlights[n]];

@@ -221,7 +221,7 @@
      "date": "2027-02-01",
      "dateLabel": "Mon 01 Feb",
      "title": "Los Angeles → Chicago · Bavette’s Bar & Boeuf",
-     "schedule": "04:30–05:00 PST Check out of Hyatt at 5959 W Century Blvd. Drive to Hertz using the return location on the rental agreement. Plan breakfast at LAX. 05:00–05:45 PST Return the car and transfer to the Delta check-in area at LAX. 05:45–07:50 PST Bag drop, security and breakfast. 07:50 PST → ~14:00 CST Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase. 14:00–18:15 CST Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner. 18:30–20:00 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:00–21:15 CST Drive to Graduate Evanston and check in. Allow 45–60 min on the road.",
+     "schedule": "04:30–05:00 PST Check out of Hyatt at 5959 W Century Blvd. Drive to Hertz using the return location on the rental agreement. Plan breakfast at LAX. 05:00–05:45 PST Return the car and transfer to the Delta check-in area at LAX. 05:45–07:50 PST Bag drop, security and breakfast. 07:50 PST → ~14:00 CST Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase. 14:00–16:30 CT Collect bags and Hertz car, then drive to Oak Park. Allow 90 min for pickup and 60 min for the drive. 16:30–17:15 CT Check in at the Airbnb from 16:00. Use Airbnb Trips for the address and garage instructions. Buy farm tickets once parked. 17:15–19:00 CT Drive to River North and park near Bavette’s. Leave earlier for an earlier reservation. 19:00–20:15 CST ★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Dinner with two friends · 19:00 preferred, 18:15–18:45 backup · Resy table for five pending (US$12.50 total booking fee). Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong. 20:15–21:15 CT Return to Oak Park by car. Allow an hour including parking.",
      "rest": "21:15–07:15",
      "links": [
       {
@@ -229,8 +229,8 @@
        "url": "https://www.google.com/maps/dir/?api=1&origin=5959+W+Century+Blvd+Los+Angeles+CA+90045&destination=Hertz+Car+Rental+Return+Los+Angeles+International+Airport&travelmode=driving"
       },
       {
-       "label": "Chicago O Hare International Airport → Bavettes Bar and Boeuf 218 W Kinzie St Chicago → Graduate Evanston Illinois",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Graduate+Evanston+Illinois&waypoints=Bavettes+Bar+and+Boeuf+218+W+Kinzie+St+Chicago&travelmode=driving"
+       "label": "Chicago O Hare International Airport → Oak Park IL → Bavettes Bar and Boeuf 218 W Kinzie St Chicago → Oak Park IL",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Chicago+O+Hare+International+Airport&destination=Oak+Park+IL&travelmode=driving&waypoints=Oak+Park+IL%7CBavettes+Bar+and+Boeuf+218+W+Kinzie+St+Chicago"
       },
       {
        "label": "Fair Oaks · 3 Feb tickets",
@@ -240,7 +240,7 @@
      "tags": [
       "travel"
      ],
-     "transport": "Delta DL967 · LAX 07:50 → ORD around 14:00 · booking pending. Hertz → Bavette’s → Evanston.",
+     "transport": "Delta DL967 pending · LAX 07:50 → ORD ~14:00. Hertz → Oak Park → River North → Oak Park.",
      "activities": [
       {
        "time": "04:30–05:00 PST",
@@ -259,24 +259,32 @@
        "text": "Delta DL967 nonstop to Chicago O’Hare. Preferred flight, booking pending. Verify arrival time at purchase."
       },
       {
-       "time": "14:00–18:15 CST",
-       "text": "Allow 90 min for bags and Hertz pickup, then 60–90 min to drive and park in River North. If on time, walk along the Chicago River near the Merchandise Mart before dinner."
+       "time": "14:00–16:30 CT",
+       "text": "Collect bags and Hertz car, then drive to Oak Park. Allow 90 min for pickup and 60 min for the drive."
       },
       {
-       "time": "18:30–20:00 CST",
-       "text": "★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Resy table for three pending. Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong."
+       "time": "16:30–17:15 CT",
+       "text": "Check in at the Airbnb from 16:00. Use Airbnb Trips for the address and garage instructions. Buy farm tickets once parked."
       },
       {
-       "time": "20:00–21:15 CST",
-       "text": "Drive to Graduate Evanston and check in. Allow 45–60 min on the road."
+       "time": "17:15–19:00 CT",
+       "text": "Drive to River North and park near Bavette’s. Leave earlier for an earlier reservation."
+      },
+      {
+       "time": "19:00–20:15 CST",
+       "text": "★ Must visit · Bavette’s Bar & Boeuf, 218 W Kinzie St. Dinner with two friends · 19:00 preferred, 18:15–18:45 backup · Resy table for five pending (US$12.50 total booking fee). Booking opens 11 Jan at 09:00 Chicago / 23:00 Hong Kong."
+      },
+      {
+       "time": "20:15–21:15 CT",
+       "text": "Return to Oak Park by car. Allow an hour including parking."
       }
      ],
      "restWindow": "21:15–07:15",
      "hotel": {
-      "name": "Graduate Evanston",
-      "city": "Evanston",
-      "url": "https://www.hilton.com/en/hotels/ordgegu-graduate-evanston/",
-      "status": "Suggested"
+      "name": "Airbnb · Oak Park",
+      "city": "Oak Park",
+      "status": "BOOKED · 1–3 Feb · 2 nights · two-car garage",
+      "url": "https://www.airbnb.com/trips"
      },
      "pits": [],
      "practical": [
@@ -290,13 +298,13 @@
      "day": 4,
      "date": "2027-02-02",
      "dateLabel": "Tue 02 Feb",
-     "title": "UChicago → Northwestern → Asador Bastian → Fair Oaks",
-     "schedule": "07:15–08:45 Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–13:00 Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in. 13:00–14:30 Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting. 14:30–15:45 Drive to River North, park and queue outside Asador Bastian. 16:00–18:00 ★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest. 18:00–20:00 CT Drive to Fair Oaks Farms and check in. Hotel unbooked.",
-     "rest": "20:30–07:30",
+     "title": "UChicago → Northwestern → Asador Bastian → Oak Park",
+     "schedule": "07:15–08:45 CT Leave Oak Park for Rosenwald Hall. Allow 90 min for driving, parking and check-in. 09:00–11:00 REGISTERED: UChicago admissions information session (about 45min) and student-led campus tour (60–70min; allow about two hours overall), 2 February at 09:00. Confirmation email verified on 5 December 2026. Meet at Rosenwald Hall, 1101 E 58th St. Follow the confirmation email for arrival instructions. 11:00–13:00 Grab lunch and drive to Northwestern. Allow 90–105 min for traffic, parking and check-in. 13:00–14:30 Northwestern and Medill · seek an earlier guided slot. If unavailable, walk campus independently and request a student meeting. 14:30–15:45 Drive to River North, park and queue outside Asador Bastian. 16:00–18:00 ★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest. 18:00–19:30 CT Drive back to Oak Park and pack for the early farm departure.",
+     "rest": "19:30–06:00",
      "links": [
       {
-       "label": "Graduate Evanston Illinois → University of Chicago Admissions → Northwestern University Evanston → Asador Bastian 214 West Erie Street Chicago → Fairfield by Marriott Fair Oaks Farms Indiana",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Graduate+Evanston+Illinois&destination=Fairfield+by+Marriott+Fair+Oaks+Farms+Indiana&travelmode=driving&waypoints=University+of+Chicago+Admissions%7CNorthwestern+University+Evanston%7CAsador+Bastian+214+West+Erie+Street+Chicago"
+       "label": "Oak Park IL → Rosenwald Hall University of Chicago → Northwestern University Evanston → Asador Bastian 214 West Erie Street Chicago → Oak Park IL",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Oak+Park+IL&destination=Oak+Park+IL&travelmode=driving&waypoints=Rosenwald+Hall+University+of+Chicago%7CNorthwestern+University+Evanston%7CAsador+Bastian+214+West+Erie+Street+Chicago"
       },
       {
        "label": "UChicago official tour registration",
@@ -310,11 +318,11 @@
      "tags": [
       "schools"
      ],
-     "transport": "Check out before UChicago. After dinner drive south to Fair Oaks, about 2 hours.",
+     "transport": "Drive from Oak Park to Hyde Park. Return to the same Airbnb after dinner.",
      "activities": [
       {
-       "time": "07:15–08:45",
-       "text": "Drive to Hyde Park, park and check in at Rosenwald Hall. Bring breakfast."
+       "time": "07:15–08:45 CT",
+       "text": "Leave Oak Park for Rosenwald Hall. Allow 90 min for driving, parking and check-in."
       },
       {
        "time": "09:00–11:00",
@@ -337,16 +345,16 @@
        "text": "★ Must visit · Asador Bastian, 214 W Erie St. Walk in at opening for a Bar Room table. Confirm under-18 access first. Upstairs requires reservations. The 20:00 alternative conflicts with overnight rest."
       },
       {
-       "time": "18:00–20:00 CT",
-       "text": "Drive to Fair Oaks Farms and check in. Hotel unbooked."
+       "time": "18:00–19:30 CT",
+       "text": "Drive back to Oak Park and pack for the early farm departure."
       }
      ],
-     "restWindow": "20:30–07:30",
+     "restWindow": "19:30–06:00",
      "hotel": {
-      "name": "Fairfield by Marriott Fair Oaks Farms",
-      "city": "Fair Oaks, IN",
-      "status": "Suggested",
-      "url": "https://fofarms.com/Activities/"
+      "name": "Airbnb · Oak Park",
+      "city": "Oak Park",
+      "status": "BOOKED · 1–3 Feb · 2 nights · two-car garage",
+      "url": "https://www.airbnb.com/trips"
      },
      "pits": [],
      "practical": [
@@ -376,13 +384,13 @@
      "day": 5,
      "date": "2027-02-03",
      "dateLabel": "Wed 03 Feb",
-     "title": "Fair Oaks Farms → Notre Dame → Ypsilanti",
-     "schedule": "07:30–08:50 CT Breakfast, check out and walk to Adventures admission. 09:00–09:25 CT Birthing Barn · observe a calf birth if in progress, otherwise visit the nursery. Included in admission. 09:25–09:40 CT Check in for the Dairy Farm Tour bus. 09:40–11:10 CT Dairy Farm Tour · target time, three seats pending. Rotary and robotic milking. 11:10–11:30 CT Pick up lunch. Revisit the nursery only if time allows. 11:30 CT → 14:30 ET Drive to Notre Dame. Move clocks ahead one hour. 14:30–15:00 ET Park and walk to the Eck Visitors Center. 15:00–16:30 ET Notre Dame private historical tour requested, time pending. If unavailable, walk to the Golden Dome, Basilica and Grotto. 16:30–20:45 ET Drive to Depot Town, Ypsilanti. Dinner in Kalamazoo 18:15–18:45. Use the Airbnb app for the final address. 20:45–21:15 ET Check in at the two-bedroom loft. Free parking. Check-in from 16:00. Confirm evening entry instructions before leaving the farm.",
+     "title": "Oak Park → Fair Oaks Farms → Notre Dame → Ypsilanti",
+     "schedule": "06:00–08:30 CT Check out early (deadline 11:00). Take breakfast and drive to Fair Oaks Farms. Allow 2½ hours for winter traffic. 08:30–09:00 CT Park and walk to Adventures admission. If delayed, prioritize the dairy tour check-in. 09:00–09:25 CT Birthing Barn · observe a calf birth if in progress, otherwise visit the nursery. Included in admission. 09:25–09:40 CT Check in for the Dairy Farm Tour bus. 09:40–11:10 CT Dairy Farm Tour · target time, three seats pending. Rotary and robotic milking. 11:10–11:30 CT Pick up lunch. Revisit the nursery only if time allows. 11:30 CT → 14:30 ET Drive to Notre Dame. Move clocks ahead one hour. 14:30–15:00 ET Park and walk to the Eck Visitors Center. 15:00–16:30 ET Notre Dame private historical tour requested, time pending. If unavailable, walk to the Golden Dome, Basilica and Grotto. 16:30–20:45 ET Drive to Depot Town, Ypsilanti. Dinner in Kalamazoo 18:15–18:45. Use the Airbnb app for the final address. 20:45–21:15 ET Check in at the two-bedroom loft. Free parking. Check-in from 16:00. Confirm evening entry instructions before leaving the farm.",
      "rest": "21:15–07:30",
      "links": [
       {
-       "label": "Fair Oaks Farms Indiana → Eck Visitors Center Notre Dame Indiana → Kalamazoo Mall Michigan → Depot Town Ypsilanti MI",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Fair+Oaks+Farms+Indiana&destination=Depot+Town+Ypsilanti+MI&travelmode=driving&waypoints=Eck+Visitors+Center+Notre+Dame+Indiana%7CKalamazoo+Mall+Michigan"
+       "label": "Oak Park IL → Fair Oaks Farms Indiana → Eck Visitors Center Notre Dame Indiana → Kalamazoo Mall Michigan → Depot Town Ypsilanti MI",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Oak+Park+IL&destination=Depot+Town+Ypsilanti+MI&travelmode=driving&waypoints=Fair+Oaks+Farms+Indiana%7CEck+Visitors+Center+Notre+Dame+Indiana%7CKalamazoo+Mall+Michigan"
       },
       {
        "label": "Fair Oaks · 3 Feb tickets",
@@ -401,11 +409,15 @@
       "schools",
       "travel"
      ],
-     "transport": "Allow 2h from Fair Oaks to Notre Dame and move clocks forward one hour. Allow 4h15 to Ypsilanti including dinner.",
+     "transport": "Allow 2h30 to Fair Oaks, then 2h to Notre Dame. Set clocks forward one hour. Allow 4h15 to Ypsilanti including dinner.",
      "activities": [
       {
-       "time": "07:30–08:50 CT",
-       "text": "Breakfast, check out and walk to Adventures admission."
+       "time": "06:00–08:30 CT",
+       "text": "Check out early (deadline 11:00). Take breakfast and drive to Fair Oaks Farms. Allow 2½ hours for winter traffic."
+      },
+      {
+       "time": "08:30–09:00 CT",
+       "text": "Park and walk to Adventures admission. If delayed, prioritize the dairy tour check-in."
       },
       {
        "time": "09:00–09:25 CT",
