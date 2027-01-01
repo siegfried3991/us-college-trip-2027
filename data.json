@@ -5,7 +5,7 @@
    "code": "B",
    "title": "Balanced · New York & Washington, DC",
    "why": "Lunar New Year in New York, museums in Washington and campuses in the Northeast",
-   "route": "Los Angeles → Chicago / Evanston → Fair Oaks Farms → Notre Dame → Ypsilanti → Ann Arbor → Pittsburgh → New York City → Washington, DC → Ithaca · Cornell → Hanover · Dartmouth → Boston / Wellesley · Hilton Logan",
+   "route": "Los Angeles → Chicago / Evanston → Fair Oaks Farms → Notre Dame → Ypsilanti → Ann Arbor → Pittsburgh → New York City → Washington, DC → Ithaca · Cornell → Hanover · Dartmouth → Concord · St. Paul’s School → Boston · Hilton Logan",
    "trade": "Early departures for Cornell and Dartmouth",
    "days": [
     {
@@ -1118,8 +1118,8 @@
      "day": 13,
      "date": "2027-02-11",
      "dateLabel": "Thu 11 Feb",
-     "title": "Ithaca → Dartmouth → Boston",
-     "schedule": "06:15–08:35 Leave Ithaca and stop for breakfast in Oneonta. 08:35–11:30 Drive through eastern New York into Vermont. Break for fuel and an early lunch in Bennington. 11:30–13:45 Continue to Hanover. Park and check in for the campus visit. 14:00–16:00 Target Dartmouth guided visit and alumni chat. Unconfirmed. Keep a short campus walk as backup. 16:00–20:00 Drive to Hilton Boston Logan Airport, check in and have dinner.",
+     "title": "Ithaca → Dartmouth → St. Paul’s School → Boston",
+     "schedule": "06:15–08:35 Leave Ithaca and stop for breakfast in Oneonta. 08:35–11:30 Drive through eastern New York into Vermont. Break for fuel and an early lunch in Bennington. 11:30–13:15 Drive to Hanover and park. Check road conditions at lunch. 13:15–14:30 Dartmouth College · self-guided walk around the Green and Baker-Berry Library exterior. Meet the school alumnus here if arranged. No guided tour booked. 14:30–15:45 Drive I-89 south to Concord. Allow 60 minutes plus 15 minutes for parking at Lot A, 16 Dunbarton Road. 15:45–16:45 St. Paul’s School · start at Fleischner Family Admissions Center. Ask which paths visitors can use. Walk the grounds if permitted. No interview or formal tour confirmed. 16:45–19:00 Drive to Hilton Boston Logan Airport via I-93. Allow extra time for evening traffic. 19:00–20:30 Check in at the booked Hilton and have dinner nearby.",
      "rest": "21:30–07:30",
      "links": [
       {
@@ -1127,19 +1127,27 @@
        "url": "https://www.google.com/maps/dir/?api=1&origin=Ithaca+NY&destination=Dartmouth+College+Hanover+NH&travelmode=driving&waypoints=Oneonta+NY%7CBennington+VT"
       },
       {
-       "label": "Dartmouth College Hanover → Hilton Boston Logan Airport",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Dartmouth+College+Hanover&destination=Hilton+Boston+Logan+Airport&travelmode=driving"
+       "label": "Dartmouth College Hanover NH → 16 Dunbarton Road Concord NH → Hilton Boston Logan Airport",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Dartmouth+College+Hanover+NH&destination=Hilton+Boston+Logan+Airport&travelmode=driving&waypoints=16+Dunbarton+Road+Concord+NH"
       },
       {
-       "label": "Dartmouth official visits",
-       "url": "https://admissions.dartmouth.edu/visit"
+       "label": "Dartmouth College",
+       "url": "https://admissions.dartmouth.edu/visit-dartmouth"
+      },
+      {
+       "label": "St. Paul’s School · Lot A",
+       "url": "https://www.sps.edu/about/visitors"
+      },
+      {
+       "label": "St. Paul’s School · Admissions",
+       "url": "https://www.sps.edu/admissions"
       }
      ],
      "tags": [
       "schools",
       "travel"
      ],
-     "transport": "Longest day. Drive about 5h35 to Hanover plus stops, then 2h10 to Logan before traffic. Shorten Dartmouth if delayed and leave by 16:00.",
+     "transport": "Google Maps base driving time about 7h40. With winter buffers, leave Hanover by 14:30. If delayed, shorten the walks and call ahead before visiting St. Paul’s.",
      "activities": [
       {
        "time": "06:15–08:35",
@@ -1150,16 +1158,28 @@
        "text": "Drive through eastern New York into Vermont. Break for fuel and an early lunch in Bennington."
       },
       {
-       "time": "11:30–13:45",
-       "text": "Continue to Hanover. Park and check in for the campus visit."
+       "time": "11:30–13:15",
+       "text": "Drive to Hanover and park. Check road conditions at lunch."
       },
       {
-       "time": "14:00–16:00",
-       "text": "Target Dartmouth guided visit and alumni chat. Unconfirmed. Keep a short campus walk as backup."
+       "time": "13:15–14:30",
+       "text": "Dartmouth College · self-guided walk around the Green and Baker-Berry Library exterior. Meet the school alumnus here if arranged. No guided tour booked."
       },
       {
-       "time": "16:00–20:00",
-       "text": "Drive to Hilton Boston Logan Airport, check in and have dinner."
+       "time": "14:30–15:45",
+       "text": "Drive I-89 south to Concord. Allow 60 minutes plus 15 minutes for parking at Lot A, 16 Dunbarton Road."
+      },
+      {
+       "time": "15:45–16:45",
+       "text": "St. Paul’s School · start at Fleischner Family Admissions Center. Ask which paths visitors can use. Walk the grounds if permitted. No interview or formal tour confirmed."
+      },
+      {
+       "time": "16:45–19:00",
+       "text": "Drive to Hilton Boston Logan Airport via I-93. Allow extra time for evening traffic."
+      },
+      {
+       "time": "19:00–20:30",
+       "text": "Check in at the booked Hilton and have dinner nearby."
       }
      ],
      "restWindow": "21:30–07:30",
@@ -1179,23 +1199,24 @@
        "time": "11:00–11:30"
       }
      ],
-     "practical": []
+     "practical": [
+      {
+       "label": "Before visiting",
+       "text": "Call Admissions at +1 603-229-4700 to check afternoon access. A formal tour and interview require an inquiry and Gateway Part 1."
+      }
+     ]
     },
     {
      "day": 14,
      "date": "2027-02-12",
      "dateLabel": "Fri 12 Feb",
-     "title": "Wellesley + Boston University → Hertz return",
-     "schedule": "08:00–09:30 Drive from the Hilton to Wellesley and complete tour check-in. 09:30–11:30 Conditional Wellesley guided campus tour / admissions introduction. 11:30–13:00 Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
+     "title": "Boston Common → Boston University → Hertz return",
+     "schedule": "08:00–09:15 Breakfast at leisure near the Hilton. 09:15–10:00 Drive to Boston Common Garage. 10:00–11:00 Optional walk through Boston Common to the Public Garden. Skip if icy. 11:00–12:00 Drive to Boston University and park. 12:00–13:30 Lunch near campus. Check in at 233 Bay State Road by 13:00. 13:00–13:30 BU parking, visitor-center check-in and buffer before the registered information session. 13:30–15:30 REGISTERED: Boston University information session and campus tour, 12 February 13:30–15:30. Confirmation email verified on 5 December 2026. Meet at Leventhal Center, 233 Bay State Road. Explore biochemistry, pre-health and pharmaceutical-related pathways; follow the confirmation email for arrival instructions. 15:30–17:00 Early dinner near BU / Allston; no additional Boston sightseeing assumed. 17:00–18:30 Drive to Logan, refuel and return the Hertz car by 18:30. 18:30–19:30 Request Hilton’s rental-car-centre shuttle and return to the booked hotel.",
      "rest": "20:30–06:30",
      "links": [
       {
-       "label": "Hilton Boston Logan Airport → Wellesley College → Boston University → Hertz Boston Logan Airport Rental Car Center",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport&destination=Hertz+Boston+Logan+Airport+Rental+Car+Center&travelmode=driving&waypoints=Wellesley+College%7CBoston+University"
-      },
-      {
-       "label": "Wellesley official visits",
-       "url": "https://www.wellesley.edu/admission-aid/visit"
+       "label": "Hilton Boston Logan Airport → Boston Common Garage Boston MA → 233 Bay State Road Boston MA → Hertz Boston Logan Airport Rental Car Center",
+       "url": "https://www.google.com/maps/dir/?api=1&origin=Hilton+Boston+Logan+Airport&destination=Hertz+Boston+Logan+Airport+Rental+Car+Center&travelmode=driving&waypoints=Boston+Common+Garage+Boston+MA%7C233+Bay+State+Road+Boston+MA"
       },
       {
        "label": "BU official visits",
@@ -1209,16 +1230,24 @@
      "transport": "Keep the car through the Boston campus day. Return at BOS Hertz 12 February 18:30; free Hilton shuttle back, subject to hotel arrangement.",
      "activities": [
       {
-       "time": "08:00–09:30",
-       "text": "Drive from the Hilton to Wellesley and complete tour check-in."
+       "time": "08:00–09:15",
+       "text": "Breakfast at leisure near the Hilton."
       },
       {
-       "time": "09:30–11:30",
-       "text": "Conditional Wellesley guided campus tour / admissions introduction."
+       "time": "09:15–10:00",
+       "text": "Drive to Boston Common Garage."
       },
       {
-       "time": "11:30–13:00",
-       "text": "Quick warm lunch and drive to BU; allow 45–75 minutes for the transfer. Reach the visitor center by 13:00–13:10, 20–30 minutes before the confirmed session."
+       "time": "10:00–11:00",
+       "text": "Optional walk through Boston Common to the Public Garden. Skip if icy."
+      },
+      {
+       "time": "11:00–12:00",
+       "text": "Drive to Boston University and park."
+      },
+      {
+       "time": "12:00–13:30",
+       "text": "Lunch near campus. Check in at 233 Bay State Road by 13:00."
       },
       {
        "time": "13:00–13:30",
@@ -1249,12 +1278,7 @@
       "status": "BOOKED via Trip.com: 11–13 Feb, one room / two nights, two queen beds, maximum three guests. No meals included. Hotel check-in after 16:00. Total HK$3,911.73 including taxes; debit scheduled for 7 Feb 2027, not recorded as paid. Free cancellation before 9 Feb 23:59 hotel local time."
      },
      "pits": [],
-     "practical": [
-      {
-       "label": "Booking / timing",
-       "text": "BU: REGISTERED for 12 February 13:30–15:30, as confirmed by the family on 5 December. Wellesley remains unregistered: its official page says the spring 2027 visit schedule will be posted on 11 December 2026. Keep a compatible morning slot; self-guided visits do not fulfil the guided-tour goal."
-      }
-     ]
+     "practical": []
     },
     {
      "day": 15,
@@ -1341,7 +1365,7 @@
      "pits": []
     }
    ],
-   "lac": "Wellesley",
+   "lac": null,
    "domesticFlights": 1
   }
  ],
@@ -1425,11 +1449,6 @@
    -73.203,
    42.712,
    "Williams, Williamstown"
-  ],
-  "Wellesley": [
-   -71.3059,
-   42.2936,
-   "Wellesley College"
   ],
   "Boston": [
    -71.1097,

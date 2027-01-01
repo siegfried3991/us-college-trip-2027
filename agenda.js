@@ -12,8 +12,8 @@ const journey=[
 ["New York → Washington, DC|纽约 → 华盛顿", "Columbia 12:00 · UN 14:45 · confirmed|哥大 12:00、联合国 14:45 已订", "16:10 · ~5h45 incl. break|16:10 · 含休息约5小时45分", "Washington, DC|华盛顿"],
 ["Washington, DC|华盛顿", "Nat Geo if available · Smithsonian · Spy Museum · Lincoln at night|国家地理待确认、史密森、间谍博物馆、夜游林肯纪念堂", "Walk & car|步行及开车", "Washington, DC|华盛顿"],
 ["Washington → Ithaca|华盛顿 → Ithaca", "Cornell afternoon visit|下午参观康奈尔大学", "07:00 · ~5h 50m|07:00 · 约5小时50分", "Ithaca"],
-["Ithaca → Boston|Ithaca → 波士顿", "Dartmouth · Hilton booked|达特茅斯学院、希尔顿已订", "06:15 · ~7h 45m|06:15 · 约7小时45分", "Hilton Logan"],
-['Boston & Wellesley|波士顿及 Wellesley','BU 13:30 confirmed · Hertz return 18:30|波士顿大学13:30 已登记，18:30 还车','08:00 · Local drives|08:00 · 市内自驾','Hilton Logan'],
+["Ithaca → Boston|Ithaca → 波士顿", "Dartmouth · St. Paul’s School|达特茅斯学院、圣保罗中学", "06:15 · ~7h 45m|06:15 · 约7小时45分", "Hilton Logan"],
+['Boston Common → BU|波士顿公园 → 波士顿大学','BU 13:30 confirmed · Hertz return 18:30|波士顿大学13:30 已登记，18:30 还车','09:15 · Local drives|09:15 · 市内自驾','Hilton Logan'],
 ['Boston → Seoul|波士顿 → 首尔','KE092 · Leave Hilton at 07:30|KE092，07:30 离开希尔顿','11:10 · 15h 45m|11:10 · 15小时45分','In flight|机上'],
 ['Seoul → Hong Kong|首尔 → 香港','KE2011 · Land at 23:10|KE2011，23:10 抵港','20:00 · 4h 10m|20:00 · 4小时10分','Home|回家']
 ];

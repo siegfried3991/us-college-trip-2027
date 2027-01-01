@@ -96,22 +96,6 @@
    "website": "https://www.bu.edu",
    "zhName": "Boston University 波士顿大学"
   },
-  "wellesley": {
-   "name": "Wellesley College",
-   "usNews": 10,
-   "usNewsCategory": "National Liberal Arts Colleges",
-   "usNewsEdition": 2027,
-   "qs": null,
-   "qsEdition": 2027,
-   "qsStatus": "No overall WUR rank shown in official QS profile",
-   "usNewsSource": "https://www.collegekickstart.com/blog/item/u-s-news-world-report-posts-2027-college-rankings",
-   "qsSource": "https://www.topuniversities.com/universities/wellesley-college",
-   "usNewsVerification": "secondary",
-   "id": "wellesley",
-   "city": "Wellesley / Boston",
-   "website": "https://www.wellesley.edu",
-   "zhName": "Wellesley College 韦尔斯利学院"
-  },
   "uchicago": {
    "id": "uchicago",
    "name": "University of Chicago",
@@ -155,6 +139,15 @@
    "website": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
    "usNewsSource": "https://www.usnews.com/best-colleges/carnegie-mellon-university-3242",
    "qsSource": "https://www.topuniversities.com/universities/carnegie-mellon-university"
+  },
+  "sps": {
+   "id": "sps",
+   "name": "St. Paul’s School",
+   "zhName": "St. Paul’s School 圣保罗中学",
+   "city": "Concord, NH",
+   "website": "https://www.sps.edu/admissions",
+   "usNews": null,
+   "qs": null
   }
  },
  "plans": {
@@ -198,12 +191,12 @@
     {
      "id": "dartmouth",
      "day": 13,
-     "kind": "target"
+     "kind": "self"
     },
     {
-     "id": "wellesley",
-     "day": 14,
-     "kind": "target"
+     "id": "sps",
+     "day": 13,
+     "kind": "school"
     },
     {
      "id": "bu",
@@ -323,9 +316,20 @@
      "mode": "drive"
     },
     {
+     "key": "Concord",
+     "label": "Concord · St. Paul’s School",
+     "zhLabel": "Concord · 圣保罗中学",
+     "coords": [
+      -71.57,
+      43.2
+     ],
+     "days": "D13",
+     "mode": "drive"
+    },
+    {
      "key": "Boston",
-     "label": "Boston / Wellesley · Hilton Logan",
-     "zhLabel": "波士顿／Wellesley・Hilton Logan",
+     "label": "Boston · Hilton Logan",
+     "zhLabel": "波士顿 · Hilton Logan",
      "coords": [
       -71.06,
       42.36

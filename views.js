@@ -14,8 +14,8 @@ const highlights=[
 ["08:30 Check out with luggage|退房带行李", "09:00 Park near UN · 333 E 45th St|联合国附近停车 · 东45街333号", "10:00 Taxi to Columbia · early lunch|打车去哥大，提前吃午餐", "11:40 Broadway north gate · Uris Hall, Hepburn Lounge|Broadway 校门北侧入口 · Uris Hall 报到", "12:00 Columbia campus tour · confirmed for 3|哥伦比亚大学校园导览 · 三人已确认", "12:35 Leave tour early for Broadway gates|提前离队，步行到 Broadway 校门", "12:45 Taxi to UN · pickup to arrange|打车直达联合国 · 待约车", "13:45 UN check-in deadline · 801 First Ave|联合国报到截止 · 第一大道 801 号", "14:45 UN Chinese tour · confirmed|联合国中文导览 · 已订", "16:10 Drive to Washington · Newark dinner|开车去华盛顿 · Newark 晚餐", "21:55 DC hotel|华盛顿酒店"],
 ["09:00 National Geographic · currently unavailable|国家地理探索博物馆 · 目前无法预约", "10:45 White House and Capitol · start earlier without tickets|白宫及国会大厦 · 无票则提前", "12:00 Smithsonian Air and Space|史密森航空航天博物馆", "13:30 Faster Than Light · tentative|天文馆 Faster Than Light · 待确认", "14:45 International Spy Museum|国际间谍博物馆", "17:15 The Wharf dinner|The Wharf 晚餐", "19:00 Lincoln Memorial at night|夜游林肯纪念堂"],
 ["09:30 Harrisburg coffee stop|Harrisburg 途中休息", "11:45 Williamsport lunch|Williamsport 午餐", "15:00 Cornell visit · guided slot pending|康奈尔大学，导览待确认", "17:00 Ithaca Commons dinner|Ithaca Commons 晚餐"],
-["08:15 Oneonta breakfast|Oneonta 早餐", "11:00 Bennington lunch and fuel|Bennington 午餐及加油", "14:00 Dartmouth tour if available|达特茅斯学院导览待订", "20:00 Target arrival at Hilton Logan|预计抵达机场希尔顿酒店"],
-['09:30 Wellesley campus visit if available|Wellesley 校园参观，待确认','13:00 Boston University check-in · 13:30 tour confirmed|波士顿大学报到，13:30 导览已登记','18:30 Hertz return deadline at Logan|最迟在 Logan 机场 Hertz 还车'],
+["08:15 Oneonta breakfast|Oneonta 早餐", "11:00 Bennington lunch and fuel|Bennington 午餐及加油", "13:15 Dartmouth · self-guided|达特茅斯学院 · 自行参观", "14:30 Drive to Concord · I-89|开车前往 Concord", "15:45 St. Paul’s School · check access|圣保罗中学 · 到访待确认", "16:45 Drive to Boston|开车去波士顿", "19:00 Hilton Logan · booked|机场希尔顿 · 已订"],
+['10:00 Boston Common · optional walk|波士顿公园 · 可选散步','13:00 Boston University check-in · 13:30 tour confirmed|波士顿大学报到，13:30 导览已登记','18:30 Hertz return deadline at Logan|最迟在 Logan 机场 Hertz 还车'],
 ['07:30 Walk to Terminal E from Hilton|从希尔顿步行往 E 航站楼','08:10 Korean Air check-in and security|大韩航空办理登机及安检','11:10 KE092 to Seoul · arrives next day|KE092 飞往首尔，翌日抵达'],
 ['16:55 Seoul Terminal 2 · Transfer and dinner|首尔二号航站楼转机及晚餐','20:00 KE2011 departs for Hong Kong|KE2011 飞往香港','23:10 Land in Hong Kong|抵达香港']
 ];
@@ -45,11 +45,11 @@ function layoutTrip(){
  });
  const status=n=>[0,1,15,16].includes(n)?L('Ticketed','已出票'):n===3?L('Flight pending','机票待订'):n===4?L('UChicago confirmed','芝大已登记'):n===10?L('Columbia + UN confirmed','哥大及联合国已订'):n===14?L('BU confirmed','波士顿大学已登记'):n===13?L('Hilton booked','酒店已订'):L('Planned','计划中');
  {
-  const stops=meta().overview.slice(1),target=[4,5,5,6,7,8,11,12,13,14];
-  const labels=['Chicago','Fair Oaks','Notre Dame','Ann Arbor','Pittsburgh','New York','Washington, DC','Ithaca','Hanover','Boston'];
-  const zhLabels=['芝加哥','Fair Oaks','Notre Dame','Ann Arbor','匹兹堡','纽约','华盛顿','Ithaca','Hanover','波士顿'];
+  const stops=meta().overview.slice(1),target=[4,5,5,6,7,8,11,12,13,13,14];
+  const labels=['Chicago','Fair Oaks','Notre Dame','Ann Arbor','Pittsburgh','New York','Washington, DC','Ithaca','Hanover','Concord','Boston'];
+  const zhLabels=['芝加哥','Fair Oaks','Notre Dame','Ann Arbor','匹兹堡','纽约','华盛顿','Ithaca','Hanover','Concord','波士顿'];
   const coords=stops.map(({coords:[x,y]})=>[(x+90)*32,(47-y)*51]);
-  const offsets=[[0,-27],[-8,45],[60,24],[0,-28],[-6,45],[44,31],[0,39],[-42,-24],[12,-31],[37,31]];
+  const offsets=[[0,-27],[-8,45],[60,24],[0,-28],[-6,45],[44,31],[0,39],[-42,-24],[-20,-33],[57,-12],[37,33]];
   const shape=states.features.map(f=>(f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates).map(c=>'<path d="'+c[0].map(([x,y],i)=>(i?'L':'M')+((x+90)*32).toFixed(1)+','+((47-y)*51).toFixed(1)).join('')+'Z"/>').join('')).join('');
   const path=coords.map(p=>p.join(',')).join(' ');
   feature.innerHTML='<div class="atlas"><svg viewBox="0 0 688 465" aria-label="'+L('Eastern driving route, schematic','东部自驾路线示意图')+'"><path fill="#e5f2d9" d="M0 0H688V70L630 135 533 105 495 130 450 165 402 172 334 238 215 259 202 166 184 94 0 31Z"/><path fill="#c1e6f8" d="M193 48Q220 60 213 107L251 150 245 211 203 248 183 187 182 110Z M214 239L294 213 352 200 336 227 278 254 225 263Z M345 185Q370 160 448 143L447 175 390 196 344 195Z"/><g fill="#f7f8f1" stroke="#cedacb" stroke-width="1.6">'+shape+'</g><polyline points="'+path+'" fill="none" stroke="white" stroke-width="12" stroke-linejoin="round"/><polyline points="'+path+'" fill="none" stroke="#1678ef" stroke-width="7" stroke-linejoin="round"/>'+coords.map(([x,y],i)=>'<text x="'+(x+offsets[i][0])+'" y="'+(y+offsets[i][1])+'">'+L(labels[i],zhLabels[i])+'</text>').join('')+'</svg><small>'+L('Route sketch','东部自驾示意图')+'</small></div><div class="sheet"></div>';
@@ -313,6 +313,10 @@ function layoutTrip(){
  if(n===2){
  for(const [i,label] of [L('Hyatt → Disney parking','凯悦 → 迪士尼停车楼'),L('Parking → Hyatt','停车楼 → 凯悦')].entries()){
  const l=document.createElement('a');l.className='venueProfile';l.href=d.links[i].url;l.target='_blank';l.rel='noopener';l.textContent=label+' ↗';post.append(l);}
+ }
+ if(n===13){
+ for(const [i,title] of [[1,L('Dartmouth → St. Paul’s → Hilton','达特茅斯 → 圣保罗中学 → 希尔顿')],[3,L('St. Paul’s · Lot A','圣保罗中学 · A 区停车')],[4,L('Admissions · no appointment booked','招生办 · 未预约')]]){
+ const link=document.createElement('a');link.className='venueProfile';link.href=d.links[i].url;link.target='_blank';link.rel='noopener';link.textContent=title+' ↗';post.append(link);}
  }
  if(n===5){
  const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Airbnb booked · 3–4 Feb · 2 bedrooms and free parking. Check in from 16:00, out by 11:00. Use Airbnb for the exact address and evening entry instructions.','Airbnb 已订 · 2月3–4日 · 两卧室，免费停车。16:00 起入住，次日 11:00 前退房。详细地址及晚间入住指引请查看 Airbnb。');post.append(note);
