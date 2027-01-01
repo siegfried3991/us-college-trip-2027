@@ -7,8 +7,8 @@ const highlights=[
 ['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','16:30 Oak Park check-in · buy Fair Oaks tickets|入住 Oak Park 民宿，停车后购买农场门票','19:00 ★ Must visit · Bavette’s Bar & Boeuf · 5 guests · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · 五人桌待订'],
 ['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Return to Oak Park · second night|返回 Oak Park 民宿，连住第二晚'],
 ['06:00 CT · Check out of Oak Park and drive to Fair Oaks|中部时间 · 从 Oak Park 退房，开车去农场','09:00 CT · Birthing Barn and nursery|中部时间 · 产犊牛舍和幼犊护理区','09:40 CT · Dairy Farm Tour pending|中部时间 · 奶牛场导览待订','11:30 CT · Drive to Notre Dame, clocks +1h|中部时间 · 开车去圣母大学，拨快一小时','14:30 ET · Eck Visitors Center|东部时间 · Eck 游客中心','15:00 ET · Private tour requested, pending|东部时间 · 私人导览已申请，待确认','18:15 ET · Kalamazoo dinner|东部时间 · Kalamazoo 晚餐','20:45 ET · Depot Town loft, Ypsilanti · free parking|东部时间 · 伊普西兰蒂 Depot Town 阁楼，免费停车'],
-["08:00 Check out and drive to Michigan Union · 18–40 min|退房去 Michigan Union · 18–40分钟","09:00 Michigan self-guided walk|密歇根大学自行参观","11:30 Leave for Pittsburgh|开车去匹兹堡", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观"],
-["09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
+["08:00 Check out and drive to Michigan Union · 18–40 min|退房去 Michigan Union · 18–40分钟","09:00 Michigan self-guided walk|密歇根大学自行参观","11:30 Leave for Pittsburgh|开车去匹兹堡", "14:30 Boardman coffee stop|Boardman 途中休息", "17:15 Carnegie Mellon self-guided walk|卡内基美隆大学自行参观","18:00 Forbes Avenue dinner|Forbes Avenue 晚餐","19:00 Drive to Pittsburgh Airbnb|开车前往匹兹堡民宿"],
+["07:15 Leave Pittsburgh Airbnb|从匹兹堡民宿出发","09:40 Bedford break|Bedford 休息", "12:30 Harrisburg lunch|Harrisburg 午餐", "17:00 Check in · Midtown West|曼哈顿中城西区入住", "18:30 Reunion dinner|年夜饭", "20:00 Times Square|时代广场"],
 ["09:40 9/11 Memorial & Oculus|9/11 纪念广场和 Oculus", "10:45 Chinatown festival · timing pending|唐人街贺岁 · 时间待定", "12:30 Dim sum · Little Italy|饮茶及小意大利", "15:00 DUMBO · Brooklyn Bridge Park|DUMBO 和布鲁克林大桥公园", "16:00 Early dinner|晚餐", "17:15 Barclays Center entry|进入 Barclays Center", "18:00 Nets vs Wizards · tickets pending|篮网对奇才 · 待购票"],
 ["08:30 Taxi to Whitehall|打车去 Whitehall 码头", "09:15 Staten Island Ferry · Statue views|免费渡轮远眺自由女神像", "11:30 The Met Fifth Avenue|大都会艺术博物馆", "14:45 Rockefeller Center · FAO Schwarz|洛克菲勒中心及 FAO Schwarz", "15:30 NBC tour · pending|NBC 导览 · 待订", "17:30 Early dinner|晚餐", "19:00 SHOW · tickets pending|百老汇 SHOW · 待购票"],
 ["08:30 Check out with luggage|退房带行李", "09:00 Park near UN · 333 E 45th St|联合国附近停车 · 东45街333号", "10:00 Taxi to Columbia · early lunch|打车去哥大，提前吃午餐", "11:40 Broadway north gate · Uris Hall, Hepburn Lounge|Broadway 校门北侧入口 · Uris Hall 报到", "12:00 Columbia campus tour · confirmed for 3|哥伦比亚大学校园导览 · 三人已确认", "12:35 Leave tour early for Broadway gates|提前离队，步行到 Broadway 校门", "12:45 Taxi to UN · pickup to arrange|打车直达联合国 · 待约车", "13:45 UN check-in deadline · 801 First Ave|联合国报到截止 · 第一大道 801 号", "14:45 UN Chinese tour · confirmed|联合国中文导览 · 已订", "16:10 Drive to Washington · Newark dinner|开车去华盛顿 · Newark 晚餐", "21:55 DC hotel|华盛顿酒店"],
@@ -35,7 +35,7 @@ function layoutTrip(){
   const state=hotelState(d);
   if(!state)return '';
   const ok=state==='reserved';
-  return '<span class="roomBadge '+state+'"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="'+(ok?'M6 10l3 3 5-6':'M10 5.5V10l3 2')+'"/></svg>'+ (ok?[3,4,5].includes(d.day)?L('Airbnb booked','Airbnb 已预订'):L('Hotel booked','酒店已预订'):L('Hotel unbooked','酒店待预订'))+'</span>';
+  return '<span class="roomBadge '+state+'"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="'+(ok?'M6 10l3 3 5-6':'M10 5.5V10l3 2')+'"/></svg>'+ (ok?[3,4,5,6].includes(d.day)?L('Airbnb booked','Airbnb 已预订'):L('Hotel booked','酒店已预订'):L('Hotel unbooked','酒店待预订'))+'</span>';
  };
  all.forEach((el,n)=>{
   const d=base[n],badge=hotelBadge(d);
@@ -323,6 +323,10 @@ function layoutTrip(){
  }
  if(n===5){
  const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Airbnb booked · 3–4 Feb · 2 bedrooms and free parking. Check in from 16:00, out by 11:00. Use Airbnb for the exact address and evening entry instructions.','Airbnb 已订 · 2月3–4日 · 两卧室，免费停车。16:00 起入住，次日 11:00 前退房。详细地址及晚间入住指引请查看 Airbnb。');post.append(note);
+ }
+ if(n===6){
+  const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('Pittsburgh Airbnb booked · 4–5 Feb · one night. Check in from 15:00. Check out by 11:00. Plan to leave at 07:15 for New York.','匹兹堡 Airbnb 已订 · 2月4–5日 · 1晚。15:00 起入住，次日 11:00 前退房。计划 07:15 出发去纽约。');post.append(note);
+  const stay=document.createElement('a');stay.className='venueProfile';stay.href=base[n].hotel.url;stay.target='_blank';stay.rel='noopener';stay.textContent=L('Airbnb Trips · address and directions ↗','Airbnb 行程 · 地址与导航 ↗');post.append(stay);
  }
  if(n===3||n===5){
   const a=document.createElement('a');a.className='venueProfile';a.href=base[n].links.find(l=>l.url.includes('roller.app')).url;a.target='_blank';a.rel='noopener';

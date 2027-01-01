@@ -481,7 +481,7 @@
      "date": "2027-02-04",
      "dateLabel": "Thu 04 Feb",
      "title": "Ypsilanti → Ann Arbor → Pittsburgh",
-     "schedule": "07:30–08:00 Check out before campus. Airbnb checkout deadline 11:00. Take luggage. 08:00–09:00 Depot Town to Michigan Union via Packard St. Google Maps estimates 18–40 min plus parking and walking. 09:00–11:00 Self-guided University of Michigan walk from Michigan Union to the Law Quad and Diag. No guided tour booked. 11:00–11:30 Early lunch and collect car. 11:30–15:00 Drive to Boardman with a 30-minute refreshment stop there. 15:00–17:15 Continue to Pittsburgh and park near CMU. 17:15–18:00 Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy. 18:00–20:00 Check in near campus and have dinner on Forbes Avenue.",
+     "schedule": "07:30–08:00 Check out before campus. Airbnb checkout deadline 11:00. Take luggage. 08:00–09:00 Depot Town to Michigan Union via Packard St. Google Maps estimates 18–40 min plus parking and walking. 09:00–11:00 Self-guided University of Michigan walk from Michigan Union to the Law Quad and Diag. No guided tour booked. 11:00–11:30 Early lunch and collect car. 11:30–15:00 Drive to Boardman with a 30-minute refreshment stop there. 15:00–17:15 Continue to Pittsburgh and park near CMU. 17:15–18:00 Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy. 18:00–19:00 Dinner on Forbes Avenue after the CMU walk. 19:00–20:00 Drive to the Pittsburgh Airbnb and check in. Use Airbnb Trips for the exact address and parking instructions.",
      "rest": "20:45–06:45",
      "links": [
       {
@@ -536,16 +536,20 @@
        "text": "Carnegie Mellon self-guided walk around the Cut and campus exteriors. No admissions meeting. Skip if late or icy."
       },
       {
-       "time": "18:00–20:00",
-       "text": "Check in near campus and have dinner on Forbes Avenue."
+       "time": "18:00–19:00",
+       "text": "Dinner on Forbes Avenue after the CMU walk."
+      },
+      {
+       "time": "19:00–20:00",
+       "text": "Drive to the Pittsburgh Airbnb and check in. Use Airbnb Trips for the exact address and parking instructions."
       }
      ],
      "restWindow": "20:45–06:45",
      "hotel": {
-      "city": "Oakland Pittsburgh PA",
-      "name": "Oakland · near CMU",
-      "url": "https://www.google.com/maps/search/?api=1&query=Hotels%20Oakland%20Pittsburgh%20PA",
-      "status": "Suggested · check parking and rates for three"
+      "city": "Pittsburgh",
+      "name": "Airbnb · Pittsburgh room",
+      "status": "BOOKED · 4–5 Feb · 1 night",
+      "url": "https://www.airbnb.com/trips"
      },
      "pits": [
       {
@@ -560,12 +564,12 @@
      "date": "2027-02-05",
      "dateLabel": "Fri 05 Feb",
      "title": "Pittsburgh → Manhattan · Reunion dinner & Times Square",
-     "schedule": "07:15–09:40 Drive to Bedford for coffee and fuel. 09:40–10:00 Rest stop in Bedford. 10:00–12:30 Drive to Harrisburg. 12:30–13:15 Lunch in Harrisburg. 13:15–17:00 Drive to Manhattan via New Jersey. Take a short break near Allentown. Allow for tunnel traffic. 17:00–18:00 Park and check in for three nights. 18:00–20:00 Head to Koreatown for a Chinese New Year’s Eve dinner at 18:30. Reserve ahead. 20:00–21:15 Times Square lights and M&M’s World if time permits. Taxi back by 21:15.",
+     "schedule": "06:45–07:15 Check out of the Pittsburgh Airbnb and load luggage. Start navigation from your current location. 07:15–09:40 Drive to Bedford for coffee and fuel. 09:40–10:00 Rest stop in Bedford. 10:00–12:30 Drive to Harrisburg. 12:30–13:15 Lunch in Harrisburg. 13:15–17:00 Drive to Manhattan via New Jersey. Take a short break near Allentown. Allow for tunnel traffic. 17:00–18:00 Park and check in for three nights. 18:00–20:00 Head to Koreatown for a Chinese New Year’s Eve dinner at 18:30. Reserve ahead. 20:00–21:15 Times Square lights and M&M’s World if time permits. Taxi back by 21:15.",
      "rest": "21:15–08:00",
      "links": [
       {
-       "label": "Carnegie Mellon University Pittsburgh PA → Bedford PA → Harrisburg PA → Allentown PA → Fairfield Inn and Suites Manhattan Times Square South New York",
-       "url": "https://www.google.com/maps/dir/?api=1&origin=Carnegie+Mellon+University+Pittsburgh+PA&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA%7CAllentown+PA"
+       "label": "Current location → Bedford → Harrisburg → Allentown → Midtown West",
+       "url": "https://www.google.com/maps/dir/?api=1&destination=Fairfield+Inn+and+Suites+Manhattan+Times+Square+South+New+York&travelmode=driving&waypoints=Bedford+PA%7CHarrisburg+PA%7CAllentown+PA"
       },
       {
        "label": "Fairfield Inn and Suites Manhattan Times Square South New York → Koreatown Manhattan → Times Square NYC → M&M’s World New York → Fairfield Inn and Suites Manhattan Times Square South New York",
@@ -577,6 +581,10 @@
      ],
      "transport": "Drive via Bedford and Harrisburg. Park until Monday. Walk or take a taxi tonight.",
      "activities": [
+      {
+       "time": "06:45–07:15",
+       "text": "Check out of the Pittsburgh Airbnb and load luggage. Start navigation from your current location."
+      },
       {
        "time": "07:15–09:40",
        "text": "Drive to Bedford for coffee and fuel."

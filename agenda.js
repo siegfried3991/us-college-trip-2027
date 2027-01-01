@@ -5,7 +5,7 @@ const journey=[
 ['Los Angeles → Chicago|洛杉矶 → 芝加哥','Delta DL967 pending · 19:00 ★ Bavette’s × 5|达美 DL967 待订 · 19:00 ★ Bavette’s 五人桌','07:50 · ~4h|07:50 · 约4小时','Oak Park'],
 ['Chicago → Oak Park|芝加哥 → Oak Park','UChicago ✓ · Northwestern · 16:00 ★ Asador Bastian|芝大已登记 · 西北大学 · 16:00 ★ Asador Bastian','18:00 · back to Oak Park|18:00 · 返回 Oak Park','Oak Park'],
 ['Fair Oaks → Ypsilanti|Fair Oaks → 伊普西兰蒂','Birthing Barn · Dairy tour · Notre Dame|产犊牛舍、奶牛场导览、圣母大学','06:00 CT · 2h30 to farm|06:00 中部时间 · 到农场预留2小时30分','Ypsilanti'],
-["Ypsilanti → Ann Arbor → Pittsburgh|伊普西兰蒂 → 安娜堡 → 匹兹堡", "Michigan and CMU campus walk|密歇根大学及 CMU 校园散步", "08:00 · 18–40 min to campus|08:00 · 到校18–40分钟", "Oakland"],
+["Ypsilanti → Ann Arbor → Pittsburgh|伊普西兰蒂 → 安娜堡 → 匹兹堡", "Michigan and CMU campus walk|密歇根大学及 CMU 校园散步", "08:00 · 18–40 min to campus|08:00 · 到校18–40分钟", "Pittsburgh|匹兹堡"],
 ["Pittsburgh → New York|匹兹堡 → 纽约", "Reunion dinner in Manhattan|曼哈顿除夕团年饭", "07:15 · ~6h 25m|07:15 · 约6小时25分", "Midtown West|曼哈顿中城"],
 ["New York City|纽约", "Chinatown · DUMBO · Nets|唐人街、DUMBO、篮网", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
 ["New York City|纽约", "Statue of Liberty · The Met · NBC · Broadway|自由女神像、大都会艺术博物馆、NBC、百老汇", "Taxi & walk|出租车及步行", "Midtown West|曼哈顿中城"],
