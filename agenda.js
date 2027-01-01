@@ -1,7 +1,7 @@
 const journey=[
 ['Hong Kong → Seoul|香港 → 首尔','HKG by 21:55 · KE2012 departs 30 Jan|21:55 前到机场，30 日凌晨起飞','00:55 · 3h 25m|00:55 · 3小时25分','In flight|机上'],
-['Seoul → Los Angeles|首尔 → 洛杉矶','KE017 · Griffith Observatory · Santa Monica · Hermosa Beach|KE017、格里菲斯天文台、Santa Monica 和 Hermosa Beach','14:30 · 11h + car|14:30 · 11小时再驾车','LAX'],
-['LAX ↔ Anaheim','Disneyland Park|迪士尼乐园','60–75 min each way|单程60–75分钟','LAX'],
+['Seoul → Los Angeles|首尔 → 洛杉矶','KE017 · Griffith Observatory · Santa Monica · Hermosa Beach|KE017、格里菲斯天文台、Santa Monica 和 Hermosa Beach','14:30 · 11h + car|14:30 · 11小时再驾车','Hyatt LAX'],
+['LAX ↔ Anaheim','Disneyland Park|迪士尼乐园','30–45 min out · 35–60 back|去程30–45分钟 · 回程35–60分钟','Hyatt LAX'],
 ['Los Angeles → Chicago|洛杉矶 → 芝加哥','Delta DL967 pending · 18:30 ★ Bavette’s|达美 DL967 待订 · 18:30 ★ Bavette’s','07:50 · ~4h|07:50 · 约4小时','Evanston'],
 ['Chicago → Fair Oaks|芝加哥 → Fair Oaks','UChicago ✓ · Northwestern · 16:00 ★ Asador Bastian|芝大已登记 · 西北大学 · 16:00 ★ Asador Bastian','18:00 · 2h to farm|18:00 · 开车2小时到农场','Fair Oaks'],
 ['Fair Oaks → Ann Arbor|Fair Oaks → Ann Arbor','Birthing Barn · Dairy tour · Notre Dame|产犊牛舍、奶牛场导览、圣母大学','11:30 CT · 6h incl. dinner|11:30 中部时间 · 6小时含晚餐','Ann Arbor'],

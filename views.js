@@ -2,8 +2,8 @@ let focusDay=1;
 function clearTripFilters(){}
 const highlights=[
 ['20:45 Leave for HKG|出发前往香港机场','21:55 Check in at Hong Kong airport|抵达香港机场办理登机','00:55 KE2012 to Seoul on 30 Jan|1月30日 KE2012 飞往首尔'],
-['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Drive to LAX hotel|前往机场酒店'],
-['07:00 Drive from LAX hotel to Disneyland|从机场酒店开车去迪士尼','09:00 Disneyland rides and shows, hours pending|迪士尼游乐设施及表演，开园时间待确认','16:15 Leave park · refuel near LAX hotel|离园，开车回机场酒店并在附近加油'],
+['08:30 Arrive at LAX and collect the car|抵达洛杉矶，入境后取车','11:30 SpaceX rocket|拍摄 SpaceX 火箭','13:15 Griffith Observatory · Hollywood Sign|格里菲斯天文台，远眺好莱坞标志','16:00 Santa Monica Pier through sunset|Santa Monica 码头漫步至日落','18:40 The Lighthouse Café & Hermosa Beach Pier|《爱乐之城》The Lighthouse Café 外观及 Hermosa Beach 码头','19:45 Hyatt LAX · 5959 W Century Blvd|前往凯悦酒店 · 5959 W Century Blvd'],
+['07:00 Hyatt → Mickey & Friends · 30–45 min|凯悦酒店 → 迪士尼停车楼 · 30–45分钟','07:45 Parking, security and tram|停车、安检、乘接驳车','08:45 Target park entry · check hours|预计入园 · 核实开园时间','16:15 Walk or take tram to car|离园返回停车楼','16:45 Drive to Hyatt · 35–60 min|开车返回凯悦酒店 · 35–60分钟'],
 ['04:30 Check out · return Hertz car at LAX|机场酒店退房，前往 Hertz 还车','07:50 Delta DL967 · ORD around 14:00, pending|达美 DL967 待订，约 14:00 抵达芝加哥','16:30 Fair Oaks ticket reminder · once parked|停车后购买农场门票','18:30 ★ Must visit · Bavette’s Bar & Boeuf · Resy pending|★ 必去 · Bavette’s Bar & Boeuf · Resy 待订'],
 ['09:00 UChicago · Rosenwald Hall, registered|芝加哥大学 Rosenwald Hall，已登记','13:00 Northwestern and Medill · tentative|西北大学及 Medill，待确认','15:45 Queue at Asador Bastian|到 Asador Bastian 排队','16:00 ★ Must visit · Asador Bastian · walk-in at opening|★ 必去 · Asador Bastian 开门即入，现场候位','18:00 Drive to Fair Oaks · arrive 20:00 CT|开车去 Fair Oaks，20:00 抵达'],
 ['09:00 CT · Birthing Barn and nursery|中部时间 · 产犊牛舍和幼犊护理区','09:40 CT · Dairy Farm Tour pending|中部时间 · 奶牛场导览待订','11:30 CT · Drive to Notre Dame, clocks +1h|中部时间 · 开车去圣母大学，拨快一小时','14:30 ET · Eck Visitors Center|东部时间 · Eck 游客中心','15:00 ET · Private tour requested, pending|东部时间 · 私人导览已申请，待确认','18:15 ET · Kalamazoo dinner|东部时间 · Kalamazoo 晚餐','20:30 ET · Ann Arbor|东部时间 · 抵达 Ann Arbor'],
@@ -65,7 +65,7 @@ function layoutTrip(){
    }
    if(n===2)return renderPark(west);
    const back=n===3;
-   const ca=[[84,63,'Santa Monica',1,75,-26],[177,167,'LAX',1,-58,6],[254,212,'SpaceX',1,12,49],[282,145,L('LAX hotel','机场酒店'),1,78,8],[181,278,'Hermosa Beach',1,0,59],[404,72,L('Griffith Observatory','格里菲斯天文台'),1,123,-21]];
+   const ca=[[84,63,'Santa Monica',1,75,-26],[177,167,'LAX',1,-58,6],[254,212,'SpaceX',1,12,49],[282,145,L('Hyatt LAX','凯悦酒店'),1,78,8],[181,278,'Hermosa Beach',1,0,59],[404,72,L('Griffith Observatory','格里菲斯天文台'),1,123,-21]];
    const places=ca;
    const header=back?L('1 Feb · LAX → Chicago · flight pending','2月1日 · 洛杉矶 → 芝加哥 · 机票待订'):L('30 Jan · Los Angeles → LAX hotel','1月30日 · 洛杉矶 → 机场酒店');
    const bg=`<path fill="#f6f5ec" d="M0 0H688V382H436L378 319 339 313 299 306 280 346 239 347 199 310 182 262 155 223 127 160 117 117 84 63 39 49 0 45Z"/><path fill="#d7e8d5" d="M0 0H405L330 28 238 12 156 37 75 19 0 27ZM688 64L608 100 568 90 688 8Z"/><path d="M72 41L359 54 432 149 490 376M223 0L236 222 260 328M305 0L312 222 365 311M0 34L349 16 467 59 621 44M195 279L435 199 688 182M556 0L557 382M390 21L666 353" fill="none" stroke="#fff" stroke-width="7"/><g class="minor"><text x="345" y="40">${L('Los Angeles','洛杉矶')}</text><text x="368" y="295">Long Beach</text><text x="83" y="221">${L('Pacific Ocean','太平洋')}</text></g>`;
@@ -307,6 +307,13 @@ function layoutTrip(){
  sub.append(s.querySelector('.journey'));
  if(m)sub.insertAdjacentHTML('beforeend','<a href="'+esc(m.url)+'" target="_blank" rel="noopener">Google Maps ↗</a>');
  post.append(sub);
+ if(n===1){
+ const note=document.createElement('aside');note.className='liberty-weather';note.textContent=L('30 Jan–1 Feb · 5959 W Century Blvd. Two large beds. Listing shows two guests and two breakfasts per day. Verify coverage for three.','1月30日–2月1日 · 5959 W Century Blvd。两张大床，页面显示2人入住、每天2份早餐，需核实第三人入住及早餐。');post.append(note);
+ }
+ if(n===2){
+ for(const [i,label] of [L('Hyatt → Disney parking','凯悦 → 迪士尼停车楼'),L('Parking → Hyatt','停车楼 → 凯悦')].entries()){
+ const l=document.createElement('a');l.className='venueProfile';l.href=d.links[i].url;l.target='_blank';l.rel='noopener';l.textContent=label+' ↗';post.append(l);}
+ }
  if(n===3||n===5){
   const a=document.createElement('a');a.className='venueProfile';a.href=base[n].links.find(l=>l.url.includes('roller.app')).url;a.target='_blank';a.rel='noopener';
   a.textContent=(n===3?L('1 Feb · Buy Fair Oaks tickets for 3 Feb','2月1日 · 购买2月3日农场门票'):L('Fair Oaks Farms · tickets pending','Fair Oaks Farms · 门票待订'))+' ↗';post.append(a);
